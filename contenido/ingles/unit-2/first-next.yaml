@@ -1,0 +1,104 @@
+# Pupil's Book, Lesson 8 (Writing): el blog de Camila, contado en el chat; «Read the blog post again and answer» (las
+# cinco) y «Put the sentences in order» (first, next, finally).
+titulo: First, next, finally
+subtitulo: La comida del domingo
+emoji: 🥗
+ejercicios:
+  - tipo: chat
+    titulo: El blog de Camila
+    mensajes:
+      - de: valentina
+        texto: 'Para contar las cosas en orden se usa primero (*first*), después (*next*) y por último (*finally*).'
+        dibujo: 1️⃣ 2️⃣ 3️⃣
+        palabras:
+          - [first, 1️⃣ primero]
+          - [next, 2️⃣ después]
+          - [finally, 3️⃣ por último]
+      - de: vega
+        texto: 'Camila cuenta en su blog su comida favorita: los domingos come con su familia y sus abuelos (*grandparents*), a la una (*at one o''clock*).'
+        dibujo: 👵👴 🕐
+        palabras:
+          - [grandparents, 👵👴 abuelos]
+          - [at one o'clock, 🕐 a la una]
+      - de: vega
+        texto: 'Primero, una ensalada grande con tomates y queso (*First, there''s a big salad*). A Camila no le gusta el queso: solo se come los tomates.'
+        dibujo: 🥗🍅
+      - de: hugo
+        texto: 'Después, pescado con arroz o pollo con patatas y verduras (*Next, we have fish or chicken*).'
+        dibujo: 🐟🍚 🍗🥔🥕
+      - de: santiago
+        texto: 'Y por último, fruta o helado (*Finally, we have fruit or ice cream*). ¡Le encanta el helado de chocolate!'
+        dibujo: 🍉🍦
+
+  # 3 del libro
+  - tipo: ordenar
+    enunciado: Ordena las frases de Camila.
+    piezas: Finally, we have fruit or ice cream. / First, there's a big salad. / Next, we have fish or chicken.
+    solucion: First, there's a big salad. Next, we have fish or chicken. Finally, we have fruit or ice cream.
+    explicacion: 'Primero (*first*) la ensalada, después (*next*) el pescado o el pollo y por último (*finally*) la fruta o el helado.'
+
+  - tipo: elegir
+    enunciado: Elige la palabra que falta.
+    dibujo: 🍉🍦
+    pregunta: ___, we have fruit or ice cream.
+    correcta: Finally
+    incorrectas:
+      - texto: First
+        feedback: 'La fruta y el helado son el postre, lo último: **Finally**.'
+      - texto: Next
+        feedback: 'La fruta y el helado son el postre, lo último: **Finally**.'
+
+  # 2 del libro (1)
+  - tipo: elegir
+    enunciado: Elige la respuesta.
+    pregunta: Who does Camila have lunch with on Sunday?
+    correcta: Her family and her grandparents.
+    incorrectas:
+      - texto: Her friends from school.
+        feedback: 'Los domingos come con su familia y sus abuelos: **Her family and her grandparents.**'
+      - texto: Sally and Mia.
+        feedback: 'Sally y Mia son de otras historias. Camila come con **her family and her grandparents**.'
+
+  # 2 del libro (2)
+  - tipo: elegir
+    enunciado: Elige la respuesta.
+    pregunta: What time do they eat?
+    correcta: At one o'clock.
+    incorrectas:
+      - texto: At nine o'clock.
+        feedback: 'Comen a la una 🕐: **At one o''clock.**'
+      - texto: At eight o'clock.
+        feedback: 'Comen a la una 🕐: **At one o''clock.**'
+
+  # 2 del libro (3)
+  - tipo: elegir
+    enunciado: Elige la respuesta.
+    pregunta: What does the family eat first?
+    correcta: A big salad.
+    incorrectas:
+      - texto: Fruit or ice cream.
+        feedback: 'La fruta o el helado van al final (*finally*). Lo primero (*first*) es **a big salad**.'
+      - texto: Fish or chicken.
+        feedback: 'El pescado o el pollo van después (*next*). Lo primero (*first*) es **a big salad**.'
+
+  # 2 del libro (4)
+  - tipo: elegir
+    enunciado: Elige la respuesta.
+    pregunta: What does the family eat with their fish?
+    correcta: Rice.
+    incorrectas:
+      - texto: Potatoes and vegetables.
+        feedback: 'Las patatas y las verduras van con el pollo. Con el pescado, arroz: **Rice.**'
+      - texto: Tomato sauce.
+        feedback: 'Con el pescado comen arroz: **Rice.**'
+
+  # 2 del libro (5)
+  - tipo: elegir
+    enunciado: Elige la respuesta.
+    pregunta: What's Camila's favourite food?
+    correcta: Chocolate ice cream.
+    incorrectas:
+      - texto: Cheese.
+        feedback: 'A Camila no le gusta el queso. Le encanta el helado de chocolate: **Chocolate ice cream.**'
+      - texto: Tomatoes.
+        feedback: 'Los tomates se los come, pero lo que le encanta es el helado de chocolate: **Chocolate ice cream.**'

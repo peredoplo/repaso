@@ -1,0 +1,109 @@
+# Pupil's Book, Lesson 5: «Is/Are there any…?» y las respuestas cortas. Activity Book, p. 26, ejercicio 2: «Look at
+# the picture. Complete the questions and answers» (el mantel con sándwiches, pan, champiñones, plátanos, queso y fresas).
+titulo: Is there any ice cream?
+subtitulo: Preguntar si hay
+emoji: 🛒
+ejercicios:
+  - tipo: chat
+    titulo: ¿Hay helado?
+    mensajes:
+      - de: valentina
+        texto: 'Para preguntar si hay algo, se le da la vuelta a la frase: ¿hay helado? (*Is there any ice cream?*)'
+        dibujo: 🍦❓
+      - de: hugo
+        texto: 'Pues yo pregunto: ¿hay galletas? (*Is there any biscuits?*)'
+        dibujo: 🍪❓
+      - de: santiago
+        texto: 'Casi. Las galletas van en plural, así que es ¿hay galletas? (*Are there any biscuits?*). Y en las preguntas, siempre ninguno (*any*).'
+      - de: vega
+        texto: 'Se contesta corto. Si preguntan con (*Is*): sí, hay (*Yes, there is*) o no, no hay (*No, there isn''t*).'
+        palabras:
+          - [Is there any ice cream?, ¿Hay helado?]
+          - ['Yes, there is.', 'Sí, hay.']
+          - ["No, there isn't.", 'No, no hay.']
+      - de: vega
+        texto: 'Si preguntan con (*Are*): sí, hay (*Yes, there are*) o no, no hay (*No, there aren''t*).'
+        palabras:
+          - [Are there any biscuits?, ¿Hay galletas?]
+          - ['Yes, there are.', 'Sí, hay.']
+          - ["No, there aren't.", 'No, no hay.']
+      - de: hugo
+        texto: '¡Lo pillo! Se contesta con la misma palabra con la que se pregunta.'
+
+  # 2 de la ficha: «Is there any bread? Yes, there is.» (el ejemplo)
+  - tipo: escribir
+    enunciado: Mira el mantel y completa la respuesta.
+    dibujo: 🥪 🍞 🍄 🍌 🧀 🍓
+    pregunta: Is there any bread?
+    plantilla: Yes, there ___.
+    respuestas: [is]
+    errores:
+      - { igual: are, feedback: 'Se pregunta con *Is*, así que se contesta con **is**: *Yes, there is.*' }
+      - { igual: isn't, feedback: 'Sí hay pan 🍞: *Yes, there* **is**.' }
+    explicacion: 'Se pregunta con *Is*, y sí hay pan: *Yes, there is.*'
+
+  # 3 de la ficha
+  - tipo: elegir
+    enunciado: Mira el mantel y elige la respuesta.
+    dibujo: 🥪 🍞 🍄 🍌 🧀 🍓
+    pregunta: Is there any chicken?
+    correcta: No, there isn't.
+    incorrectas:
+      - texto: Yes, there is.
+        feedback: 'En el mantel no hay pollo 🍗: **No, there isn''t.**'
+      - texto: No, there aren't.
+        feedback: 'Se pregunta con *Is*, así que se contesta con *isn''t*: **No, there isn''t.**'
+
+  # 4 de la ficha
+  - tipo: ordenar
+    enunciado: Mira el mantel y forma la pregunta. ¡Sobra una ficha!
+    dibujo: 🥪 🍞 🍄 🍌 🧀 🍓
+    piezas: Are / Is / any / there / crisps
+    sobran: [Is]
+    solucion: Are there any crisps?
+    debajo: No, there aren't.
+    explicacion: 'Las *crisps* van en plural, así que se pregunta con *Are*: *Are there any crisps?*'
+
+  # 5 de la ficha
+  - tipo: elegir
+    enunciado: Mira el mantel y elige la respuesta.
+    dibujo: 🥪 🍞 🍄 🍌 🧀 🍓
+    pregunta: Are there any mushrooms?
+    correcta: Yes, there are.
+    incorrectas:
+      - texto: Yes, there is.
+        feedback: 'Se pregunta con *Are*, así que se contesta con *are*: **Yes, there are.**'
+      - texto: No, there aren't.
+        feedback: 'Mira bien: hay champiñones 🍄. **Yes, there are.**'
+
+  # 6 de la ficha
+  - tipo: escribir
+    enunciado: Mira el mantel y completa la respuesta.
+    dibujo: 🥪 🍞 🍄 🍌 🧀 🍓
+    pregunta: Are there any sandwiches?
+    plantilla: Yes, there ___.
+    respuestas: [are]
+    errores:
+      - { igual: is, feedback: 'Se pregunta con *Are*, así que se contesta con **are**: *Yes, there are.*' }
+    explicacion: 'Se pregunta con *Are*, y sí hay sándwiches: *Yes, there are.*'
+
+  # 1 de la ficha
+  - tipo: elegir
+    enunciado: Mira el mantel y elige la respuesta.
+    dibujo: 🥪 🍞 🍄 🍌 🧀 🍓
+    pregunta: Are there any apples?
+    correcta: No, there aren't.
+    incorrectas:
+      - texto: Yes, there are.
+        feedback: 'En el mantel no hay manzanas 🍎: **No, there aren''t.**'
+      - texto: No, there isn't.
+        feedback: 'Se pregunta con *Are*, así que se contesta con *aren''t*: **No, there aren''t.**'
+
+  - tipo: elegir
+    enunciado: Elige la palabra que falta.
+    dibujo: 🍦❓
+    pregunta: ___ there any ice cream?
+    correcta: Is
+    incorrectas:
+      - texto: Are
+        feedback: 'El helado (*ice cream*) no se cuenta: **Is there any ice cream?**'

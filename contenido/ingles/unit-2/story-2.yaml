@@ -1,0 +1,89 @@
+# Activity Book, p. 25, ejercicio 2 (Exam practice): «Read the text. Choose a word from the box» (la página del club
+# de Mia), con las palabras del recuadro. Y Pupil's Book, Lesson 4, 3: «What can you do when you feel angry?».
+titulo: I'm feeling better
+subtitulo: Mia's Club Page
+emoji: 😌
+ejercicios:
+  - tipo: unir
+    enunciado: Une cada dibujo con su palabra.
+    pares:
+      - ['😴', sleep]
+      - ['🪑', sit]
+      - ['😮‍💨', breathe]
+      - ['🚲', go cycling]
+      - ['😄', happy]
+
+  # 2 de la ficha
+  - tipo: completar
+    enunciado: Completa la página de Mia con las palabras del recuadro. ¡Sobran dos!
+    frases:
+      - frase: This is a photo of me making a sandwich for the competition in the ___.
+        respuesta: park
+        dibujo: 🌳
+        feedback: 'El concurso es al aire libre, en el parque: **park**.'
+      - frase: My favourite sandwich has ___ in it.
+        respuesta: banana
+        dibujo: 🍌
+        feedback: 'El sándwich de sol de Mia lleva plátano: **banana**.'
+      - frase: My sandwich wasn't in the competition and I was ___ for a few minutes.
+        respuesta: angry
+        dibujo: 😠
+        feedback: 'Su sándwich no entró en el concurso, así que Mia se enfadó: **angry**.'
+      - frase: When I'm not happy, I ___ on a chair and I think for a minute.
+        respuesta: sit
+        dibujo: 🪑
+        feedback: 'En una silla, Mia se sienta: **sit**.'
+      - frase: I ___ in and out. Then, I feel better.
+        respuesta: breathe
+        dibujo: 😮‍💨
+        feedback: 'Coger y soltar el aire es **breathe** *in and out*.'
+    sobran: [sleep, happy]
+
+  - tipo: elegir
+    enunciado: ¿Cómo se siente?
+    dibujo: 😠
+    correcta: angry
+    incorrectas:
+      - texto: happy
+        feedback: '*happy* es contento 😄. Esta cara está enfadada: **angry**.'
+      - texto: sad
+        feedback: '*sad* es triste 😢. Esta cara está enfadada: **angry**.'
+
+  - tipo: elegir
+    enunciado: ¿Cómo se siente?
+    dibujo: 😢
+    correcta: sad
+    incorrectas:
+      - texto: angry
+        feedback: '*angry* es enfadado 😠. Esta cara está triste: **sad**.'
+      - texto: happy
+        feedback: '*happy* es contento 😄. Esta cara está triste: **sad**.'
+
+  # Lesson 4, 3 del libro
+  - tipo: elegir
+    enunciado: Elige la mejor respuesta.
+    pregunta: What can you do when you feel angry?
+    correcta: Sit down and breathe in and out.
+    incorrectas:
+      - texto: Shout at your friends.
+        feedback: 'Gritar a los amigos (*shout*) no ayuda. Lo que funciona es sentarse y respirar hondo: **Sit down and breathe in and out.**'
+      - texto: Eat lots of chocolate.
+        feedback: 'El chocolate no quita el enfado. Mejor sentarse y respirar hondo: **Sit down and breathe in and out.**'
+
+  - tipo: elegir
+    enunciado: Elige la palabra que falta.
+    pregunta: Remember, the sandwich competition is for ___.
+    correcta: fun
+    incorrectas:
+      - texto: money
+        feedback: 'El padre de Mia le recuerda que el concurso es para divertirse: **for fun**.'
+      - texto: school
+        feedback: 'El concurso es en el club, y es para divertirse: **for fun**.'
+
+  - tipo: ordenar
+    enunciado: Ordena lo que dice Mia al final.
+    dibujo: 😌
+    piezas: better / I'm / now, / feeling / Dad
+    solucion: I'm feeling better now, Dad.
+    tambien: ["Dad, I'm feeling better now."]
+    explicacion: 'Primero quién (*I''m*), luego cómo se siente (*feeling better*) y al final *now, Dad*.'

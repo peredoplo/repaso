@@ -7,8 +7,22 @@ const VERBO_CON_S = 'goes|eats|drinks|brushes|has|makes|does|plays|washes|gets|w
 const VERBO_SIN_S = 'go|eat|drink|brush|have|make|do|play|wash|get|watch|read';
 const ADVERBIO = 'always|usually|sometimes|never';
 const EL_ELLA = "he|she|it|my sister|my brother|my mum|my dad|my friend|tom|anna|lucy|max|sam";
+/** Unit 2: lo que no se cuenta va con is (There's some pasta) y lo que va en plural, con are (There are some pancakes). */
+const NO_SE_CUENTA = 'pasta|rice|bread|cheese|chocolate|salad|tuna|tomato sauce|fruit|chicken|ice cream|juice|water|pizza';
+const EN_PLURAL = 'pancakes|strawberries|mushrooms|sandwiches|biscuits|crisps|vegetables|eggs|apples|bananas|sausages|fizzy drinks|chips';
 
 const REGLAS: { patron: RegExp; pista: string }[] = [
+  { patron: /\b(isn't|aren't|is not|are not) some\b/, pista: 'Cuando **no hay**, se usa **any**: *There isn’t any cheese.*' },
+  { patron: /\b(is|are) there some\b/, pista: 'En las preguntas se usa **any**: *Is there any ice cream?*' },
+  { patron: /\b(there's|there is|there are|i've got|i have got) any\b/, pista: 'Cuando **sí hay**, se usa **some**: *There are some pancakes.*' },
+  {
+    patron: new RegExp(`\\b(there's|there is|isn't|is not|is there)( (some|any))? (${EN_PLURAL})\\b`),
+    pista: 'Lo que va en plural (*strawberries*) va con **are**: *There are some…*, *There aren’t any…*, *Are there any…?*',
+  },
+  {
+    patron: new RegExp(`\\b(there are|aren't|are not|are there)( (some|any))? (${NO_SE_CUENTA})\\b`),
+    pista: 'Lo que no se cuenta (*pasta*, *cheese*) va con **is**: *There’s some…*, *There isn’t any…*, *Is there any…?*',
+  },
   { patron: /\btwo times\b/, pista: 'Para decir «2 veces» se usa **twice**.' },
   { patron: /\bone times?\b/, pista: 'Para decir «1 vez» se usa **once**.' },
   { patron: /\bthree time\b/, pista: '«3 veces» es **three times**, con -s.' },

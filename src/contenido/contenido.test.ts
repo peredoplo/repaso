@@ -40,6 +40,33 @@ describe('contenido', () => {
     expect(de('how-often').filter((e) => 'tarjeta' in e && e.tarjeta).length).toBe(6);
   });
 
+  it('Unit 2 lleva los ejercicios del cuaderno, y la teoría en el chat', () => {
+    const tema = c.temas.get('ingles/unit-2')!;
+    const todos = tema.lecciones.flatMap((l) => l.ejercicios);
+    const preguntas = todos.flatMap((e) => ('pregunta' in e && e.pregunta ? [e.pregunta] : 'plantilla' in e && e.plantilla ? [e.plantilla] : []));
+    // p. 23 (la fiambrera), p. 26 (el mantel), p. 30 (las adivinanzas) y p. 31 (corregir y el pícnic de Emma).
+    for (const f of [
+      "I've got ___ tuna sandwiches in my lunchbox today.",
+      "But there isn't ___ salad.",
+      'Is there any chicken?',
+      "It's red and you can eat it with pasta.",
+      "There's some ice cream.",
+      '___ any fizzy drinks?',
+    ]) {
+      expect(preguntas).toContain(f);
+    }
+    const soluciones = todos.flatMap((e) => (e.tipo === 'ordenar' ? [e.solucion] : []));
+    for (const s of ["There's some cheese.", "There isn't any salad.", 'There are some biscuits.', "There aren't any strawberries.", "There isn't any ice cream."]) {
+      expect(soluciones).toContain(s);
+    }
+    // p. 25 y p. 28: completar con las palabras del recuadro.
+    const huecos = todos.flatMap((e) => (e.tipo === 'completar' ? e.frases.map((f) => f.respuesta) : []));
+    for (const r of ['park', 'banana', 'angry', 'sit', 'breathe', 'would', 'Could', 'like', 'Here']) expect(huecos).toContain(r);
+    for (const id of ['food', 'some-any', 'story', 'spelling', 'food-2', 'is-there', 'restaurant', 'first-next']) {
+      expect(tema.lecciones.find((l) => l.id === id)!.ejercicios[0].tipo, id).toBe('chat');
+    }
+  });
+
   it('al empezar cada ejercicio se oyen la orden y sus frases, y está grabado', () => {
     for (const e of c.ejercicios.values()) {
       const i = alEmpezar(e);

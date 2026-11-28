@@ -1,0 +1,101 @@
+# Pupil's Book, Lesson 1 (Vocabulary 1): las 12 comidas del food truck. Y «Team Time»: una comida de cada color.
+titulo: Food
+subtitulo: Las comidas de la unidad
+emoji: 🍝
+ejercicios:
+  - tipo: chat
+    titulo: ¿Qué hay en el food truck?
+    mensajes:
+      - de: vega
+        texto: '¡Hola! La unidad 2 se llama «Come bien» (*Eat well*), y va de comida (*food*).'
+        dibujo: 🚚🍽️
+      - de: hugo
+        texto: '¡Mi tema favorito! Yo quiero tortitas (*pancakes*) con fresas (*strawberries*) y chocolate (*chocolate*).'
+        dibujo: 🥞🍓🍫
+        palabras:
+          - [pancakes, 🥞 tortitas]
+          - [strawberries, 🍓 fresas]
+          - [chocolate, 🍫 chocolate]
+      - de: valentina
+        texto: 'Yo prefiero pasta (*pasta*) con salsa de tomate (*tomato sauce*) y champiñones (*mushrooms*).'
+        dibujo: 🍝🍅🍄
+        palabras:
+          - [pasta, 🍝 pasta]
+          - [tomato sauce, 🍅 salsa de tomate]
+          - [mushrooms, 🍄 champiñones]
+      - de: santiago
+        texto: 'Y para un pícnic, sándwiches (*sandwiches*) de atún (*tuna*) y de queso (*cheese*), y pan (*bread*).'
+        dibujo: 🥪🐟🧀🍞
+        palabras:
+          - [sandwiches, 🥪 sándwiches]
+          - [tuna, 🐟 atún]
+          - [cheese, 🧀 queso]
+          - [bread, 🍞 pan]
+      - de: vega
+        texto: 'Nos faltan dos: arroz (*rice*) y ensalada (*salad*).'
+        dibujo: 🍚🥗
+        palabras:
+          - [rice, 🍚 arroz]
+          - [salad, 🥗 ensalada]
+      - de: hugo
+        texto: Doce comidas… ¡Me ha entrado hambre!
+
+  - tipo: unir
+    enunciado: Une cada dibujo con su palabra.
+    pares:
+      - ['🥞', pancakes]
+      - ['🍓', strawberries]
+      - ['🍄', mushrooms]
+      - ['🐟', tuna]
+      - ['🧀', cheese]
+
+  - tipo: elegir
+    enunciado: Escucha y elige el dibujo.
+    escuchar: rice
+    correcta: 🍚
+    incorrectas: ['🍝', '🥗']
+
+  - tipo: elegir
+    enunciado: Escucha y elige el dibujo.
+    escuchar: tomato sauce
+    correcta: 🍅
+    incorrectas: ['🍓', '🍫']
+
+  - tipo: elegir
+    enunciado: ¿Qué es?
+    dibujo: 🥪
+    correcta: sandwiches
+    incorrectas:
+      - texto: salad
+        feedback: '*salad* es la ensalada 🥗. Los sándwiches son **sandwiches**.'
+      - texto: bread
+        feedback: '*bread* es solo el pan 🍞. Con algo dentro, son **sandwiches**.'
+
+  - tipo: unir
+    enunciado: Une cada dibujo con su palabra.
+    pares:
+      - ['🍝', pasta]
+      - ['🍚', rice]
+      - ['🥗', salad]
+      - ['🍞', bread]
+      - ['🍫', chocolate]
+
+  - tipo: elegir
+    enunciado: ¿Qué es?
+    dibujo: 🍄
+    correcta: mushrooms
+    incorrectas:
+      - texto: strawberries
+        feedback: '*strawberries* son las fresas 🍓. Los champiñones son **mushrooms**.'
+      - texto: pancakes
+        feedback: '*pancakes* son las tortitas 🥞. Los champiñones son **mushrooms**.'
+
+  # «Team Time» del libro: una comida de cada color
+  - tipo: elegir
+    enunciado: ¿Qué comida es blanca (*white*)?
+    correcta: rice
+    incorrectas:
+      - texto: strawberries
+        feedback: 'Las fresas (*strawberries*) son rojas (*red*). La blanca es el arroz: **rice**.'
+      - texto: salad
+        feedback: 'La ensalada (*salad*) es verde (*green*). La blanca es el arroz: **rice**.'

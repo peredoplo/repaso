@@ -1,0 +1,7 @@
+# Examen de prueba: 12 preguntas al azar de las lecciones, con nota al final. Cada vez sale distinto.
+titulo: Examen de prueba
+subtitulo: Como el del cole, con nota
+emoji: 🏆
+examen:
+  de: [food, some-any, lunchbox, differences, story, story-2, spelling, food-2, is-there, is-there-2, correct, blog, restaurant, first-next]
+  preguntas: 12

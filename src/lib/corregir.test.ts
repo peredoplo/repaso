@@ -90,6 +90,17 @@ describe('pistas', () => {
     expect(pistaDeError('she never goes to bed late')).toBeNull();
     expect(pistaDeError('my brother never eats sweets')).toBeNull();
   });
+
+  it('reconoce los fallos de some y any (Unit 2)', () => {
+    expect(pistaDeError("there aren't some strawberries")).toMatch(/any/);
+    expect(pistaDeError("there's any cheese")).toMatch(/some/);
+    expect(pistaDeError('is there some ice cream')).toMatch(/preguntas/);
+    expect(pistaDeError("there's some mushrooms")).toMatch(/plural/);
+    expect(pistaDeError('are there any chocolate')).toMatch(/no se cuenta/);
+    expect(pistaDeError("there aren't any strawberries")).toBeNull();
+    expect(pistaDeError('is there any pizza')).toBeNull();
+    expect(pistaDeError('could i have some pasta with tomato sauce please')).toBeNull();
+  });
 });
 
 describe('completar', () => {

@@ -1,0 +1,74 @@
+# Activity Book, p. 23, ejercicio 1: «Read and circle the correct words» (la fiambrera), frase a frase.
+titulo: My lunchbox
+subtitulo: Read and circle
+emoji: 🍱
+ejercicios:
+  - tipo: recuerda
+    titulo: some y any
+    texto: |
+      Si **sí hay**: *some*. Si **no hay** (*isn't*, *aren't*): *any*.
+      Lo que no se cuenta (*pasta*, *cheese*, *fruit*) va con *There's* o *There isn't*.
+      Lo que va en plural (*strawberries*) va con *There are* o *There aren't*.
+    tabla:
+      - [There's some pasta., There isn't any chocolate.]
+      - [There are some pancakes., There aren't any strawberries.]
+
+  # 1 de la ficha
+  - tipo: elegir
+    enunciado: Lee lo que hay en la fiambrera y elige.
+    dibujo: 🍱🥪
+    pregunta: I've got ___ tuna sandwiches in my lunchbox today.
+    correcta: some
+    incorrectas:
+      - texto: any
+        feedback: 'Sí hay sándwiches de atún, así que es **some**: *I''ve got some tuna sandwiches*.'
+
+  # 2 de la ficha
+  - tipo: elegir
+    enunciado: Lee lo que hay en la fiambrera y elige.
+    dibujo: 🍱🚫🧀
+    pregunta: But there ___ any cheese.
+    correcta: isn't
+    incorrectas:
+      - texto: aren't
+        feedback: 'El queso (*cheese*) no se cuenta: **there isn''t any cheese**.'
+
+  # 3 de la ficha
+  - tipo: elegir
+    enunciado: Lee lo que hay en la fiambrera y elige.
+    dibujo: 🍱🍎🍌
+    pregunta: I've also got ___ fruit.
+    correcta: some
+    incorrectas:
+      - texto: any
+        feedback: 'Sí hay fruta: una manzana y un plátano. Es **some**: *I''ve also got some fruit*.'
+
+  # 4 de la ficha
+  - tipo: elegir
+    enunciado: Lee lo que hay en la fiambrera y elige.
+    dibujo: 🍎🍌 🚫🍓
+    pregunta: There's an apple and a banana, but there ___ any strawberries.
+    correcta: aren't
+    incorrectas:
+      - texto: isn't
+        feedback: 'Las fresas van en plural (*strawberries*): **there aren''t any strawberries**.'
+
+  # 5 de la ficha
+  - tipo: elegir
+    enunciado: Lee lo que hay en la fiambrera y elige.
+    dibujo: 🍱🍫
+    pregunta: There ___ some chocolate.
+    correcta: is
+    incorrectas:
+      - texto: are
+        feedback: 'El chocolate no se cuenta: **There is some chocolate** (o *There''s*).'
+
+  # 6 de la ficha
+  - tipo: elegir
+    enunciado: Lee lo que hay en la fiambrera y elige.
+    dibujo: 🍫 🚫🥗
+    pregunta: But there isn't ___ salad.
+    correcta: any
+    incorrectas:
+      - texto: some
+        feedback: 'Cuando no hay (*isn''t*), se usa **any**: *there isn''t any salad*.'

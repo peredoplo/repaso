@@ -1,0 +1,93 @@
+# Activity Book, p. 31 (Review), ejercicio 4: «Read, look and complete» (el pícnic de Emma: fresas, un sándwich, pan
+# y refrescos; ni chocolate ni pizza).
+titulo: Emma's picnic
+subtitulo: Read, look and complete
+emoji: 🧺
+ejercicios:
+  # 2 de la ficha
+  - tipo: escribir
+    enunciado: Mira el pícnic de Emma y completa la pregunta.
+    dibujo: 🧺 🍓 🥪 🍞 🥤
+    plantilla: ___ any chocolate?
+    debajo: No, there isn't.
+    respuestas: [Is there]
+    errores:
+      - { contiene: are there, feedback: 'El chocolate no se cuenta: **Is there** *any chocolate?*' }
+      - { contiene: there is, feedback: 'En la pregunta, primero va *Is* y luego *there*: **Is there** *any chocolate?*' }
+    explicacion: 'Para preguntar por algo que no se cuenta: *Is there any chocolate?*'
+
+  - tipo: elegir
+    enunciado: Mira el pícnic de Emma y elige la respuesta.
+    dibujo: 🧺 🍓 🥪 🍞 🥤
+    pregunta: Is there any chocolate?
+    correcta: No, there isn't.
+    incorrectas:
+      - texto: Yes, there is.
+        feedback: 'En el pícnic no hay chocolate 🍫: **No, there isn''t.**'
+      - texto: No, there aren't.
+        feedback: 'Se pregunta con *Is*, así que se contesta con *isn''t*: **No, there isn''t.**'
+
+  # 3 de la ficha
+  - tipo: escribir
+    enunciado: Mira el pícnic de Emma y completa la pregunta.
+    dibujo: 🧺 🍓 🥪 🍞 🥤
+    plantilla: ___ any bread?
+    debajo: Yes, there is.
+    respuestas: [Is there]
+    errores:
+      - { contiene: are there, feedback: 'El pan no se cuenta: **Is there** *any bread?*' }
+      - { contiene: there is, feedback: 'En la pregunta, primero va *Is* y luego *there*: **Is there** *any bread?*' }
+    explicacion: 'Para preguntar por algo que no se cuenta: *Is there any bread?*'
+
+  - tipo: ordenar
+    enunciado: Mira el pícnic y contesta. ¡Sobra una ficha!
+    dibujo: 🧺 🍓 🥪 🍞 🥤
+    pregunta: Is there any bread?
+    piezas: there / Yes, / is / are
+    sobran: [are]
+    solucion: Yes, there is.
+    explicacion: 'Se pregunta con *Is*, y sí hay pan: *Yes, there is.*'
+
+  # 4 de la ficha
+  - tipo: escribir
+    enunciado: Mira el pícnic de Emma y completa la pregunta.
+    dibujo: 🧺 🍓 🥪 🍞 🥤
+    plantilla: ___ any fizzy drinks?
+    debajo: Yes, there are.
+    respuestas: [Are there]
+    errores:
+      - { contiene: is there, feedback: 'Los refrescos van en plural (*fizzy drinks*): **Are there** *any fizzy drinks?*' }
+      - { contiene: there are, feedback: 'En la pregunta, primero va *Are* y luego *there*: **Are there** *any fizzy drinks?*' }
+    explicacion: 'Para preguntar por algo en plural: *Are there any fizzy drinks?*'
+
+  - tipo: elegir
+    enunciado: Mira el pícnic de Emma y elige la respuesta.
+    dibujo: 🧺 🍓 🥪 🍞 🥤
+    pregunta: Are there any fizzy drinks?
+    correcta: Yes, there are.
+    incorrectas:
+      - texto: No, there aren't.
+        feedback: 'Mira bien: hay un refresco 🥤. **Yes, there are.**'
+      - texto: Yes, there is.
+        feedback: 'Se pregunta con *Are*, así que se contesta con *are*: **Yes, there are.**'
+
+  # 5 de la ficha
+  - tipo: ordenar
+    enunciado: Mira el pícnic y forma la pregunta. ¡Sobra una ficha!
+    dibujo: 🧺 🍓 🥪 🍞 🥤
+    piezas: any / Is / Are / pizza / there
+    sobran: [Are]
+    solucion: Is there any pizza?
+    debajo: No, there isn't.
+    explicacion: '*pizza* va sin -s, como *bread*, así que se pregunta con *Is*: *Is there any pizza?*'
+
+  - tipo: elegir
+    enunciado: Mira el pícnic de Emma y elige la respuesta.
+    dibujo: 🧺 🍓 🥪 🍞 🥤
+    pregunta: Is there any pizza?
+    correcta: No, there isn't.
+    incorrectas:
+      - texto: Yes, there is.
+        feedback: 'En el pícnic no hay pizza 🍕: **No, there isn''t.**'
+      - texto: No, there aren't.
+        feedback: 'Se pregunta con *Is*, así que se contesta con *isn''t*: **No, there isn''t.**'

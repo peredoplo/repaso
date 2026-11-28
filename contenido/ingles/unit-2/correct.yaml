@@ -1,0 +1,85 @@
+# Activity Book, p. 31 (Review), ejercicio 3: «Look and correct the sentences» (el pícnic: manzanas, sándwiches, una
+# barra de pan, queso, galletas y agua; ni champiñones, ni ensalada, ni fresas, ni helado).
+titulo: Look and correct
+subtitulo: Corrige las frases
+emoji: ✏️
+ejercicios:
+  # 1 de la ficha (el ejemplo)
+  - tipo: recuerda
+    titulo: Look and correct
+    texto: |
+      Mira el pícnic: 🧺 🍎🍎 🥪 🥖 🧀 🍪 💧
+      Si la frase dice que **hay** algo que no está, se corrige con *isn't any* o *aren't any*.
+      Si dice que **no hay** algo que sí está, se corrige con *There's some* o *There are some*.
+    tabla:
+      - [There are some mushrooms., There aren't any mushrooms.]
+
+  # 2 de la ficha
+  - tipo: ordenar
+    enunciado: Mira el pícnic y corrige la frase. ¡Sobra una ficha!
+    dibujo: 🧺 🍎🍎 🥪 🥖 🧀 🍪 💧
+    pregunta: There isn't any cheese.
+    piezas: There's / some / any / cheese
+    sobran: [any]
+    solucion: There's some cheese.
+    explicacion: 'En el pícnic sí hay queso 🧀: *There''s some cheese.*'
+
+  # 3 de la ficha
+  - tipo: ordenar
+    enunciado: Mira el pícnic y corrige la frase. ¡Sobra una ficha!
+    dibujo: 🧺 🍎🍎 🥪 🥖 🧀 🍪 💧
+    pregunta: There's some salad.
+    piezas: There / isn't / any / some / salad
+    sobran: [some]
+    solucion: There isn't any salad.
+    explicacion: 'En el pícnic no hay ensalada 🥗: *There isn''t any salad.*'
+
+  # 4 de la ficha
+  - tipo: ordenar
+    enunciado: Mira el pícnic y corrige la frase. ¡Sobra una ficha!
+    dibujo: 🧺 🍎🍎 🥪 🥖 🧀 🍪 💧
+    pregunta: There aren't any biscuits.
+    piezas: There / are / is / some / biscuits
+    sobran: [is]
+    solucion: There are some biscuits.
+    explicacion: 'En el pícnic sí hay galletas 🍪, y van en plural: *There are some biscuits.*'
+
+  # 5 de la ficha
+  - tipo: ordenar
+    enunciado: Mira el pícnic y corrige la frase. ¡Sobra una ficha!
+    dibujo: 🧺 🍎🍎 🥪 🥖 🧀 🍪 💧
+    pregunta: There are some strawberries.
+    piezas: There / aren't / isn't / any / strawberries
+    sobran: [isn't]
+    solucion: There aren't any strawberries.
+    explicacion: 'En el pícnic no hay fresas 🍓 (lo rojo son manzanas), y van en plural: *There aren''t any strawberries.*'
+
+  # 6 de la ficha
+  - tipo: ordenar
+    enunciado: Mira el pícnic y corrige la frase. ¡Sobra una ficha!
+    dibujo: 🧺 🍎🍎 🥪 🥖 🧀 🍪 💧
+    pregunta: There's some ice cream.
+    piezas: There / isn't / aren't / any / ice cream
+    sobran: [aren't]
+    solucion: There isn't any ice cream.
+    explicacion: 'En el pícnic no hay helado 🍦, y no se cuenta: *There isn''t any ice cream.*'
+
+  - tipo: elegir
+    enunciado: Mira el pícnic y elige.
+    dibujo: 🧺 🍎🍎 🥪 🥖 🧀 🍪 💧
+    pregunta: There ___ some apples.
+    correcta: are
+    incorrectas:
+      - texto: is
+        feedback: 'Las manzanas van en plural (*apples*): **There are some apples.**'
+      - texto: aren't
+        feedback: 'Mira bien: hay manzanas 🍎. **There are some apples.**'
+
+  - tipo: elegir
+    enunciado: Mira el pícnic y elige.
+    dibujo: 🧺 🍎🍎 🥪 🥖 🧀 🍪 💧
+    pregunta: There isn't ___ chocolate.
+    correcta: any
+    incorrectas:
+      - texto: some
+        feedback: 'Cuando no hay (*isn''t*), se usa **any**: *There isn''t any chocolate.*'

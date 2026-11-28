@@ -1,0 +1,105 @@
+# Pupil's Book, Lesson 7 (Listening & Speaking): «Offering and asking for food». Activity Book, p. 28, ejercicios 2
+# («Read and match») y 3 («Complete the dialogue»).
+titulo: What would you like?
+subtitulo: Pedir con educación
+emoji: 🍽️
+ejercicios:
+  - tipo: chat
+    titulo: En el comedor
+    mensajes:
+      - de: santiago
+        texto: 'En un restaurante o en el comedor, se pide con educación. Te preguntan: ¿qué te gustaría? (*What would you like?*)'
+        dibujo: 🧑‍🍳🍽️
+        palabras:
+          - [What would you like?, ¿Qué te gustaría?]
+      - de: hugo
+        texto: 'Pues yo digo: quiero pollo con patatas (*I want chicken and chips*). ¡Y ya!'
+        dibujo: 🍗🍟
+      - de: valentina
+        texto: 'Así suena un poco brusco. Mejor: ¿me pones pollo con patatas, por favor? (*Could I have chicken and chips, please?*)'
+        palabras:
+          - ['Could I have chicken and chips, please?', '¿Me pones pollo con patatas, por favor?']
+      - de: vega
+        texto: 'Y para la bebida: ¿qué te gustaría beber? (*What would you like to drink?*) Y contestas: me gustaría zumo de naranja, por favor (*I''d like orange juice, please*).'
+        dibujo: 🧃
+        palabras:
+          - [What would you like to drink?, ¿Qué te gustaría beber?]
+          - ['I''d like orange juice, please.', 'Me gustaría zumo de naranja, por favor.']
+      - de: santiago
+        texto: 'Cuando te lo dan, te dicen aquí tienes (*Here you are*), y tú contestas muchas gracias (*Thank you very much*).'
+        palabras:
+          - [Here you are., Aquí tienes.]
+          - [Thank you very much., Muchas gracias.]
+
+  # 2 de la ficha
+  - tipo: unir
+    enunciado: Une las dos partes de cada frase.
+    pares:
+      - [What would, you like?]
+      - [Could I have, 'chips, please?']
+      - [I'd, 'like water, please.']
+      - [Here, you are.]
+
+  # 3 de la ficha
+  - tipo: completar
+    enunciado: Completa el diálogo con las palabras del recuadro.
+    frases:
+      - frase: Hello, what ___ you like?
+        respuesta: would
+        feedback: 'Para ofrecer algo: *What* **would** *you like?*'
+      - frase: ___ I have sausages and chips, please?
+        respuesta: Could
+        feedback: 'Para pedir con educación: **Could** *I have…, please?*'
+      - frase: Of course. What would you like to ___?
+        respuesta: drink
+        feedback: 'Ahora se pregunta por la bebida: *What would you like to* **drink**?'
+      - frase: I'd ___ some water, please.
+        respuesta: like
+        feedback: 'Me gustaría es *I''d* **like**.'
+      - frase: ___ you are.
+        respuesta: Here
+        feedback: 'Al dar algo se dice: **Here** *you are.*'
+
+  - tipo: ordenar
+    enunciado: Pide la comida con educación.
+    dibujo: 🍝🍅
+    piezas: please? / Could / I / have / some pasta / with tomato sauce,
+    solucion: Could I have some pasta with tomato sauce, please?
+    explicacion: 'Se pide con *Could I have…* y se acaba con *please*: *Could I have some pasta with tomato sauce, please?*'
+
+  - tipo: ordenar
+    enunciado: Ordena la pregunta.
+    dibujo: 🧃
+    piezas: to drink / What / you / would / like
+    solucion: What would you like to drink?
+    explicacion: 'Primero *What would you like* y al final *to drink*: *What would you like to drink?*'
+
+  - tipo: elegir
+    enunciado: ¿Cuál es la forma más educada de pedir agua?
+    dibujo: 💧
+    correcta: Could I have some water, please?
+    incorrectas:
+      - texto: Give me water.
+        feedback: '«Dame agua» suena brusco. Con educación: **Could I have some water, please?**'
+      - texto: I want water now.
+        feedback: '«Quiero agua ya» suena brusco. Con educación: **Could I have some water, please?**'
+
+  - tipo: elegir
+    enunciado: Elige la mejor respuesta.
+    pregunta: What would you like?
+    correcta: I'd like some chicken, please.
+    incorrectas:
+      - texto: Here you are.
+        feedback: '*Here you are* se dice al dar algo. Para pedir: **I''d like some chicken, please.**'
+      - texto: Yes, there is.
+        feedback: 'Eso contesta a *Is there…?*. Para pedir: **I''d like some chicken, please.**'
+
+  - tipo: elegir
+    enunciado: Te dan la comida y te dicen *Here you are*. ¿Qué contestas?
+    dibujo: 🍗🍟
+    correcta: Thank you very much.
+    incorrectas:
+      - texto: Here you are.
+        feedback: '*Here you are* lo dice quien te da la comida. Tú contestas: **Thank you very much.**'
+      - texto: What would you like?
+        feedback: 'Eso lo pregunta quien sirve la comida. Tú contestas: **Thank you very much.**'

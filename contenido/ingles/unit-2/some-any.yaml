@@ -1,0 +1,107 @@
+# Pupil's Book, Lesson 2 (Grammar 1): some y any, con lo que se cuenta y lo que no («Some and any»).
+titulo: There's some pasta
+subtitulo: some y any
+emoji: 🍝
+ejercicios:
+  - tipo: chat
+    titulo: ¿Qué hay en el food truck?
+    mensajes:
+      - de: vega
+        texto: 'Mia mira lo que hay en el food truck. Dice que hay pasta (*There''s some pasta*) y que hay tortitas (*There are some pancakes*).'
+        dibujo: 🍝 🥞🥞🥞
+      - de: hugo
+        texto: '¿Y por qué cambia? Una vez dice (*There''s*) y otra vez (*There are*).'
+      - de: valentina
+        texto: 'Porque las tortitas se cuentan: una, dos, tres tortitas. Van en plural, así que es hay tortitas (*There are some pancakes*).'
+        dibujo: 🥞 🥞 🥞
+      - de: valentina
+        texto: 'El arroz no se cuenta: nadie dice «un arroz, dos arroces». Va con hay arroz (*There''s some rice*), igual que la pasta, el pan, el queso o el chocolate.'
+        dibujo: 🍚 🍝 🍞 🧀 🍫
+      - de: hugo
+        texto: '¡Entendido! Entonces, hay champiñones (*There''s some mushrooms*).'
+        dibujo: 🍄🍄🍄
+      - de: santiago
+        texto: 'Casi. Los champiñones sí se cuentan: uno, dos, tres. Es hay champiñones (*There are some mushrooms*).'
+      - de: vega
+        texto: 'Y para decir que no hay, algo (*some*) se cambia por ninguno (*any*): no hay chocolate (*There isn''t any chocolate*), no hay champiñones (*There aren''t any mushrooms*).'
+        dibujo: 🚫🍫
+        palabras:
+          - [There's some pasta., Hay pasta.]
+          - [There are some pancakes., Hay tortitas.]
+          - [There isn't any chocolate., No hay chocolate.]
+          - [There aren't any mushrooms., No hay champiñones.]
+      - de: valentina
+        texto: 'El truco: si sí hay, algo (*some*); si no hay (*isn''t, aren''t*), ninguno (*any*).'
+
+  - tipo: elegir
+    enunciado: Elige la palabra que falta.
+    dibujo: 🍚
+    pregunta: There ___ some rice.
+    correcta: is
+    incorrectas:
+      - texto: are
+        feedback: 'El arroz (*rice*) no se cuenta: **There is some rice** (o *There''s some rice*).'
+
+  - tipo: elegir
+    enunciado: Elige la palabra que falta.
+    dibujo: 🍓🍓🍓
+    pregunta: There ___ some strawberries.
+    correcta: are
+    incorrectas:
+      - texto: is
+        feedback: 'Las fresas se cuentan y van en plural (*strawberries*): **There are some strawberries**.'
+
+  - tipo: elegir
+    enunciado: Elige la palabra que falta.
+    dibujo: 🚫🍫
+    pregunta: There isn't ___ chocolate.
+    correcta: any
+    incorrectas:
+      - texto: some
+        feedback: 'Cuando no hay (*isn''t*), se usa **any**: *There isn''t any chocolate*.'
+
+  - tipo: elegir
+    enunciado: Elige la palabra que falta.
+    dibujo: 🥞🥞🥞
+    pregunta: There are ___ pancakes.
+    correcta: some
+    incorrectas:
+      - texto: any
+        feedback: 'Cuando sí hay, se usa **some**: *There are some pancakes*.'
+
+  - tipo: elegir
+    enunciado: Elige la palabra que falta.
+    dibujo: 🚫🍄
+    pregunta: There ___ any mushrooms.
+    correcta: aren't
+    incorrectas:
+      - texto: isn't
+        feedback: 'Los champiñones van en plural (*mushrooms*): **There aren''t any mushrooms**.'
+      - texto: are
+        feedback: 'Con *any*, la frase dice que no hay: **There aren''t any mushrooms**.'
+
+  - tipo: ordenar
+    enunciado: Ordena las palabras. ¡Sobra una ficha!
+    dibujo: 🚫🍓
+    piezas: There aren't / any / some / strawberries
+    sobran: [some]
+    solucion: There aren't any strawberries.
+    explicacion: 'Cuando no hay (*aren''t*), se usa *any*: *There aren''t any strawberries.*'
+
+  - tipo: clasificar
+    enunciado: ¿Se cuenta o no se cuenta? Toca dónde va cada comida.
+    grupos:
+      - nombre: There's some…
+        dibujo: 🍚
+        fichas:
+          - pasta
+          - rice
+          - cheese
+          - tomato sauce
+      - nombre: There are some…
+        dibujo: 🥞🥞
+        fichas:
+          - pancakes
+          - mushrooms
+          - strawberries
+          - sandwiches

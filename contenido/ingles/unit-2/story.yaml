@@ -1,0 +1,119 @@
+# Pupil's Book, Lessons 3 y 4: el cuento «The wrong sandwich!», «Who takes Mia's sandwich?» y «Read and correct the
+# sentences» (las cuatro). Activity Book, p. 25, ejercicio 1: cómo se siente Mia.
+titulo: The wrong sandwich!
+subtitulo: El cuento de Mia
+emoji: 🥪
+ejercicios:
+  - tipo: chat
+    titulo: ¡El sándwich equivocado!
+    mensajes:
+      - de: vega
+        texto: 'Vamos con el cuento: ¡el sándwich equivocado! (*The wrong sandwich!*)'
+        dibujo: 🥪❓
+      - de: santiago
+        texto: 'Mia hace un sándwich para un concurso (*competition*) del club: su sándwich de sol (*sunshine sandwich*), con queso, ensalada y plátano (*cheese, salad and banana*).'
+        dibujo: 🧀🥗🍌
+        palabras:
+          - [competition, concurso]
+          - [sunshine sandwich, sándwich de sol]
+      - de: santiago
+        texto: 'Lo guarda en una fiambrera rosa (*a pink lunch box*).'
+        dibujo: 🩷🍱
+        palabras:
+          - [lunch box, 🍱 fiambrera]
+      - de: hugo
+        texto: 'Su madre se va a trabajar… ¡y se lleva sin querer la fiambrera de Mia!'
+        dibujo: 💼🍱
+      - de: valentina
+        texto: 'En el concurso, Mia abre la caja y… ¡hay sándwiches de atún (*tuna sandwiches*)! Es la comida de su madre.'
+        dibujo: 🐟🥪 😮
+      - de: vega
+        texto: 'Su padre llama a su madre, que tarda mucho en contestar. Cuando llega con el sándwich, corren, pero llegan demasiado tarde (*too late*).'
+        dibujo: 📞🏃⏰
+      - de: hugo
+        texto: 'Mia se pone triste y se enfada (*sad and angry*). ¡Normal!'
+        dibujo: 😢😠
+        palabras:
+          - [sad, 😢 triste]
+          - [angry, 😠 enfadado o enfadada]
+          - [happy, 😄 contento o contenta]
+      - de: santiago
+        texto: 'Entonces se sienta un minuto y respira hondo, cogiendo y soltando el aire (*breathes in and out*): uno, dos, tres, cuatro, cinco.'
+        dibujo: 🪑😮‍💨
+        palabras:
+          - [sit down, sentarse]
+          - [breathe in and out, coger y soltar el aire]
+      - de: valentina
+        texto: 'Y ya se siente mejor (*I''m feeling better*). Su padre le recuerda que el concurso es para divertirse (*for fun*).'
+        dibujo: 😌
+      - de: vega
+        texto: 'Cuando te enfades, haz como Mia: siéntate, respira y piensa un minuto. ¡Funciona!'
+
+  # Lesson 3, 2 del libro: «Who takes Mia's sandwich?»
+  - tipo: elegir
+    enunciado: Elige la respuesta.
+    pregunta: Who takes Mia's sandwich?
+    correcta: Mia's mum
+    incorrectas:
+      - texto: Mia's dad
+        feedback: 'El padre va con Mia al concurso. Quien se lleva la fiambrera rosa, sin querer, es su madre: **Mia''s mum**.'
+      - texto: Mia's friend
+        feedback: 'Se la lleva su madre (**Mia''s mum**) al trabajo, sin querer.'
+
+  # Lesson 4, 2 del libro (1)
+  - tipo: elegir
+    enunciado: Esta frase está mal. ¿Cuál es la buena?
+    pregunta: Mia makes a tuna sandwich.
+    correcta: Mia makes a sunshine sandwich.
+    incorrectas:
+      - texto: Mia makes a chocolate sandwich.
+        feedback: 'El sándwich de Mia lleva queso, ensalada y plátano: **a sunshine sandwich**. El de atún es el de su madre.'
+
+  # Lesson 4, 2 del libro (2)
+  - tipo: elegir
+    enunciado: Esta frase está mal. ¿Cuál es la buena?
+    pregunta: Mia's dad goes to work with Mia.
+    correcta: Mia's dad goes to the competition with Mia.
+    incorrectas:
+      - texto: Mia's dad goes to school with Mia.
+        feedback: 'Mia y su padre van juntos al concurso: **Mia''s dad goes to the competition with Mia**. Al trabajo va su madre.'
+
+  # Lesson 4, 2 del libro (3)
+  - tipo: elegir
+    enunciado: Esta frase está mal. ¿Cuál es la buena?
+    pregunta: Mia's mum wants to win the competition.
+    correcta: Mia wants to win the competition.
+    incorrectas:
+      - texto: Mia's dad wants to win the competition.
+        feedback: 'Quien quiere ganar es Mia: «no podemos llegar tarde, que quiero ganar». **Mia wants to win the competition.**'
+
+  # Lesson 4, 2 del libro (4)
+  - tipo: elegir
+    enunciado: Esta frase está mal. ¿Cuál es la buena?
+    pregunta: Mia wins the prize.
+    correcta: Mia doesn't win the prize.
+    incorrectas:
+      - texto: Mia's mum wins the prize.
+        feedback: 'Llegan demasiado tarde y su sándwich no entra en el concurso: nadie de la familia gana. **Mia doesn''t win the prize.**'
+
+  # Activity Book, p. 25, 1
+  - tipo: elegir
+    enunciado: Elige la respuesta.
+    dibujo: ⏰🏃
+    pregunta: Mia and Dad are too late. How does Mia feel?
+    correcta: sad and angry
+    incorrectas:
+      - texto: happy
+        feedback: 'Llegan tarde al concurso, así que no está contenta (*happy*): está triste y enfadada, **sad and angry**.'
+      - texto: hungry
+        feedback: '*hungry* es «con hambre». Mia está triste y enfadada: **sad and angry**.'
+
+  - tipo: elegir
+    enunciado: Elige la respuesta.
+    pregunta: What does Mia do to feel better?
+    correcta: She sits down and breathes in and out.
+    incorrectas:
+      - texto: She eats the tuna sandwiches.
+        feedback: 'Para calmarse, Mia se sienta y respira hondo: **She sits down and breathes in and out.**'
+      - texto: She goes home and sleeps.
+        feedback: 'Mia se queda en el parque: se sienta y respira hondo. **She sits down and breathes in and out.**'

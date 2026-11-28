@@ -1,0 +1,94 @@
+# Activity Book, p. 23, ejercicio 2 (Exam practice): «Look at the pictures. Say five differences. Then complete the
+# sentences.» Las dos bandejas, con emojis: en la A, pasta con champiñones, ensalada, manzanas y zumo; en la B, huevos,
+# patatas fritas, plátano, salsa de tomate, pan y agua.
+titulo: Spot the differences
+subtitulo: Picture A y picture B
+emoji: 🔍
+ejercicios:
+  - tipo: recuerda
+    titulo: Las dos bandejas
+    texto: |
+      Mira bien lo que hay en cada bandeja. Luego, di lo que hay y lo que no hay en cada una.
+      **Bandeja A** (*picture A*): 🍝🍄 🥗 🍎🍎 🧃
+      **Bandeja B** (*picture B*): 🍳🍳 🍟 🍌 🍅 🍞 💧
+    ejemplos:
+      - In picture A, there aren't any eggs.
+      - In picture B, there are some eggs.
+
+  # 1 de la ficha
+  - tipo: elegir
+    enunciado: Mira la bandeja A y elige.
+    dibujo: 🍝🍄 🥗 🍎🍎 🧃
+    pregunta: In picture A, there ___ eggs.
+    correcta: aren't any
+    incorrectas:
+      - texto: are some
+        feedback: 'En la bandeja A no hay huevos 🍳: **there aren''t any eggs**.'
+      - texto: isn't any
+        feedback: 'Los huevos van en plural (*eggs*): **there aren''t any eggs**.'
+
+  # 1 de la ficha
+  - tipo: ordenar
+    enunciado: Mira la bandeja B y ordena las palabras.
+    dibujo: 🍳🍳 🍟 🍌 🍅 🍞 💧
+    piezas: In picture B, / are / there / some / eggs
+    solucion: In picture B, there are some eggs.
+    tambien: [There are some eggs in picture B.]
+    explicacion: 'En la bandeja B sí hay huevos, y van en plural: *there are some eggs*.'
+
+  # 2 de la ficha
+  - tipo: elegir
+    enunciado: Mira la bandeja A y elige.
+    dibujo: 🍝🍄 🥗 🍎🍎 🧃
+    pregunta: In picture A, there ___ salad.
+    correcta: is some
+    incorrectas:
+      - texto: isn't any
+        feedback: 'En la bandeja A sí hay ensalada 🥗: **there is some salad** (o *there''s*).'
+      - texto: are some
+        feedback: 'La ensalada (*salad*) no se cuenta: **there is some salad**.'
+
+  # 5 de la ficha
+  - tipo: elegir
+    enunciado: Mira la bandeja A y elige.
+    dibujo: 🍝🍄 🥗 🍎🍎 🧃
+    pregunta: In picture A, there ___ bread.
+    correcta: isn't any
+    incorrectas:
+      - texto: is some
+        feedback: 'En la bandeja A no hay pan 🍞 (está en la B): **there isn''t any bread**.'
+      - texto: aren't any
+        feedback: 'El pan (*bread*) no se cuenta: **there isn''t any bread**.'
+
+  # 3 de la ficha
+  - tipo: ordenar
+    enunciado: Mira la bandeja B y ordena las palabras. ¡Sobra una ficha!
+    dibujo: 🍳🍳 🍟 🍌 🍅 🍞 💧
+    piezas: In picture B, / there's / some / any / tomato sauce
+    sobran: [any]
+    solucion: In picture B, there's some tomato sauce.
+    tambien: [There's some tomato sauce in picture B.]
+    explicacion: 'En la bandeja B sí hay salsa de tomate 🍅, así que es *some*: *there''s some tomato sauce*.'
+
+  # 4 de la ficha
+  - tipo: elegir
+    enunciado: Mira la bandeja A y elige.
+    dibujo: 🍝🍄 🥗 🍎🍎 🧃
+    pregunta: In picture A, there ___ mushrooms.
+    correcta: are some
+    incorrectas:
+      - texto: aren't any
+        feedback: 'Mira la pasta: lleva champiñones 🍄. **There are some mushrooms**.'
+      - texto: is some
+        feedback: 'Los champiñones van en plural (*mushrooms*): **there are some mushrooms**.'
+
+  # 4 de la ficha
+  - tipo: escribir
+    enunciado: Mira la bandeja B y escribe la palabra que falta.
+    dibujo: 🍳🍳 🍟 🍌 🍅 🍞 💧
+    plantilla: In picture B, there ___ any mushrooms.
+    respuestas: [aren't, are not]
+    errores:
+      - { igual: isn't, feedback: 'Los champiñones van en plural (*mushrooms*): *there* **aren''t** *any mushrooms*.' }
+      - { igual: are, feedback: 'En la bandeja B no hay champiñones: *there* **aren''t** *any mushrooms*.' }
+    explicacion: 'En la bandeja B no hay champiñones, y van en plural: *there aren''t any mushrooms*.'

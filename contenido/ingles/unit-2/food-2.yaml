@@ -1,0 +1,104 @@
+# Pupil's Book, Lesson 5 (Vocabulary & Grammar 2): fruit, vegetables, biscuits, chicken, crisps, ice cream.
+# Activity Book, p. 30 (Review), ejercicio 2: «Read and match», las seis adivinanzas.
+titulo: Fruit and vegetables
+subtitulo: La bolsa de la compra
+emoji: 🛍️
+ejercicios:
+  - tipo: chat
+    titulo: ¿Qué hay en la bolsa de la compra?
+    mensajes:
+      - de: hugo
+        texto: '¿Qué hay en la bolsa de la compra (*shopping bag*)?'
+        dibujo: 🛍️
+      - de: vega
+        texto: 'Fruta (*fruit*), verduras (*vegetables*), galletas (*biscuits*), pollo (*chicken*), patatas fritas de bolsa (*crisps*) y helado (*ice cream*).'
+        dibujo: 🍎🍌 🥕🥦 🍪 🍗 🍦
+        palabras:
+          - [fruit, 🍎🍌 fruta]
+          - [vegetables, 🥕🥦 verduras]
+          - [biscuits, 🍪 galletas]
+          - [chicken, 🍗 pollo]
+          - [crisps, patatas fritas de bolsa]
+          - [ice cream, 🍦 helado]
+      - de: valentina
+        texto: '¡Ojo! Las patatas fritas de bolsa son (*crisps*), y las del plato, las que van con el pollo, son (*chips*).'
+        dibujo: 🍗🍟
+        palabras:
+          - [chips, 🍟 patatas fritas (de plato)]
+      - de: santiago
+        texto: 'La fruta no se cuenta, como el arroz: hay fruta (*There''s some fruit*). Las galletas sí: hay galletas (*There are some biscuits*).'
+
+  - tipo: unir
+    enunciado: Une cada dibujo con su palabra.
+    pares:
+      - ['🍎🍌', fruit]
+      - ['🥕🥦', vegetables]
+      - ['🍪', biscuits]
+      - ['🍗', chicken]
+      - ['🍦', ice cream]
+
+  # 1 de la ficha
+  - tipo: elegir
+    enunciado: Lee la adivinanza y elige.
+    pregunta: You can eat them with lemon or chocolate sauce.
+    correcta: pancakes
+    incorrectas:
+      - texto: mushrooms
+        feedback: 'Los champiñones no se comen con chocolate. Con limón o chocolate se comen las tortitas: **pancakes**.'
+      - texto: rice
+        feedback: 'El arroz no se come con chocolate. Con limón o chocolate se comen las tortitas: **pancakes**.'
+
+  # 2 de la ficha
+  - tipo: elegir
+    enunciado: Lee la adivinanza y elige.
+    pregunta: It's red and you can eat it with pasta.
+    correcta: tomato sauce
+    incorrectas:
+      - texto: strawberries
+        feedback: 'Las fresas son rojas, pero no van con la pasta. Es la salsa de tomate: **tomato sauce**.'
+      - texto: cheese
+        feedback: 'El queso va con la pasta, pero no es rojo. Es la salsa de tomate: **tomato sauce**.'
+
+  # 3 de la ficha
+  - tipo: elegir
+    enunciado: Lee la adivinanza y elige.
+    pregunta: An apple is this.
+    correcta: fruit
+    incorrectas:
+      - texto: vegetables
+        feedback: 'La manzana 🍎 no es una verdura: es fruta, **fruit**.'
+      - texto: biscuits
+        feedback: 'La manzana 🍎 es fruta: **fruit**.'
+
+  # 4 de la ficha
+  - tipo: elegir
+    enunciado: Lee la adivinanza y elige.
+    pregunta: It's very cold and great in summer.
+    correcta: ice cream
+    incorrectas:
+      - texto: chicken
+        feedback: 'El pollo no está frío. Lo que está muy frío y apetece en verano es el helado: **ice cream**.'
+      - texto: pancakes
+        feedback: 'Las tortitas se comen calentitas. Lo frío del verano es el helado: **ice cream**.'
+
+  # 5 de la ficha
+  - tipo: elegir
+    enunciado: Lee la adivinanza y elige.
+    pregunta: A potato is this.
+    correcta: vegetables
+    incorrectas:
+      - texto: fruit
+        feedback: 'La patata no es una fruta: es una verdura, **vegetables**.'
+      - texto: crisps
+        feedback: 'Con patatas se hacen las *crisps*, pero una patata es una verdura: **vegetables**.'
+
+  # 6 de la ficha
+  - tipo: elegir
+    enunciado: Lee la adivinanza y elige.
+    pregunta: It's white and small.
+    correcta: rice
+    incorrectas:
+      - texto: chocolate
+        feedback: 'El chocolate es marrón. Lo blanco y pequeño es el arroz: **rice**.'
+      - texto: salad
+        feedback: 'La ensalada es verde. Lo blanco y pequeño es el arroz: **rice**.'

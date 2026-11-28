@@ -1,0 +1,117 @@
+# Pupil's Book, Lesson 3, «Say and spell» (juice, nice, sandwich, salad), y Activity Book, p. 24: «Read and circle the
+# correct spellings» (sauce, ice lolly, house, rice, horse) y las palabras del poema, con frases nuestras.
+titulo: Say and spell
+subtitulo: ¿Con s o con c?
+emoji: 🐝
+ejercicios:
+  - tipo: chat
+    titulo: ¿Con s o con c?
+    mensajes:
+      - de: valentina
+        texto: 'En el cuento hay cuatro palabras con el sonido de la ese: zumo (*juice*), bonito (*nice*), sándwich (*sandwich*) y ensalada (*salad*).'
+        dibujo: 🧃 👍 🥪 🥗
+        palabras:
+          - [juice, 🧃 zumo]
+          - [nice, '👍 bonito, rico']
+          - [sandwich, 🥪 sándwich]
+          - [salad, 🥗 ensalada]
+      - de: hugo
+        texto: 'Fácil: si suena como una ese, se escribe con ese. Zumo será «jota, u, i, ese, e».'
+      - de: santiago
+        texto: '¡No! En inglés, la ce delante de la e o de la i suena como una ese: zumo (*juice*), bonito (*nice*), arroz (*rice*), salsa (*sauce*).'
+        dibujo: 🧃 🍚 🍅
+      - de: valentina
+        texto: 'Y otras veces es una ese de verdad: ensalada (*salad*), casa (*house*), caballo (*horse*).'
+        dibujo: 🥗 🏠 🐴
+        palabras:
+          - [rice, 🍚 arroz]
+          - [sauce, 🍅 salsa]
+          - [ice lolly, 🧊 polo (helado de palo)]
+          - [house, 🏠 casa]
+          - [horse, 🐴 caballo]
+      - de: vega
+        texto: 'No hay truco: hay que aprendérselas, como en el concurso de deletrear (*Spelling Bee*). Salsa (*sauce*) se deletrea «ese, a, u, ce, e».'
+        dibujo: 🐝
+
+  # 2 de la ficha
+  - tipo: elegir
+    enunciado: ¿Cómo se escribe?
+    dibujo: 🍅
+    correcta: sauce
+    incorrectas:
+      - texto: sause
+        feedback: 'Empieza con ese, pero acaba con ce: **sauce**.'
+      - texto: cauce
+        feedback: 'Empieza con ese y acaba con ce: **sauce**.'
+
+  # 2 de la ficha
+  - tipo: elegir
+    enunciado: ¿Cómo se escribe?
+    dibujo: 🏠
+    correcta: house
+    incorrectas:
+      - texto: houce
+        feedback: 'Casa se escribe con ese: **house**.'
+
+  # 2 de la ficha
+  - tipo: elegir
+    enunciado: ¿Cómo se escribe?
+    dibujo: 🍚
+    correcta: rice
+    incorrectas:
+      - texto: rise
+        feedback: '*rise* es otra palabra (subir). El arroz se escribe con ce: **rice**.'
+
+  # 2 de la ficha
+  - tipo: elegir
+    enunciado: ¿Cómo se escribe?
+    dibujo: 🐴
+    correcta: horse
+    incorrectas:
+      - texto: horce
+        feedback: 'Caballo se escribe con ese: **horse**.'
+
+  - tipo: elegir
+    enunciado: ¿Cómo se escribe?
+    dibujo: 🧃
+    correcta: juice
+    incorrectas:
+      - texto: juise
+        feedback: 'Zumo se escribe con ce, aunque suene como una ese: **juice**.'
+      - texto: jiuce
+        feedback: 'Primero la u y luego la i: **juice**.'
+
+  - tipo: elegir
+    enunciado: ¿Cómo se escribe?
+    dibujo: 🥪
+    correcta: sandwich
+    incorrectas:
+      - texto: candwich
+        feedback: 'Sándwich empieza con ese: **sandwich**.'
+      - texto: sanwich
+        feedback: 'No te olvides de la de: **sandwich**.'
+
+  # 3 de la ficha: las palabras del poema, en frases nuestras
+  - tipo: completar
+    enunciado: Completa las frases con las palabras del recuadro.
+    frases:
+      - frase: I like tomato ___ on my pasta.
+        respuesta: sauce
+        dibujo: 🍝
+        feedback: 'En la pasta se pone salsa de tomate: **tomato sauce**.'
+      - frase: Orange ___ is my favourite drink.
+        respuesta: juice
+        dibujo: 🧃
+        feedback: 'Una bebida de naranja es el zumo: **orange juice**.'
+      - frase: There's some ___ in my sandwich.
+        respuesta: salad
+        dibujo: 🥗
+        feedback: 'En el sándwich va la ensalada: **salad**.'
+      - frase: Chocolate ice cream is very ___!
+        respuesta: nice
+        dibujo: 🍦
+        feedback: 'El helado de chocolate está muy rico: **nice**.'
+      - frase: We have chicken with ___ on Sunday.
+        respuesta: rice
+        dibujo: 🍚
+        feedback: 'El pollo, con arroz: **rice**.'

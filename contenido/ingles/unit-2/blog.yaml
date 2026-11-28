@@ -1,0 +1,74 @@
+# Pupil's Book, Lesson 6 (Read the world): el blog «Sally's Super Sandwiches», contado con frases nuestras más cortas.
+# Activity Book, p. 27: «What's in their sandwiches? Scan the blog» (las cinco) y «How do you know Jack likes onion?».
+titulo: Sally's Super Sandwiches
+subtitulo: Busca en el blog
+emoji: 💻
+ejercicios:
+  - tipo: recuerda
+    titulo: Sandwiches of the week
+    texto: |
+      En el blog de Sally, Jack, Arusha y Maria cuentan cómo es su sándwich favorito. Toca cada frase para oírla.
+      Para contestar, busca rápido la palabra (*scan*): ¿quién lleva *egg*?
+    ejemplos:
+      - 'Jack, from New Zealand: I put cheese, onion and crisps on white bread. I drink orange juice.'
+      - 'Arusha, from India: I love potato cheese sandwiches. When I''m really hungry, I have a banana sandwich too. I drink mango or pineapple juice.'
+      - 'Maria, from the USA: In my family we have the Super-dooper: sausages, tomato sauce, an egg and salad. I drink a fizzy drink.'
+
+  # 1 de la ficha
+  - tipo: elegir
+    enunciado: Busca en el blog y elige.
+    pregunta: Who has potatoes?
+    correcta: Arusha
+    incorrectas: [Jack, Maria]
+    explicacion: 'Arusha dice que le encantan los sándwiches de patata y queso (*potato cheese sandwiches*): es **Arusha**.'
+
+  # 2 de la ficha
+  - tipo: elegir
+    enunciado: Busca en el blog y elige.
+    pregunta: Who has an egg?
+    correcta: Maria
+    incorrectas: [Jack, Arusha]
+    explicacion: 'El Super-dooper lleva salchichas, tomate, un huevo (*an egg*) y ensalada: es **Maria**.'
+
+  # 3 de la ficha
+  - tipo: elegir
+    enunciado: Busca en el blog y elige.
+    pregunta: Who has bananas?
+    correcta: Arusha
+    incorrectas: [Jack, Maria]
+    explicacion: 'Cuando tiene mucha hambre, Arusha come también un sándwich de plátano (*banana sandwich*): es **Arusha**.'
+
+  # 4 de la ficha
+  - tipo: elegir
+    enunciado: Busca en el blog y elige.
+    pregunta: Who has crisps?
+    correcta: Jack
+    incorrectas: [Arusha, Maria]
+    explicacion: 'Jack pone queso, cebolla y patatas fritas de bolsa (*crisps*) en el pan: es **Jack**.'
+
+  # 5 de la ficha
+  - tipo: elegir
+    enunciado: Busca en el blog y elige.
+    pregunta: Who has sausages?
+    correcta: Maria
+    incorrectas: [Jack, Arusha]
+    explicacion: 'El Super-dooper de la familia de Maria lleva salchichas (*sausages*): es **Maria**.'
+
+  # Pupil's Book, 2 (2)
+  - tipo: elegir
+    enunciado: Busca en el blog y elige.
+    pregunta: Who sometimes has two different sandwiches?
+    correcta: Arusha
+    incorrectas: [Jack, Maria]
+    explicacion: 'Arusha come primero el de patata y queso y, si tiene mucha hambre, después uno de plátano: es **Arusha**.'
+
+  # 2 de la ficha (1)
+  - tipo: elegir
+    enunciado: Elige la respuesta.
+    pregunta: How do you know Jack likes onion?
+    correcta: Because he has onion in his sandwich.
+    incorrectas:
+      - texto: Because he drinks orange juice.
+        feedback: 'El zumo no dice nada de la cebolla. Lo sabemos porque la pone en su sándwich: **Because he has onion in his sandwich.**'
+      - texto: Because he lives in New Zealand.
+        feedback: 'Vivir en Nueva Zelanda no dice nada de la cebolla. Lo sabemos porque la pone en su sándwich: **Because he has onion in his sandwich.**'
