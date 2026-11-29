@@ -1,0 +1,88 @@
+titulo: Babies and eggs
+subtitulo: Vivíparos, ovíparos y ovovivíparos
+emoji: 🥚
+ejercicios:
+  - tipo: chat
+    titulo: La reproducción
+    mensajes:
+      - de: vega
+        texto: 'Ahora, la reproducción (*reproduction*): cómo nacen las crías. Hay tres formas.'
+      - de: valentina
+        texto: 'Los vivíparos (*viviparous*) tienen crías vivas (*live babies*): la cría crece dentro de la tripa de la madre y nace ya formada. Así nacen casi todos los mamíferos, como los perros o las personas.'
+        dibujo: 🐶 👶
+        palabras:
+          - [viviparous, vivíparo]
+          - [have live babies, tener crías vivas]
+      - de: hugo
+        texto: 'Los ovíparos (*oviparous*) ponen huevos (*lay eggs*), y la cría crece dentro del huevo, fuera de la madre. Así nacen las aves, casi todos los peces y los reptiles, y los anfibios.'
+        dibujo: 🐔 🥚 🐢
+        palabras:
+          - [oviparous, ovíparo]
+          - [lay eggs, poner huevos]
+      - de: santiago
+        texto: 'Cuando la cría está lista, rompe el cascarón (*hatch*) y sale.'
+        dibujo: 🐣
+        palabras:
+          - [hatch, romper el cascarón]
+      - de: valentina
+        texto: 'Y los ovovivíparos (*ovoviviparous*) son una mezcla: hacen huevos, pero se quedan dentro de la madre hasta que las crías salen. Así nacen algunos tiburones y algunas serpientes, como la víbora.'
+        dibujo: 🦈 🐍
+        palabras:
+          - [ovoviviparous, ovovivíparo]
+      - de: hugo
+        texto: '¡Qué nombre más largo! Ovo-vi-ví-paro: huevo y vivo a la vez.'
+      - de: vega
+        texto: 'La mayoría de los mamíferos son vivíparos. Pero hay dos rarísimos que ponen huevos: el ornitorrinco y el equidna.'
+
+  # Support 1 d) de la ficha
+  - tipo: elegir
+    enunciado: Choose the correct words.
+    dibujo: 🐔 🥚
+    pregunta: Oviparous animals, like birds, ___.
+    correcta: lay eggs
+    incorrectas:
+      - texto: have live babies
+        feedback: Los que tienen crías vivas son los vivíparos. Los ovíparos (*oviparous*), como las aves, ponen huevos (**lay eggs**).
+
+  # Support 1 e) de la ficha
+  - tipo: elegir
+    enunciado: Choose the correct word.
+    dibujo: 🐶 🐎 🐬
+    pregunta: Most mammals are ___.
+    correcta: viviparous
+    incorrectas:
+      - texto: ovoviviparous
+        feedback: Ovovivíparos son algunos tiburones y algunas serpientes. Casi todos los mamíferos tienen crías vivas, son vivíparos (**viviparous**).
+
+  # Reach higher 1 de la ficha: el crucigrama, 4
+  - tipo: elegir
+    enunciado: Which word is it?
+    pregunta: Animals that give birth to live young.
+    correcta: viviparous
+    incorrectas:
+      - texto: oviparous
+        feedback: Los ovíparos ponen huevos. Los que tienen crías vivas son los vivíparos (**viviparous**).
+      - texto: ovoviviparous
+        feedback: Los ovovivíparos hacen huevos que se quedan dentro de la madre. Los que tienen crías vivas, sin huevo, son los vivíparos (**viviparous**).
+
+  # Reach higher 1 de la ficha: el crucigrama, 5
+  - tipo: elegir
+    enunciado: Which word is it?
+    pregunta: Animals that lay eggs.
+    correcta: oviparous
+    incorrectas:
+      - texto: viviparous
+        feedback: Los vivíparos tienen crías vivas. Los que ponen huevos son los ovíparos (**oviparous**).
+      - texto: omnivores
+        feedback: Los omnívoros son los que comen de todo. Los que ponen huevos son los ovíparos (**oviparous**).
+
+  - tipo: elegir
+    enunciado: Choose the correct word.
+    dibujo: 🦈
+    pregunta: Some sharks keep their eggs inside their body until the babies hatch. They are ___.
+    correcta: ovoviviparous
+    incorrectas:
+      - texto: viviparous
+        feedback: 'Hay huevos, aunque se queden dentro de la madre: eso es ser ovovivíparo (**ovoviviparous**).'
+      - texto: oviparous
+        feedback: Los ovíparos ponen los huevos fuera. Si se quedan dentro hasta que salen las crías, son ovovivíparos (**ovoviviparous**).

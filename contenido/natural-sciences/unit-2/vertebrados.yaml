@@ -1,0 +1,85 @@
+titulo: Vertebrate animals
+subtitulo: Los animales con columna vertebral
+emoji: 🦴
+ejercicios:
+  - tipo: chat
+    titulo: ¿Qué es un vertebrado?
+    mensajes:
+      - de: vega
+        texto: '¡Hola! Empezamos la unidad 2 de Natu: los animales vertebrados (*vertebrate animals*).'
+        dibujo: 🐕 🐦 🐟 🦎 🐸
+      - de: hugo
+        texto: ¿Vertebrados? ¿Y eso qué es?
+      - de: vega
+        texto: 'Son los animales que tienen columna vertebral (*backbone*): una fila de huesos en la espalda que sostiene el cuerpo. Tócate la espalda: ¡tú también tienes una!'
+        dibujo: 🦴
+        palabras:
+          - [vertebrate, vertebrado]
+          - [backbone, columna vertebral]
+      - de: valentina
+        texto: 'Los animales sin columna, como los insectos o los caracoles, son los invertebrados. Esos no tocan en esta unidad.'
+        dibujo: 🐞 🐌
+      - de: santiago
+        texto: 'Los vertebrados se dividen en cinco grandes grupos: mamíferos (*mammals*), aves (*birds*), peces (*fish*), reptiles (*reptiles*) y anfibios (*amphibians*).'
+        dibujo: 🐄 🦅 🐟 🐍 🐸
+        palabras:
+          - [mammals, mamíferos]
+          - [birds, aves]
+          - [fish, peces]
+          - [reptiles, reptiles]
+          - [amphibians, anfibios]
+      - de: hugo
+        texto: '¡Y, como todos los seres vivos, hacen las tres funciones vitales (*vital functions*)!'
+      - de: vega
+        texto: 'Exacto: la nutrición (*nutrition*), que es qué comen; la reproducción (*reproduction*), que es cómo nacen sus crías; y la relación (*interaction*), que es cómo se mueven, cómo viven y cómo se comunican.'
+        palabras:
+          - [nutrition, nutrición]
+          - [reproduction, reproducción]
+          - [interaction, relación]
+
+  # Support 1 a) de la ficha (el ejemplo)
+  - tipo: elegir
+    enunciado: Choose the correct word.
+    dibujo: 🦴
+    pregunta: All vertebrate animals have a ___.
+    correcta: backbone
+    incorrectas:
+      - texto: feathers
+        feedback: Plumas (*feathers*) solo tienen las aves. Lo que tienen todos los vertebrados es columna vertebral (**backbone**).
+
+  # Support 4 a) de la ficha
+  - tipo: elegir
+    enunciado: True or false?
+    pregunta: All vertebrate animals have a backbone.
+    correcta: 'true'
+    incorrectas:
+      - texto: 'false'
+        feedback: Eso es justo lo que quiere decir vertebrado, que tiene columna vertebral (*backbone*). Es **true**.
+
+  - tipo: elegir
+    enunciado: Answer the question.
+    pregunta: How many groups of vertebrates are there?
+    correcta: five
+    incorrectas:
+      - texto: three
+        feedback: 'Tres son las funciones vitales. Grupos de vertebrados hay **five**: *mammals*, *birds*, *fish*, *reptiles* y *amphibians*.'
+      - texto: two
+        feedback: 'Hay **five**: *mammals*, *birds*, *fish*, *reptiles* y *amphibians*.'
+
+  - tipo: elegir
+    enunciado: True or false?
+    dibujo: 🐞 🐌
+    pregunta: Insects and snails are vertebrates.
+    correcta: 'false'
+    incorrectas:
+      - texto: 'true'
+        feedback: Los insectos y los caracoles no tienen columna vertebral, así que no son vertebrados. Es **false**.
+
+  - tipo: unir
+    enunciado: Match each group with an animal.
+    pares:
+      - [mammals, cow]
+      - [birds, eagle]
+      - [fish, salmon]
+      - [reptiles, snake]
+      - [amphibians, frog]

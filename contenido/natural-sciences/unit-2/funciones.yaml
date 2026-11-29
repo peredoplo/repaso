@@ -1,0 +1,62 @@
+titulo: Vital functions
+subtitulo: Las tres funciones de los vertebrados
+emoji: 🔁
+ejercicios:
+  # Support 3 a) de la ficha (el ejemplo)
+  - tipo: elegir
+    enunciado: Nutrition, interaction or reproduction?
+    pregunta: Animals need to continue their species.
+    correcta: reproduction
+    incorrectas: [nutrition, interaction]
+    explicacion: Para que haya más animales de su especie, tienen que tener crías. Eso es **reproduction**.
+
+  # Support 3 b) de la ficha
+  - tipo: elegir
+    enunciado: Nutrition, interaction or reproduction?
+    pregunta: Animals respond to their environment.
+    correcta: interaction
+    incorrectas: [nutrition, reproduction]
+    explicacion: Notar lo que pasa en el medio ambiente (*environment*) y reaccionar es **interaction**.
+
+  # Support 3 c) de la ficha
+  - tipo: elegir
+    enunciado: Nutrition, interaction or reproduction?
+    dibujo: 🦁 🐄 🐖
+    pregunta: Animals can be carnivores, herbivores, or omnivores.
+    correcta: nutrition
+    incorrectas: [interaction, reproduction]
+    explicacion: Carnívoros, herbívoros u omnívoros depende de lo que comen, y comer es **nutrition**.
+
+  # Support 3 d) de la ficha
+  - tipo: elegir
+    enunciado: Nutrition, interaction or reproduction?
+    dibujo: 🦏 🦓🦓🦓
+    pregunta: Some animals live alone, and others live in groups.
+    correcta: interaction
+    incorrectas: [nutrition, reproduction]
+    explicacion: Vivir solo o en grupo es la forma de relacionarse con los demás. Es **interaction**.
+
+  # Support 3 e) de la ficha
+  - tipo: elegir
+    enunciado: Nutrition, interaction or reproduction?
+    dibujo: 🦅 🐟 🐎
+    pregunta: Some animals can fly, others swim, and others live on land.
+    correcta: interaction
+    incorrectas: [nutrition, reproduction]
+    explicacion: Cómo se mueven (*moving*) los animales es parte de la relación, **interaction**.
+
+  # Support 3 f) de la ficha
+  - tipo: elegir
+    enunciado: Nutrition, interaction or reproduction?
+    dibujo: 🥚 👶
+    pregunta: Animals can be oviparous, ovoviviparous, or viviparous.
+    correcta: reproduction
+    incorrectas: [nutrition, interaction]
+    explicacion: Ovíparos, ovovivíparos o vivíparos depende de cómo nacen sus crías, y eso es **reproduction**.
+
+  - tipo: unir
+    enunciado: Match.
+    pares:
+      - [nutrition, what animals eat]
+      - [reproduction, how babies are born]
+      - [interaction, how animals move and live]

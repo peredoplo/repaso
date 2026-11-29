@@ -1,0 +1,93 @@
+titulo: What do they eat?
+subtitulo: Herbívoros, carnívoros y omnívoros
+emoji: 🥕
+ejercicios:
+  - tipo: chat
+    titulo: La nutrición
+    mensajes:
+      - de: santiago
+        texto: 'Vamos con la nutrición (*nutrition*). Según lo que comen, los animales son de tres tipos.'
+      - de: hugo
+        texto: 'Los herbívoros (*herbivores*) solo comen plantas, como la vaca, el caballo o el conejo.'
+        dibujo: 🐄 🐎 🐇 🌿
+        palabras:
+          - [herbivores, herbívoros]
+      - de: valentina
+        texto: 'Los carnívoros (*carnivores*) solo comen carne, es decir, otros animales: como el león, el águila o el tiburón.'
+        dibujo: 🦁 🦅 🦈
+        palabras:
+          - [carnivores, carnívoros]
+      - de: vega
+        texto: 'Y los omnívoros (*omnivores*) comen de todo, plantas y animales. Como el cerdo, el oso… ¡y las personas!'
+        dibujo: 🐖 🐻 🧒
+        palabras:
+          - [omnivores, omnívoros]
+      - de: hugo
+        texto: 'Yo me como el bocadillo de jamón con tomate: ¡omnívoro total!'
+        dibujo: 🥪
+      - de: santiago
+        texto: 'Se nota en los dientes: los carnívoros tienen dientes grandes y afilados (*big, sharp teeth*) para cortar la carne, y los herbívoros, dientes planos (*flat teeth*) para masticar la hierba.'
+        dibujo: 🦁 🐄
+        palabras:
+          - ['big, sharp teeth', dientes grandes y afilados]
+          - [flat teeth, dientes planos]
+      - de: valentina
+        texto: 'Y en las aves, se nota en el pico (*beak*): el del águila es curvo y fuerte para la carne, y el del loro, duro para romper semillas y frutos secos.'
+        dibujo: 🦅 🦜
+        palabras:
+          - [beak, pico]
+
+  # Support 1 b) de la ficha
+  - tipo: elegir
+    enunciado: Choose the correct word.
+    dibujo: 🐄 🌿
+    pregunta: Some vertebrates, such as the herbivores, only eat ___.
+    correcta: plants
+    incorrectas:
+      - texto: meat
+        feedback: Los que solo comen carne son los carnívoros. Los herbívoros (*herbivores*) solo comen plantas (**plants**).
+
+  # Support 1 c) de la ficha
+  - tipo: elegir
+    enunciado: Choose the correct word.
+    pregunta: ___ eat both plants and animals.
+    correcta: Omnivores
+    incorrectas:
+      - texto: Carnivores
+        feedback: Los carnívoros (*carnivores*) solo comen otros animales. Los que comen de todo son los omnívoros (**omnivores**).
+
+  # Support 2 a) de la ficha (las fotos, con emojis)
+  - tipo: elegir
+    enunciado: Omnivore, carnivore or herbivore?
+    dibujo: 🧒 🥪
+    pregunta: The girl is eating a sandwich.
+    correcta: omnivore
+    incorrectas: [carnivore, herbivore]
+    explicacion: Las personas comemos plantas y animales (fruta, verdura, carne, pescado…), así que somos omnívoros (**omnivore**).
+
+  # Support 2 b) de la ficha
+  - tipo: elegir
+    enunciado: Omnivore, carnivore or herbivore?
+    dibujo: 🐦 🐟
+    pregunta: The pelican is eating a fish.
+    correcta: carnivore
+    incorrectas: [omnivore, herbivore]
+    explicacion: El pelícano se alimenta de peces, que son animales. Es carnívoro (**carnivore**).
+
+  # Support 2 c) de la ficha
+  - tipo: elegir
+    enunciado: Omnivore, carnivore or herbivore?
+    dibujo: 🐇 🥕
+    pregunta: The rabbit is eating a carrot.
+    correcta: herbivore
+    incorrectas: [omnivore, carnivore]
+    explicacion: El conejo solo come plantas (hierba, hojas, zanahorias). Es herbívoro (**herbivore**).
+
+  # Support 2 d) de la ficha
+  - tipo: elegir
+    enunciado: Omnivore, carnivore or herbivore?
+    dibujo: 🦁 🍖
+    pregunta: The lion is eating meat.
+    correcta: carnivore
+    incorrectas: [omnivore, herbivore]
+    explicacion: El león caza otros animales y solo come carne. Es carnívoro (**carnivore**).

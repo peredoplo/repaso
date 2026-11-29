@@ -1,0 +1,104 @@
+titulo: Mammals and birds
+subtitulo: Pelo, plumas y alas
+emoji: 🦇
+ejercicios:
+  - tipo: chat
+    titulo: Mamíferos y aves
+    mensajes:
+      - de: hugo
+        texto: 'Vamos a conocer los cinco grupos uno a uno. Empiezo yo: los mamíferos (*mammals*).'
+      - de: hugo
+        texto: 'Tienen el cuerpo cubierto de pelo (*fur*), respiran con pulmones, son de sangre caliente y casi todos son vivíparos. Las crías toman leche de su madre: ¡de ahí viene su nombre!'
+        dibujo: 🐄 🐶 🍼
+        palabras:
+          - [fur, pelo]
+      - de: valentina
+        texto: 'Casi todos andan sobre cuatro patas, pero las ballenas y los delfines nadan, ¡y el murciélago (*bat*) vuela! Es el único mamífero que vuela de verdad.'
+        dibujo: 🐋 🐬 🦇
+        palabras:
+          - [bat, murciélago]
+      - de: vega
+        texto: 'Las aves (*birds*) tienen plumas (*feathers*), dos alas (*wings*), dos patas y pico (*beak*). Son de sangre caliente y ponen huevos.'
+        dibujo: 🐦 🪶 🥚
+        palabras:
+          - [feathers, plumas]
+          - [wings, alas]
+          - [beak, pico]
+      - de: santiago
+        texto: 'Pero no todas vuelan: el pingüino nada muy bien y el avestruz corre muchísimo, pero ninguno de los dos vuela.'
+        dibujo: 🐧
+      - de: hugo
+        texto: '¡Y el avestruz pone los huevos más grandes de todas las aves!'
+        dibujo: 🥚
+
+  # Support 4 e) de la ficha
+  - tipo: elegir
+    enunciado: True or false?
+    pregunta: All birds, and some mammals, can fly.
+    correcta: 'false'
+    incorrectas:
+      - texto: 'true'
+        feedback: No todas las aves vuelan, el pingüino y el avestruz no. Y de los mamíferos, solo vuela el murciélago. Es **false**.
+
+  # Reach higher 4 e) de la ficha
+  - tipo: elegir
+    enunciado: Answer the question.
+    pregunta: Which is the only mammal that can fly?
+    correcta: the bat
+    incorrectas:
+      - texto: the eagle
+        feedback: El águila vuela, pero es un ave, no un mamífero. El único mamífero que vuela es el murciélago (**the bat**).
+      - texto: the penguin
+        feedback: El pingüino es un ave y no vuela. El único mamífero que vuela es el murciélago (**the bat**).
+
+  # Support 6 a) de la ficha (el ejemplo)
+  - tipo: elegir
+    enunciado: Which is the odd one out?
+    pregunta: penguin, ostrich, elephant, robin
+    correcta: elephant
+    incorrectas: [penguin, ostrich, robin]
+    explicacion: El pingüino, el avestruz y el petirrojo (*robin*) son aves. El elefante (**elephant**) es un mamífero.
+
+  # Reach higher 2 d) de la ficha
+  - tipo: elegir
+    enunciado: This sentence is false. Choose the correct one.
+    pregunta: Mammals have scales on their bodies.
+    correcta: Mammals have fur on their bodies.
+    incorrectas:
+      - texto: Mammals have feathers on their bodies.
+        feedback: Las plumas son de las aves. Los mamíferos tienen pelo (**fur**).
+      - texto: Mammals have fins on their bodies.
+        feedback: Las aletas son de los peces. Los mamíferos tienen pelo (**fur**).
+
+  - tipo: elegir
+    enunciado: Choose the correct word.
+    dibujo: 🐦
+    pregunta: Birds have feathers, two wings and a ___.
+    correcta: beak
+    incorrectas:
+      - texto: shell
+        feedback: La concha o el caparazón (*shell*) es de las tortugas. Las aves tienen pico (**beak**).
+      - texto: tail fin
+        feedback: Las aletas son de los peces. Las aves tienen pico (**beak**).
+
+  - tipo: clasificar
+    enunciado: Mammals or birds? Complete the table.
+    grupos:
+      - nombre: mammals
+        dibujo: 🐄
+        fichas:
+          - texto: dolphin
+            feedback: El delfín (*dolphin*) vive en el mar, pero respira con pulmones y sus crías toman leche. Es un mamífero (**mammals**).
+          - texto: bat
+            feedback: El murciélago (*bat*) vuela, pero tiene pelo y sus crías toman leche. Es un mamífero (**mammals**).
+          - texto: horse
+            feedback: El caballo (*horse*) tiene pelo y sus crías toman leche. Es un mamífero (**mammals**).
+      - nombre: birds
+        dibujo: 🐦
+        fichas:
+          - texto: penguin
+            feedback: El pingüino (*penguin*) no vuela, pero tiene plumas, alas y pico. Es un ave (**birds**).
+          - texto: ostrich
+            feedback: El avestruz (*ostrich*) no vuela, pero tiene plumas, alas y pico. Es un ave (**birds**).
+          - texto: eagle
+            feedback: El águila (*eagle*) tiene plumas, alas y pico. Es un ave (**birds**).

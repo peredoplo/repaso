@@ -1,0 +1,78 @@
+titulo: Amphibians
+subtitulo: En el agua y en la tierra
+emoji: 🐸
+ejercicios:
+  - tipo: chat
+    titulo: Los anfibios
+    mensajes:
+      - de: vega
+        texto: 'Y el último grupo: los anfibios (*amphibians*), como las ranas, los sapos y las salamandras.'
+        dibujo: 🐸
+      - de: valentina
+        texto: 'Su nombre quiere decir «doble vida»: de pequeños viven en el agua, y de mayores pueden vivir en la tierra (*on land*).'
+        dibujo: 💧 🌿
+        palabras:
+          - [on land, en la tierra]
+      - de: hugo
+        texto: 'Tienen la piel húmeda (*moist skin*), sin pelo, plumas ni escamas. Si se les seca, lo pasan mal, por eso viven cerca del agua.'
+        palabras:
+          - [moist skin, piel húmeda]
+      - de: santiago
+        texto: 'Son de sangre fría y ponen los huevos en el agua. Los huevos no tienen cáscara dura: parecen bolitas de gelatina.'
+        dibujo: 🥚 💧
+      - de: vega
+        texto: 'Las crías viven en el agua y respiran por branquias; los adultos respiran con pulmones y también por la piel.'
+
+  # Reach higher 4 b) de la ficha
+  - tipo: elegir
+    enunciado: Answer the question.
+    pregunta: Which group of vertebrates have moist skin?
+    correcta: amphibians
+    incorrectas:
+      - texto: reptiles
+        feedback: Los reptiles tienen la piel seca y con escamas. La piel húmeda es de los anfibios (**amphibians**).
+      - texto: birds
+        feedback: Las aves tienen plumas. La piel húmeda es de los anfibios (**amphibians**).
+
+  # Support 6 b) de la ficha
+  - tipo: elegir
+    enunciado: Which is the odd one out?
+    pregunta: frog, snake, tortoise, lizard
+    correcta: frog
+    incorrectas: [snake, tortoise, lizard]
+    explicacion: La serpiente, la tortuga y la lagartija son reptiles. La rana (**frog**) es un anfibio.
+
+  # Support 5 de la ficha: la tabla (Amphibians y la última fila)
+  - tipo: completar
+    enunciado: Complete the table with the words from the box.
+    frases:
+      - frase: Amphibians lay their eggs in ___.
+        respuesta: water
+        dibujo: 🐸 💧
+        feedback: Los anfibios ponen los huevos en el agua (**water**).
+      - frase: Baby amphibians live in water, but adults can live on ___.
+        respuesta: land
+        dibujo: 🌿
+        feedback: De mayores, los anfibios pueden vivir en la tierra (**land**).
+      - frase: Reptiles and amphibians all breathe with their ___.
+        respuesta: lungs
+        dibujo: 🫁
+        feedback: Los reptiles y los anfibios adultos respiran con pulmones (**lungs**).
+    sobran: [salt, fins]
+
+  - tipo: elegir
+    enunciado: True or false?
+    pregunta: Amphibians have dry, scaly skin.
+    correcta: 'false'
+    incorrectas:
+      - texto: 'true'
+        feedback: La piel seca y con escamas es de los reptiles. Los anfibios tienen la piel húmeda (*moist skin*). Es **false**.
+
+  - tipo: unir
+    enunciado: Match each group with what covers its body.
+    pares:
+      - [mammals, fur]
+      - [birds, feathers]
+      - [fish, scales and fins]
+      - [reptiles, 'dry, scaly skin']
+      - [amphibians, moist skin]

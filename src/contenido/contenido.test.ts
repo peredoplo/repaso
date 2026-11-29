@@ -107,6 +107,38 @@ describe('contenido', () => {
     }
   });
 
+  it('Natural Sciences, Unit 2: los ejercicios de las dos fichas, y la teoría en el chat', () => {
+    const tema = c.temas.get('natural-sciences/unit-2')!;
+    const todos = tema.lecciones.flatMap((l) => l.ejercicios);
+    const frases = todos.flatMap((e) => ('pregunta' in e && e.pregunta ? [e.pregunta] : 'plantilla' in e && e.plantilla ? [e.plantilla] : []));
+    // Support 1, 3, 4 y 6, Reach higher 2 y 4.
+    for (const f of [
+      'All vertebrate animals have a ___.',
+      'Most mammals are ___.',
+      'Animals can be oviparous, ovoviviparous, or viviparous.',
+      'All birds, and some mammals, can fly.',
+      'Fish breathe through their gills.',
+      'salmon, trout, dolphin, shark',
+      'The wings of birds vary according to their diet.',
+      'Fish have a shell to move through water.',
+      'Which is the only mammal that can fly?',
+      'Which group of vertebrates do sharks belong to?',
+    ]) {
+      expect(frases).toContain(f);
+    }
+    // Support 5: la tabla con las palabras del recuadro.
+    const huecos = todos.flatMap((e) => (e.tipo === 'completar' ? e.frases.map((f) => f.respuesta) : []));
+    for (const r of ['fins', 'salt', 'cold', 'dry', 'water', 'land', 'lungs', 'tadpole', 'froglet']) expect(huecos).toContain(r);
+    // Reach higher 1: el crucigrama, con las letras desordenadas.
+    const desordenar = todos.filter((e) => e.tipo === 'escribir' && e.enunciado.startsWith('Unscramble'));
+    expect(desordenar.map((e) => e.tipo === 'escribir' && e.respuestas[0])).toEqual(['carnivores', 'herbivores', 'omnivores', 'viviparous', 'oviparous']);
+    // Reach higher 5: la metamorfosis, en orden.
+    expect(todos.some((e) => e.tipo === 'ordenar' && e.solucion === 'eggs tadpole froglet frog')).toBe(true);
+    for (const id of ['vertebrados', 'que-comen', 'crias', 'relacion', 'sangre', 'mamiferos-aves', 'peces-reptiles', 'anfibios', 'metamorfosis']) {
+      expect(tema.lecciones.find((l) => l.id === id)!.ejercicios[0].tipo, id).toBe('chat');
+    }
+  });
+
 it('Social Sciences lleva los ejercicios de las dos fichas, y la teoría en el chat', () => {
     const tema = c.temas.get('social-sciences/unit-1')!;
     const todos = tema.lecciones.flatMap((l) => l.ejercicios);

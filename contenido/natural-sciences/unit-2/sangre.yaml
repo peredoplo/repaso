@@ -1,0 +1,95 @@
+titulo: Warm or cold?
+subtitulo: Sangre caliente, sangre fría y cómo respiran
+emoji: 🌡️
+ejercicios:
+  - tipo: chat
+    titulo: Sangre caliente y sangre fría
+    mensajes:
+      - de: vega
+        texto: 'Los vertebrados también son distintos por su temperatura.'
+      - de: valentina
+        texto: 'Los de sangre caliente (*warm-blooded*) controlan la temperatura de su cuerpo: siempre está calentito, haga frío o calor. Son los mamíferos y las aves.'
+        dibujo: 🐻 🐧
+        palabras:
+          - [warm-blooded, de sangre caliente]
+      - de: hugo
+        texto: 'Por eso el pingüino aguanta en el hielo: tiene plumas, grasa y sangre caliente.'
+        dibujo: 🐧 🧊
+      - de: santiago
+        texto: 'Los de sangre fría (*cold-blooded*) no pueden: su cuerpo se calienta o se enfría según el sitio donde están. Son los peces, los reptiles y los anfibios.'
+        dibujo: 🐟 🦎 🐸
+        palabras:
+          - [cold-blooded, de sangre fría]
+      - de: valentina
+        texto: 'Por eso las lagartijas toman el sol por la mañana, ¡para calentarse y poder moverse! Y por eso los reptiles no viven en los sitios muy fríos (*cold climates*).'
+        dibujo: 🦎 ☀️
+        palabras:
+          - [cold climates, climas fríos]
+      - de: vega
+        texto: 'Y para respirar, unos tienen pulmones (*lungs*), como nosotros: los mamíferos, las aves, los reptiles y los anfibios adultos.'
+        dibujo: 🫁
+        palabras:
+          - [lungs, pulmones]
+      - de: santiago
+        texto: 'Los peces respiran por las branquias (*gills*), que sacan el oxígeno del agua. Por eso, fuera del agua, se ahogan.'
+        dibujo: 🐟 💧
+        palabras:
+          - [gills, branquias]
+
+  # Support 4 b) de la ficha
+  - tipo: elegir
+    enunciado: True or false?
+    pregunta: Some vertebrates can be warm-blooded or cold-blooded.
+    correcta: 'true'
+    incorrectas:
+      - texto: 'false'
+        feedback: Unos vertebrados son de sangre caliente (mamíferos y aves) y otros, de sangre fría (peces, reptiles y anfibios). Es **true**.
+
+  # Support 4 c) de la ficha
+  - tipo: elegir
+    enunciado: True or false?
+    pregunta: Warm-blooded animals can control their body temperature.
+    correcta: 'true'
+    incorrectas:
+      - texto: 'false'
+        feedback: Eso es justo lo que quiere decir de sangre caliente (*warm-blooded*), que su cuerpo está siempre calentito. Es **true**.
+
+  # Reach higher 4 c) de la ficha
+  - tipo: elegir
+    enunciado: Answer the question.
+    pregunta: Which groups of vertebrates are warm-blooded?
+    correcta: mammals and birds
+    incorrectas:
+      - texto: fish and reptiles
+        feedback: Los peces y los reptiles son de sangre fría. Los de sangre caliente son **mammals and birds**.
+      - texto: reptiles and amphibians
+        feedback: Los reptiles y los anfibios son de sangre fría. Los de sangre caliente son **mammals and birds**.
+
+  # Support 4 d) de la ficha
+  - tipo: elegir
+    enunciado: True or false?
+    pregunta: All fish, reptiles and amphibians are cold-blooded.
+    correcta: 'true'
+    incorrectas:
+      - texto: 'false'
+        feedback: Los peces, los reptiles y los anfibios no controlan su temperatura; son de sangre fría (*cold-blooded*). Es **true**.
+
+  # Support 4 f) de la ficha
+  - tipo: elegir
+    enunciado: True or false?
+    dibujo: 🐟
+    pregunta: Fish breathe through their gills.
+    correcta: 'true'
+    incorrectas:
+      - texto: 'false'
+        feedback: Los peces respiran por las branquias (*gills*), que sacan el oxígeno del agua. Es **true**.
+
+  # Reach higher 4 d) de la ficha
+  - tipo: elegir
+    enunciado: Answer the question.
+    dibujo: 🐍 🐢 🐊
+    pregunta: Do all reptiles breathe with lungs?
+    correcta: Yes, they do.
+    incorrectas:
+      - texto: No, they don't.
+        feedback: Todos los reptiles respiran con pulmones, también las tortugas marinas y los cocodrilos, que salen a la superficie a coger aire. **Yes, they do.**

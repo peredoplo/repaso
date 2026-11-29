@@ -1,0 +1,68 @@
+titulo: Oviparous or viviparous?
+subtitulo: Huevos y crías vivas
+emoji: 🐣
+ejercicios:
+  - tipo: clasificar
+    enunciado: Oviparous or viviparous? Complete the table.
+    grupos:
+      - nombre: oviparous
+        dibujo: 🥚
+        fichas:
+          - texto: hen
+            feedback: La gallina (*hen*) es un ave y pone huevos. Es ovípara (**oviparous**).
+          - texto: crocodile
+            feedback: El cocodrilo (*crocodile*) es un reptil y pone huevos. Es ovíparo (**oviparous**).
+          - texto: frog
+            feedback: La rana (*frog*) pone sus huevos en el agua. Es ovípara (**oviparous**).
+      - nombre: viviparous
+        dibujo: 👶
+        fichas:
+          - texto: dog
+            feedback: Los cachorros nacen vivos. El perro (*dog*) es vivíparo (**viviparous**).
+          - texto: dolphin
+            feedback: El delfín (*dolphin*) es un mamífero y tiene crías vivas. Es vivíparo (**viviparous**).
+          - texto: bat
+            feedback: El murciélago (*bat*) es un mamífero y tiene crías vivas. Es vivíparo (**viviparous**).
+
+  - tipo: elegir
+    enunciado: True or false?
+    pregunta: All mammals give birth to live babies.
+    correcta: 'false'
+    incorrectas:
+      - texto: 'true'
+        feedback: Casi todos, pero no todos. El ornitorrinco y el equidna son mamíferos y ponen huevos. Es **false**.
+
+  - tipo: elegir
+    enunciado: True or false?
+    dibujo: 🐬
+    pregunta: Dolphins are viviparous.
+    correcta: 'true'
+    incorrectas:
+      - texto: 'false'
+        feedback: El delfín es un mamífero y sus crías nacen vivas. Es **true**.
+
+  - tipo: elegir
+    enunciado: Choose the correct word.
+    dibujo: 🐣
+    pregunta: When it is ready, the baby bird ___ from its egg.
+    correcta: hatches
+    incorrectas:
+      - texto: swims
+        feedback: Salir del huevo rompiendo el cascarón se dice *hatch*. El pollito **hatches**.
+      - texto: grows up
+        feedback: Salir del huevo rompiendo el cascarón se dice *hatch*. El pollito **hatches**.
+
+  - tipo: ordenar
+    enunciado: Put the words in order.
+    dibujo: 🐢 🥚
+    piezas: hatch / from eggs / The babies / of oviparous animals
+    solucion: The babies of oviparous animals hatch from eggs.
+    explicacion: 'Primero quién (*The babies of oviparous animals*), luego qué hacen (*hatch*) y al final de dónde (*from eggs*).'
+
+  - tipo: unir
+    enunciado: Match.
+    pares:
+      - [viviparous, have live babies]
+      - [oviparous, lay eggs]
+      - [ovoviviparous, eggs hatch inside the mother]
+      - [hatch, come out of the egg]

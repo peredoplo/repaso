@@ -1,0 +1,58 @@
+titulo: The crossword
+subtitulo: Las palabras del crucigrama
+emoji: 🧩
+ejercicios:
+  # Reach higher 1 de la ficha: el crucigrama, 1
+  - tipo: escribir
+    enunciado: 'Unscramble the letters: **vorcarinse**'
+    plantilla: Animals that only eat other animals are ___.
+    respuestas: [carnivores]
+    explicacion: Con las letras *vorcarinse* se escribe **carnivores**, los que solo comen otros animales.
+
+  # Reach higher 1 de la ficha: el crucigrama, 2
+  - tipo: escribir
+    enunciado: 'Unscramble the letters: **breviohers**'
+    plantilla: Animals that only eat plants are ___.
+    respuestas: [herbivores]
+    explicacion: Con las letras *breviohers* se escribe **herbivores**, los que solo comen plantas.
+
+  # Reach higher 1 de la ficha: el crucigrama, 3
+  - tipo: escribir
+    enunciado: 'Unscramble the letters: **voiremnos**'
+    plantilla: Animals that eat both plants and animals are ___.
+    respuestas: [omnivores]
+    explicacion: Con las letras *voiremnos* se escribe **omnivores**, los que comen de todo.
+
+  # Reach higher 1 de la ficha: el crucigrama, 4
+  - tipo: escribir
+    enunciado: 'Unscramble the letters: **pirovusavi**'
+    plantilla: Animals that give birth to live young are ___.
+    respuestas: [viviparous]
+    explicacion: Con las letras *pirovusavi* se escribe **viviparous**, los que tienen crías vivas.
+
+  # Reach higher 1 de la ficha: el crucigrama, 5
+  - tipo: escribir
+    enunciado: 'Unscramble the letters: **upsoviaro**'
+    plantilla: Animals that lay eggs are ___.
+    respuestas: [oviparous]
+    explicacion: Con las letras *upsoviaro* se escribe **oviparous**, los que ponen huevos.
+
+  # Reach higher 1 de la ficha: la definición de la palabra clave
+  - tipo: elegir
+    enunciado: Choose the definition.
+    pregunta: Vertebrates are…
+    correcta: animals that have a backbone.
+    incorrectas:
+      - texto: animals that have feathers.
+        feedback: Plumas solo tienen las aves. Los vertebrados son los animales con columna vertebral (**animals that have a backbone**).
+      - texto: animals that lay eggs.
+        feedback: Los que ponen huevos son los ovíparos. Los vertebrados son los animales con columna vertebral (**animals that have a backbone**).
+
+  - tipo: unir
+    enunciado: Match.
+    pares:
+      - [carnivores, only eat other animals]
+      - [herbivores, only eat plants]
+      - [omnivores, eat plants and animals]
+      - [viviparous, give birth to live young]
+      - [oviparous, lay eggs]

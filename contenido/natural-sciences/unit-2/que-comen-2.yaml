@@ -1,0 +1,92 @@
+titulo: Teeth and beaks
+subtitulo: Carnívoros, herbívoros y omnívoros
+emoji: 🦷
+ejercicios:
+  - tipo: clasificar
+    enunciado: Herbivores, carnivores or omnivores? Complete the table.
+    grupos:
+      - nombre: herbivores
+        dibujo: 🌿
+        fichas:
+          - texto: cow
+            feedback: La vaca (*cow*) solo come hierba. Es herbívora (**herbivores**).
+          - texto: horse
+            feedback: El caballo (*horse*) solo come plantas. Es herbívoro (**herbivores**).
+          - texto: sheep
+            feedback: La oveja (*sheep*) solo come hierba. Es herbívora (**herbivores**).
+      - nombre: carnivores
+        dibujo: 🍖
+        fichas:
+          - texto: lion
+            feedback: El león (*lion*) solo come otros animales. Es carnívoro (**carnivores**).
+          - texto: eagle
+            feedback: El águila (*eagle*) caza otros animales. Es carnívora (**carnivores**).
+          - texto: shark
+            feedback: El tiburón (*shark*) come peces y otros animales. Es carnívoro (**carnivores**).
+      - nombre: omnivores
+        dibujo: 🍽️
+        fichas:
+          - texto: pig
+            feedback: El cerdo (*pig*) come de todo, plantas y animales. Es omnívoro (**omnivores**).
+          - texto: bear
+            feedback: El oso (*bear*) come frutas, miel, peces… de todo. Es omnívoro (**omnivores**).
+
+  # Support 6 c) de la ficha
+  - tipo: elegir
+    enunciado: Which is the odd one out?
+    pregunta: lion, pelican, eagle, horse
+    correcta: horse
+    incorrectas: [lion, pelican, eagle]
+    explicacion: El león, el pelícano y el águila comen otros animales (son *carnivores*). El caballo (**horse**) solo come plantas.
+
+  # Support 6 e) de la ficha
+  - tipo: elegir
+    enunciado: Which is the odd one out?
+    pregunta: deer, cow, pig, sheep
+    correcta: pig
+    incorrectas: [deer, cow, sheep]
+    explicacion: El ciervo, la vaca y la oveja solo comen plantas (son *herbivores*). El cerdo (**pig**) come de todo.
+
+  # Reach higher 2 b) de la ficha
+  - tipo: elegir
+    enunciado: This sentence is false. Choose the correct one.
+    pregunta: The wings of birds vary according to their diet.
+    correcta: The beaks of birds vary according to their diet.
+    incorrectas:
+      - texto: The feathers of birds vary according to their diet.
+        feedback: Lo que cambia según lo que comen las aves es el pico (**beaks**), no las plumas.
+      - texto: The legs of birds vary according to their diet.
+        feedback: Lo que cambia según lo que comen las aves es el pico (**beaks**), no las patas.
+
+  # Reach higher 2 c) de la ficha
+  - tipo: elegir
+    enunciado: This sentence is false. Choose the correct one.
+    pregunta: Animals that eat other animals have small, flat teeth.
+    correcta: Animals that eat other animals have big, sharp teeth.
+    incorrectas:
+      - texto: Animals that eat other animals have no teeth.
+        feedback: Los carnívoros sí tienen dientes, grandes y afilados (**big, sharp teeth**), para cortar la carne.
+      - texto: Animals that eat plants have big, sharp teeth.
+        feedback: Los herbívoros tienen los dientes planos, para masticar. Los grandes y afilados son de los que comen otros animales.
+
+  # Reach higher 4 a) de la ficha
+  - tipo: elegir
+    enunciado: Answer the question.
+    pregunta: How are animals classified according to what they eat?
+    correcta: carnivores, herbivores and omnivores
+    incorrectas:
+      - texto: mammals, birds and fish
+        feedback: Esos son grupos de vertebrados. Según lo que comen, son **carnivores, herbivores and omnivores**.
+      - texto: oviparous and viviparous
+        feedback: Eso es según cómo nacen sus crías. Según lo que comen, son **carnivores, herbivores and omnivores**.
+
+  # Reach higher 3 de la ficha (la última fila de la tabla)
+  - tipo: elegir
+    enunciado: Which animal best fits the description?
+    pregunta: an animal that eats both other animals and plants
+    correcta: bear
+    incorrectas:
+      - texto: cow
+        feedback: La vaca solo come plantas. El que come de todo es el oso (**bear**).
+      - texto: shark
+        feedback: El tiburón solo come otros animales. El que come de todo es el oso (**bear**).

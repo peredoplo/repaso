@@ -1,0 +1,110 @@
+titulo: Fish and reptiles
+subtitulo: Aletas, escamas y caparazones
+emoji: 🐟
+ejercicios:
+  - tipo: chat
+    titulo: Peces y reptiles
+    mensajes:
+      - de: santiago
+        texto: 'Ahora los peces (*fish*). Viven en el agua: en agua dulce (*fresh water*), como la de los ríos, o en agua salada (*salt water*), como la del mar.'
+        dibujo: 🐟 🏞️ 🌊
+        palabras:
+          - [fresh water, agua dulce]
+          - [salt water, agua salada]
+      - de: santiago
+        texto: 'Nadan con las aletas (*fins*) y la cola (*tail*), respiran por branquias, tienen escamas (*scales*) y casi todos ponen huevos. El tiburón también es un pez.'
+        dibujo: 🐠 🦈
+        palabras:
+          - [fins, aletas]
+          - [tail, cola]
+          - [scales, escamas]
+      - de: hugo
+        texto: '¿Y el delfín? Vive en el mar y nada como un pez…'
+        dibujo: 🐬
+      - de: valentina
+        texto: '¡Trampa! El delfín es un mamífero: respira con pulmones, sale a coger aire, y sus crías toman leche.'
+      - de: vega
+        texto: 'Los reptiles (*reptiles*) tienen la piel seca y con escamas (*dry, scaly skin*), respiran con pulmones y casi todos ponen huevos. Muchos reptan, como las serpientes.'
+        dibujo: 🐍 🦎 🐊
+        palabras:
+          - ['dry, scaly skin', piel seca y con escamas]
+      - de: valentina
+        texto: 'Y las tortugas son reptiles con concha o caparazón (*shell*) para protegerse.'
+        dibujo: 🐢
+        palabras:
+          - [shell, 'concha, caparazón']
+
+  # Support 5 de la ficha: la tabla (Fish y Reptiles); las palabras de los anfibios sobran aquí
+  - tipo: completar
+    enunciado: Complete the table with the words from the box.
+    frases:
+      - frase: Fish all have ___ or tails to swim with.
+        respuesta: fins
+        dibujo: 🐟
+        feedback: Los peces nadan con las aletas (**fins**) o la cola.
+      - frase: Fish can live in fresh or ___ water.
+        respuesta: salt
+        dibujo: 🌊
+        feedback: Los peces viven en agua dulce (*fresh water*) o salada (**salt water**).
+      - frase: Reptiles cannot live in ___ climates.
+        respuesta: cold
+        dibujo: 🦎
+        feedback: Los reptiles son de sangre fría y necesitan el calor del sol. No viven en climas fríos (**cold**).
+      - frase: Reptiles have ___, scaly skin.
+        respuesta: dry
+        dibujo: 🐍
+        feedback: Los reptiles tienen la piel seca (**dry**) y con escamas.
+    sobran: [land, lungs]
+
+  # Reach higher 4 f) de la ficha
+  - tipo: elegir
+    enunciado: Answer the question.
+    dibujo: 🦈
+    pregunta: Which group of vertebrates do sharks belong to?
+    correcta: fish
+    incorrectas:
+      - texto: mammals
+        feedback: Los delfines y las ballenas sí son mamíferos, pero el tiburón respira por branquias y tiene aletas. Es un pez (**fish**).
+      - texto: reptiles
+        feedback: Los reptiles respiran con pulmones. El tiburón respira por branquias y tiene aletas. Es un pez (**fish**).
+
+  # Support 6 d) de la ficha
+  - tipo: elegir
+    enunciado: Which is the odd one out?
+    pregunta: salmon, trout, dolphin, shark
+    correcta: dolphin
+    incorrectas: [salmon, trout, shark]
+    explicacion: El salmón, la trucha (*trout*) y el tiburón son peces. El delfín (**dolphin**) es un mamífero.
+
+  # Reach higher 2 e) de la ficha
+  - tipo: elegir
+    enunciado: This sentence is false. Choose the correct one.
+    pregunta: Fish have a shell to move through water.
+    correcta: Fish have fins to move through water.
+    incorrectas:
+      - texto: Fish have wings to move through water.
+        feedback: Las alas son de las aves. Los peces nadan con aletas (**fins**).
+      - texto: Fish have legs to move through water.
+        feedback: Los peces no tienen patas. Nadan con aletas (**fins**).
+
+  # Reach higher 2 a) de la ficha
+  - tipo: elegir
+    enunciado: This sentence is false. Choose the correct one.
+    pregunta: All reptiles are carnivores or herbivores.
+    correcta: Reptiles can be carnivores, herbivores or omnivores.
+    incorrectas:
+      - texto: All reptiles are herbivores.
+        feedback: El cocodrilo y muchas serpientes comen otros animales. Hay reptiles carnívoros, herbívoros y también omnívoros, como algunas tortugas.
+      - texto: All reptiles are carnivores.
+        feedback: Las tortugas de tierra comen plantas. Hay reptiles carnívoros, herbívoros y también omnívoros, como algunas tortugas.
+
+  - tipo: elegir
+    enunciado: Choose the correct word.
+    dibujo: 🐢
+    pregunta: Tortoises are reptiles with a ___.
+    correcta: shell
+    incorrectas:
+      - texto: beak
+        feedback: El pico es de las aves. Las tortugas tienen caparazón (**shell**).
+      - texto: fur
+        feedback: El pelo es de los mamíferos. Las tortugas tienen caparazón (**shell**).

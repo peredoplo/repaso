@@ -1,0 +1,121 @@
+titulo: Living together
+subtitulo: Moverse, vivir en grupo y comunicarse
+emoji: 🦓
+ejercicios:
+  - tipo: chat
+    titulo: La relación
+    mensajes:
+      - de: santiago
+        texto: 'La tercera función es la relación (*interaction*): cómo se mueven, cómo viven con los demás y cómo se comunican y se defienden.'
+      - de: hugo
+        texto: 'Para moverse (*moving*) usan sus extremidades (*limbs*): las patas, para andar y saltar; las alas (*wings*), para volar; y las aletas (*fins*), para nadar.'
+        dibujo: 🐎 🦅 🐟
+        palabras:
+          - [moving, movimiento]
+          - [limbs, extremidades]
+          - [wings, alas]
+          - [fins, aletas]
+      - de: valentina
+        texto: '¡Y las serpientes no tienen patas! Se arrastran por el suelo: reptan (*slither*).'
+        dibujo: 🐍
+        palabras:
+          - [slither, reptar]
+      - de: vega
+        texto: 'Unos animales viven solos (*alone*), como el rinoceronte o el tigre. Otros viven en grupo: las cebras y los elefantes, en manadas (*herds*), y muchos peces, en bancos (*schools*).'
+        dibujo: 🦏 🐅 🦓🦓 🐟🐟🐟
+        palabras:
+          - [alone, solo]
+          - [herds, manadas]
+          - [schools, bancos de peces]
+      - de: hugo
+        texto: '¿Bancos (*schools*)? ¿Como el cole? ¿Los peces van a clase?'
+      - de: vega
+        texto: '¡Ja, ja! En inglés, un banco de peces se dice igual que un colegio.'
+      - de: santiago
+        texto: 'También usan los sonidos (*sound*): el león ruge para defender su territorio, y muchas ranas y pájaros cantan para atraer a las hembras.'
+        dibujo: 🦁 🐸 🐦
+        palabras:
+          - [sound, sonido]
+      - de: valentina
+        texto: 'Y algunos se esconden con el camuflaje (*camouflage*): tienen el color de lo que les rodea para que no los vean sus depredadores (*predators*), los animales que los cazan. El camaleón hasta cambia de color.'
+        dibujo: 🦎 🌿
+        palabras:
+          - [camouflage, camuflaje]
+          - [predators, depredadores]
+
+  # Reach higher 3 de la ficha (el ejemplo)
+  - tipo: elegir
+    enunciado: Which animal best fits the description?
+    pregunta: an animal that lives alone
+    correcta: rhinoceros
+    incorrectas:
+      - texto: zebra
+        feedback: Las cebras viven en manadas. El que vive solo es el rinoceronte (**rhinoceros**).
+      - texto: elephant
+        feedback: Los elefantes viven en manadas. El que vive solo es el rinoceronte (**rhinoceros**).
+
+  # Reach higher 3 de la ficha
+  - tipo: elegir
+    enunciado: Which animal best fits the description?
+    pregunta: an animal that lives in groups or herds
+    correcta: zebra
+    incorrectas:
+      - texto: tiger
+        feedback: El tigre vive solo. La que vive en manada es la cebra (**zebra**).
+      - texto: rhinoceros
+        feedback: El rinoceronte vive solo. La que vive en manada es la cebra (**zebra**).
+
+  # Reach higher 3 de la ficha
+  - tipo: elegir
+    enunciado: Which animal best fits the description?
+    pregunta: an animal that uses sound to protect its territory
+    correcta: lion
+    incorrectas:
+      - texto: salmon
+        feedback: Los peces no rugen. El león (**lion**) ruge para avisar de que ese sitio es suyo.
+      - texto: snake
+        feedback: La serpiente no ruge. El león (**lion**) ruge para avisar de que ese sitio es suyo.
+
+  # Reach higher 3 de la ficha
+  - tipo: elegir
+    enunciado: Which animal best fits the description?
+    pregunta: an animal that uses sound to attract females
+    correcta: frog
+    incorrectas:
+      - texto: shark
+        feedback: Los tiburones no cantan. Las ranas macho (**frog**) croan para atraer a las hembras.
+      - texto: snake
+        feedback: Las serpientes no cantan. Las ranas macho (**frog**) croan para atraer a las hembras.
+
+  # Reach higher 3 de la ficha
+  - tipo: elegir
+    enunciado: Which animal best fits the description?
+    pregunta: an animal that uses fins and its tail to move through water
+    correcta: salmon
+    incorrectas:
+      - texto: eagle
+        feedback: El águila vuela con sus alas. El que nada con aletas y cola es el salmón (**salmon**), un pez.
+      - texto: horse
+        feedback: El caballo anda con sus patas. El que nada con aletas y cola es el salmón (**salmon**), un pez.
+
+  - tipo: elegir
+    enunciado: Answer the question.
+    dibujo: 🐍
+    pregunta: How do snakes move?
+    correcta: They slither.
+    incorrectas:
+      - texto: They fly.
+        feedback: Las serpientes no tienen alas. Se arrastran por el suelo (**they slither**).
+      - texto: They swim with fins.
+        feedback: Las aletas son de los peces. Las serpientes se arrastran (**they slither**).
+
+  - tipo: elegir
+    enunciado: Answer the question.
+    dibujo: 🦎 🌿
+    pregunta: Why do some animals use camouflage?
+    correcta: To hide from predators.
+    incorrectas:
+      - texto: To attract females.
+        feedback: Para atraer a las hembras usan los sonidos o los colores vistosos. El camuflaje sirve para esconderse (**to hide from predators**).
+      - texto: To find water.
+        feedback: El camuflaje sirve para que no los vean, para esconderse de sus depredadores (**to hide from predators**).

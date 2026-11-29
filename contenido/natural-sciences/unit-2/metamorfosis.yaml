@@ -1,0 +1,92 @@
+titulo: The life cycle of a frog
+subtitulo: La metamorfosis
+emoji: 🔄
+ejercicios:
+  - tipo: chat
+    titulo: De huevo a rana
+    mensajes:
+      - de: santiago
+        texto: 'Las ranas cambian muchísimo al crecer. Ese cambio se llama metamorfosis (*metamorphosis*).'
+        palabras:
+          - [metamorphosis, metamorfosis]
+      - de: hugo
+        texto: 'Primero, la rana pone los huevos (*eggs*) en el agua.'
+        dibujo: 🥚 💧
+        palabras:
+          - [eggs, huevos]
+      - de: valentina
+        texto: 'Segundo, de cada huevo sale un renacuajo (*tadpole*). Parece un pececito: tiene cola, no tiene patas y respira por branquias (*gills*).'
+        dibujo: 🐟
+        palabras:
+          - [tadpole, renacuajo]
+          - [gills, branquias]
+      - de: vega
+        texto: 'Tercero, al renacuajo le salen las patas, primero las de atrás y luego las de delante, y la cola se le va haciendo pequeña. Ya es una rana joven (*froglet*).'
+        palabras:
+          - [froglet, rana joven]
+      - de: hugo
+        texto: 'Y cuarto, se le quita la cola, respira con pulmones (*lungs*) y sale del agua. ¡Ya es una rana (*frog*) adulta!'
+        dibujo: 🐸
+        palabras:
+          - [frog, rana]
+      - de: santiago
+        texto: 'Luego la rana adulta pone huevos, y todo empieza otra vez. Por eso el ciclo de vida (*life cycle*) se dibuja en círculo.'
+        dibujo: 🔄
+        palabras:
+          - [life cycle, ciclo de vida]
+
+  # Reach higher 5 de la ficha (numerar la metamorfosis)
+  - tipo: ordenar
+    enunciado: Put the metamorphosis in the correct order.
+    dibujo: 🥚 🐸
+    piezas: froglet / eggs / frog / tadpole
+    solucion: eggs tadpole froglet frog
+    explicacion: 'Primero los huevos (*eggs*); de cada uno sale un renacuajo (*tadpole*); le salen las patas y es una rana joven (*froglet*); y al final, la rana (*frog*).'
+
+  # Reach higher 5 de la ficha (describir la metamorfosis)
+  - tipo: completar
+    enunciado: Describe the metamorphosis. Complete the sentences with the words from the box.
+    frases:
+      - frase: The frog lays its ___ in water.
+        respuesta: eggs
+        feedback: Lo primero, la rana pone los huevos (**eggs**) en el agua.
+      - frase: A ___ hatches from each egg.
+        respuesta: tadpole
+        feedback: De cada huevo sale un renacuajo (**tadpole**).
+      - frase: The tadpole breathes with ___.
+        respuesta: gills
+        feedback: El renacuajo vive en el agua y respira por branquias (**gills**), como los peces.
+      - frase: Its legs grow and it becomes a ___.
+        respuesta: froglet
+        feedback: Con patas y un poco de cola, es una rana joven (**froglet**).
+      - frase: The adult frog breathes with ___ and can live on land.
+        respuesta: lungs
+        feedback: La rana adulta respira con pulmones (**lungs**) y puede salir del agua.
+
+  - tipo: elegir
+    enunciado: Choose the correct word.
+    pregunta: The change from tadpole to frog is called ___.
+    correcta: metamorphosis
+    incorrectas:
+      - texto: camouflage
+        feedback: El camuflaje es esconderse con el color. El cambio de renacuajo a rana es la metamorfosis (**metamorphosis**).
+      - texto: interaction
+        feedback: La relación es una función vital. El cambio de renacuajo a rana es la metamorfosis (**metamorphosis**).
+
+  - tipo: elegir
+    enunciado: True or false?
+    pregunta: A tadpole has legs and no tail.
+    correcta: 'false'
+    incorrectas:
+      - texto: 'true'
+        feedback: Es al revés. El renacuajo tiene cola y no tiene patas; las patas le salen después. Es **false**.
+
+  - tipo: elegir
+    enunciado: Answer the question.
+    pregunta: What comes after the tadpole?
+    correcta: the froglet
+    incorrectas:
+      - texto: the eggs
+        feedback: Los huevos van antes del renacuajo. Después viene la rana joven (**the froglet**).
+      - texto: the frog
+        feedback: Antes de ser rana adulta, el renacuajo es una rana joven (**the froglet**), con patas y algo de cola.
