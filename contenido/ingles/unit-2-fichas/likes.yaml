@@ -1,0 +1,73 @@
+# Vocabulary 2, ejercicio 2: «Read and complete», la tabla de lo que les gusta a Jenny, Jimmy, Sue y Bob (soluciones:
+# Jenny likes rice and vegetables, doesn't like chicken; Jimmy likes ice cream, doesn't like biscuits or pancakes;
+# Sue likes fruit, doesn't like mushrooms or bread; Bob likes crisps and pasta, doesn't like salad).
+titulo: Jenny, Jimmy, Sue and Bob
+subtitulo: Read and complete
+emoji: 👍
+ejercicios:
+  - tipo: recuerda
+    titulo: ¿Qué les gusta?
+    texto: |
+      👍 = *likes* (le gusta)   👎 = *doesn't like* (no le gusta)
+      **Jenny**: 👍 🍚 🥕 · 👎 🍗
+      **Jimmy**: 👍 🍦 · 👎 🍪 🥞
+      **Sue**: 👍 🍎🍉 · 👎 🍄 🍞
+      **Bob**: 👍 🥔🛍️ 🍝 · 👎 🥗
+    ejemplos:
+      - Jenny likes rice and vegetables. She doesn't like chicken.
+
+  # 1 y 2 de la ficha
+  - tipo: completar
+    enunciado: Mira la tabla y completa con las palabras del recuadro.
+    frases:
+      - { frase: Jenny likes rice and ___., respuesta: vegetables, dibujo: 👍🍚🥕, feedback: 'A Jenny le gustan el arroz y las verduras: **vegetables**.' }
+      - { frase: She doesn't like ___., respuesta: chicken, dibujo: 👎🍗, feedback: 'A Jenny no le gusta el pollo: **chicken**.' }
+      - { frase: Jimmy likes ___., respuesta: ice cream, dibujo: 👍🍦, feedback: 'A Jimmy le gusta el helado: **ice cream**.' }
+      - { frase: He doesn't like biscuits or ___., respuesta: pancakes, dibujo: 👎🍪🥞, feedback: 'A Jimmy no le gustan las galletas ni las tortitas: **pancakes**.' }
+
+  # 3 y 4 de la ficha
+  - tipo: completar
+    enunciado: Mira la tabla y completa con las palabras del recuadro.
+    frases:
+      - { frase: Sue likes ___., respuesta: fruit, dibujo: 👍🍎🍉, feedback: 'A Sue le gusta la fruta: **fruit**.' }
+      - { frase: She doesn't like mushrooms or ___., respuesta: bread, dibujo: 👎🍄🍞, feedback: 'A Sue no le gustan los champiñones ni el pan: **bread**.' }
+      - { frase: Bob likes ___ and pasta., respuesta: crisps, dibujo: 👍🥔🛍️🍝, feedback: 'A Bob le gustan las patatas de bolsa y la pasta: **crisps**.' }
+      - { frase: He doesn't like ___., respuesta: salad, dibujo: 👎🥗, feedback: 'A Bob no le gusta la ensalada: **salad**.' }
+
+  - tipo: elegir
+    enunciado: Mira la tabla y elige.
+    dibujo: 👍🍦 👎🍪🥞
+    pregunta: Jimmy ___ biscuits.
+    correcta: doesn't like
+    incorrectas:
+      - texto: likes
+        feedback: 'A Jimmy no le gustan las galletas 👎🍪: **doesn''t like**.'
+
+  - tipo: elegir
+    enunciado: Mira la tabla y elige.
+    dibujo: 👍🍎🍉 👎🍄🍞
+    pregunta: Sue doesn't like ___.
+    correcta: mushrooms
+    incorrectas:
+      - texto: fruit
+        feedback: 'La fruta sí le gusta a Sue 👍. No le gustan los champiñones: **mushrooms**.'
+      - texto: ice cream
+        feedback: 'El helado es lo que le gusta a Jimmy. A Sue no le gustan los champiñones: **mushrooms**.'
+
+  - tipo: elegir
+    enunciado: ¿A quién le gusta?
+    dibujo: 👍🥔🛍️🍝
+    pregunta: ___ likes crisps and pasta.
+    correcta: Bob
+    incorrectas:
+      - texto: Jenny
+        feedback: 'A Jenny le gustan el arroz y las verduras. Las patatas de bolsa y la pasta, a **Bob**.'
+      - texto: Sue
+        feedback: 'A Sue le gusta la fruta. Las patatas de bolsa y la pasta, a **Bob**.'
+
+  - tipo: ordenar
+    enunciado: Ordena la frase sobre Jenny.
+    dibujo: 👎🍗
+    piezas: like / She / chicken / doesn't
+    solucion: She doesn't like chicken.
+    explicacion: 'Con *she*: *She doesn''t like…*, y detrás lo que no le gusta.'

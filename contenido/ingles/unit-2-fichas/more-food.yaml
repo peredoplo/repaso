@@ -1,0 +1,68 @@
+# Vocabulary 2, ejercicio 1: «Find and circle six foods. Then write» (1 chicken, 2 fruit, 3 crisps, 4 vegetables,
+# 5 ice cream, 6 biscuits). La tira de letras no se puede leer en voz alta: aquí se escribe mirando el dibujo.
+titulo: Find and write
+subtitulo: Vocabulary 2
+emoji: 🔎
+ejercicios:
+  - tipo: unir
+    enunciado: Une cada dibujo con su palabra.
+    pares:
+      - ['🍗', chicken]
+      - ['🍎🍇', fruit]
+      - ['🥕🥦', vegetables]
+      - ['🍦', ice cream]
+      - ['🍪', biscuits]
+
+  # 2 de la ficha
+  - tipo: escribir
+    enunciado: Mira el dibujo y escribe la palabra.
+    dibujo: 🍎🍇🍌
+    plantilla: It's ___.
+    respuestas: [fruit]
+    errores:
+      - { igual: fruits, feedback: 'Aquí va sin -s, porque no se cuenta: **fruit**.' }
+    explicacion: 'La fruta es **fruit**.'
+
+  # 3 de la ficha
+  - tipo: escribir
+    enunciado: Son patatas fritas de bolsa. Escribe la palabra.
+    dibujo: 🥔🛍️
+    plantilla: They're ___.
+    respuestas: [crisps]
+    errores:
+      - { igual: chips, feedback: '*chips* son las patatas fritas del plato 🍟. Las de bolsa son **crisps**.' }
+    explicacion: 'Las patatas fritas de bolsa son **crisps**.'
+
+  # 4 de la ficha
+  - tipo: escribir
+    enunciado: Mira el dibujo y escribe la palabra.
+    dibujo: 🥕🥦🫑
+    plantilla: They're ___.
+    respuestas: [vegetables]
+    explicacion: 'Las verduras son **vegetables**.'
+
+  # 5 de la ficha
+  - tipo: escribir
+    enunciado: Mira el dibujo y escribe la palabra.
+    dibujo: 🍨
+    plantilla: It's ___.
+    respuestas: [ice cream, icecream]
+    explicacion: 'El helado es **ice cream**, dos palabras.'
+
+  # 6 de la ficha
+  - tipo: escribir
+    enunciado: Mira el dibujo y escribe la palabra.
+    dibujo: 🍪
+    plantilla: They're ___.
+    respuestas: [biscuits]
+    explicacion: 'Las galletas son **biscuits**, con -cuits.'
+
+  - tipo: elegir
+    enunciado: ¿Qué es?
+    dibujo: 🍗
+    correcta: chicken
+    incorrectas:
+      - texto: kitchen
+        feedback: '*kitchen* es la cocina. El pollo es **chicken**.'
+      - texto: crisps
+        feedback: '*crisps* son las patatas de bolsa. El pollo es **chicken**.'

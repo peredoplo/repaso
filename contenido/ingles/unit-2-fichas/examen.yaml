@@ -1,0 +1,7 @@
+# Examen de prueba: 12 preguntas al azar de las fichas, con nota al final. Cada vez sale distinto.
+titulo: Examen de prueba
+subtitulo: Como el del cole, con nota
+emoji: 🏆
+examen:
+  de: [look-and-write, read-and-circle, more-food, likes, true-or-false, shopping-bag, shop, shop-2, party, party-2]
+  preguntas: 12

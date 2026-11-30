@@ -1,0 +1,68 @@
+# Vocabulary 1, ejercicio 1: «Look and write», las 12 comidas con su recuadro (1 pasta, 2 salad, 3 mushrooms, 4 rice,
+# 5 tomato sauce, 6 tuna, 7 bread, 8 strawberries, 9 pancakes, 10 cheese, 11 chocolate, 12 sandwiches).
+titulo: Look and write
+subtitulo: Vocabulary 1
+emoji: 📝
+ejercicios:
+  - tipo: chat
+    titulo: Las fichas de los profes
+    mensajes:
+      - de: vega
+        texto: 'Los profes han puesto en el aula virtual cuatro fichas de la unidad 2: dos de vocabulario (*Vocabulary*) y dos de gramática (*Grammar*).'
+        dibujo: 📄📄📄📄
+      - de: hugo
+        texto: 'Aquí están todos sus ejercicios. Primero, mirar el dibujo y escribir (*Look and write*) las doce comidas.'
+        dibujo: 🍝🥗🍄🍚🍅🐟🍞🍓🥞🧀🍫🥪
+      - de: valentina
+        texto: '¡Fácil! Las palabras están en el recuadro: solo hay que ponerlas en su sitio.'
+
+  # 1 a 4 de la ficha
+  - tipo: completar
+    enunciado: Mira cada dibujo y pon su palabra.
+    frases:
+      - { frase: It's ___., respuesta: pasta, dibujo: 🍝, feedback: 'La pasta es **pasta**.' }
+      - { frase: It's ___., respuesta: salad, dibujo: 🥗, feedback: 'La ensalada es **salad**.' }
+      - { frase: They're ___., respuesta: mushrooms, dibujo: 🍄, feedback: 'Los champiñones son **mushrooms**.' }
+      - { frase: It's ___., respuesta: rice, dibujo: 🍚, feedback: 'El arroz es **rice**.' }
+
+  # 5 a 8 de la ficha
+  - tipo: completar
+    enunciado: Mira cada dibujo y pon su palabra.
+    frases:
+      - { frase: It's ___., respuesta: tomato sauce, dibujo: 🍅, feedback: 'La salsa de tomate es **tomato sauce**.' }
+      - { frase: It's ___., respuesta: tuna, dibujo: 🐟, feedback: 'El atún es **tuna**.' }
+      - { frase: It's ___., respuesta: bread, dibujo: 🍞, feedback: 'El pan es **bread**.' }
+      - { frase: They're ___., respuesta: strawberries, dibujo: 🍓, feedback: 'Las fresas son **strawberries**.' }
+
+  # 9 a 12 de la ficha
+  - tipo: completar
+    enunciado: Mira cada dibujo y pon su palabra.
+    frases:
+      - { frase: They're ___., respuesta: pancakes, dibujo: 🥞, feedback: 'Las tortitas son **pancakes**.' }
+      - { frase: It's ___., respuesta: cheese, dibujo: 🧀, feedback: 'El queso es **cheese**.' }
+      - { frase: It's ___., respuesta: chocolate, dibujo: 🍫, feedback: 'El chocolate es **chocolate**.' }
+      - { frase: They're ___., respuesta: sandwiches, dibujo: 🥪, feedback: 'Los sándwiches son **sandwiches**.' }
+
+  # Ahora sin recuadro, escribiendo
+  - tipo: escribir
+    enunciado: Mira el dibujo y escribe la palabra.
+    dibujo: 🍓
+    plantilla: They're ___.
+    respuestas: [strawberries]
+    errores:
+      - { igual: strawberrys, feedback: 'Acaba en -ies: **strawberries**.' }
+    explicacion: 'Las fresas son **strawberries**, con doble r y acabado en -ies.'
+
+  - tipo: escribir
+    enunciado: Mira el dibujo y escribe la palabra.
+    dibujo: 🍄
+    plantilla: They're ___.
+    respuestas: [mushrooms]
+    explicacion: 'Los champiñones son **mushrooms**, con -sh- y doble o.'
+
+  - tipo: escribir
+    enunciado: Mira el dibujo y escribe la palabra.
+    dibujo: 🧀
+    plantilla: It's ___.
+    respuestas: [cheese]
+    explicacion: 'El queso es **cheese**, con doble e.'

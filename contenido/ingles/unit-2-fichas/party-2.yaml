@@ -1,0 +1,75 @@
+# Grammar 2, ejercicio 2, del 4 al 6: lo que no hay en la fiesta de Adam. Soluciones de los profes:
+# 4 Are there any vegetables? No, there aren't. 5 Is there any tuna? No, there isn't. 6 Are there any biscuits? No, there aren't.
+titulo: No vegetables!
+subtitulo: Grammar 2 · Write questions and answers
+emoji: 🎈
+ejercicios:
+  # 4 de la ficha
+  - tipo: ordenar
+    enunciado: Forma la pregunta. ¡Sobra una ficha!
+    dibujo: ❌ 🥕🥦
+    piezas: Is / Are / there / any / vegetables
+    sobran: [Is]
+    solucion: Are there any vegetables?
+    explicacion: '*vegetables* va en plural: *Are there any vegetables?*'
+
+  - tipo: escribir
+    enunciado: Mira la lista de Adam y completa la respuesta.
+    dibujo: ❌ 🥕🥦
+    pregunta: Are there any vegetables?
+    plantilla: No, there ___.
+    respuestas: [aren't, are not]
+    errores:
+      - { igual: isn't, feedback: 'Se pregunta con *Are*: *No, there* **aren''t**.' }
+      - { igual: are, feedback: 'No hay verduras ❌: *No, there* **aren''t**.' }
+    explicacion: 'No hay verduras y se pregunta con *Are*: *No, there aren''t.*'
+
+  # 5 de la ficha
+  - tipo: ordenar
+    enunciado: Forma la pregunta. ¡Sobra una ficha!
+    dibujo: ❌ 🐟
+    piezas: Is / Are / there / any / tuna
+    sobran: [Are]
+    solucion: Is there any tuna?
+    explicacion: '*tuna* no se cuenta: *Is there any tuna?*'
+
+  - tipo: escribir
+    enunciado: Mira la lista de Adam y completa la respuesta.
+    dibujo: ❌ 🐟
+    pregunta: Is there any tuna?
+    plantilla: No, there ___.
+    respuestas: [isn't, is not]
+    errores:
+      - { igual: aren't, feedback: 'Se pregunta con *Is*: *No, there* **isn''t**.' }
+      - { igual: is, feedback: 'No hay atún ❌: *No, there* **isn''t**.' }
+    explicacion: 'No hay atún y se pregunta con *Is*: *No, there isn''t.*'
+
+  # 6 de la ficha
+  - tipo: ordenar
+    enunciado: Forma la pregunta. ¡Sobra una ficha!
+    dibujo: ❌ 🍪
+    piezas: Is / Are / there / any / biscuits
+    sobran: [Is]
+    solucion: Are there any biscuits?
+    explicacion: '*biscuits* va en plural: *Are there any biscuits?*'
+
+  - tipo: elegir
+    enunciado: Mira la lista de Adam y elige la respuesta.
+    dibujo: ❌ 🍪
+    pregunta: Are there any biscuits?
+    correcta: No, there aren't.
+    incorrectas:
+      - texto: Yes, there are.
+        feedback: 'En la fiesta de Adam no hay galletas ❌🍪: **No, there aren''t.**'
+      - texto: No, there isn't.
+        feedback: 'Se pregunta con *Are*, así que se contesta con *aren''t*: **No, there aren''t.**'
+
+  - tipo: elegir
+    enunciado: Mira la lista de Adam y elige la pregunta buena.
+    dibujo: 🎉
+    correcta: Are there any sandwiches?
+    incorrectas:
+      - texto: Is there any sandwiches?
+        feedback: '*sandwiches* va en plural: **Are** *there any sandwiches?*'
+      - texto: Are there some sandwiches?
+        feedback: 'En las preguntas se usa *any*: **Are there any sandwiches?**'

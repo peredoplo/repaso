@@ -1,0 +1,83 @@
+# Grammar 1, ejercicio 1: «Read, look and circle» (el mantel: pan, plátanos, champiñones, sándwiches, queso y fresas).
+# Soluciones de los profes: 1 True, 2 True, 3 False, 4 True, 5 False, 6 False.
+titulo: True or false?
+subtitulo: Grammar 1 · Read, look and circle
+emoji: ✅
+ejercicios:
+  - tipo: recuerda
+    titulo: Mira el mantel
+    texto: |
+      En el mantel hay: 🍞 🍌🍌 🍄🍄 🥪🥪 🧀 🍓🍓
+      Lee cada frase y mira si es verdad (*True*) o mentira (*False*).
+    ejemplos:
+      - There's some bread.
+      - There are some mushrooms.
+
+  # 1 de la ficha
+  - tipo: elegir
+    enunciado: Mira el mantel. ¿Verdadero o falso?
+    dibujo: 🍞 🍌🍌 🍄🍄 🥪🥪 🧀 🍓🍓
+    pregunta: There's some bread.
+    correcta: 'True'
+    incorrectas:
+      - texto: 'False'
+        feedback: 'Mira bien: hay pan 🍞. Es **True**.'
+
+  # 2 de la ficha
+  - tipo: elegir
+    enunciado: Mira el mantel. ¿Verdadero o falso?
+    dibujo: 🍞 🍌🍌 🍄🍄 🥪🥪 🧀 🍓🍓
+    pregunta: There are some mushrooms.
+    correcta: 'True'
+    incorrectas:
+      - texto: 'False'
+        feedback: 'Mira bien: hay champiñones 🍄. Es **True**.'
+
+  # 3 de la ficha
+  - tipo: elegir
+    enunciado: Mira el mantel. ¿Verdadero o falso?
+    dibujo: 🍞 🍌🍌 🍄🍄 🥪🥪 🧀 🍓🍓
+    pregunta: There aren't any strawberries.
+    correcta: 'False'
+    incorrectas:
+      - texto: 'True'
+        feedback: 'La frase dice que no hay fresas, pero sí hay 🍓. Es **False**: *There are some strawberries.*'
+
+  # 4 de la ficha
+  - tipo: elegir
+    enunciado: Mira el mantel. ¿Verdadero o falso?
+    dibujo: 🍞 🍌🍌 🍄🍄 🥪🥪 🧀 🍓🍓
+    pregunta: There aren't any pancakes.
+    correcta: 'True'
+    incorrectas:
+      - texto: 'False'
+        feedback: 'En el mantel no hay tortitas 🥞, y la frase dice que no hay. Es **True**.'
+
+  # 5 de la ficha
+  - tipo: elegir
+    enunciado: Mira el mantel. ¿Verdadero o falso?
+    dibujo: 🍞 🍌🍌 🍄🍄 🥪🥪 🧀 🍓🍓
+    pregunta: There isn't any cheese.
+    correcta: 'False'
+    incorrectas:
+      - texto: 'True'
+        feedback: 'La frase dice que no hay queso, pero sí hay 🧀. Es **False**: *There''s some cheese.*'
+
+  # 6 de la ficha
+  - tipo: elegir
+    enunciado: Mira el mantel. ¿Verdadero o falso?
+    dibujo: 🍞 🍌🍌 🍄🍄 🥪🥪 🧀 🍓🍓
+    pregunta: There's some rice.
+    correcta: 'False'
+    incorrectas:
+      - texto: 'True'
+        feedback: 'En el mantel no hay arroz 🍚. Es **False**: *There isn''t any rice.*'
+
+  - tipo: ordenar
+    enunciado: Corrige la frase 6 con las fichas. ¡Sobra una!
+    dibujo: 🍞 🍌🍌 🍄🍄 🥪🥪 🧀 🍓🍓
+    pregunta: There's some rice.
+    piezas: There / isn't / any / some / rice
+    sobran: [some]
+    solucion: There isn't any rice.
+    explicacion: 'No hay arroz, así que es *isn''t* con *any*: *There isn''t any rice.*'

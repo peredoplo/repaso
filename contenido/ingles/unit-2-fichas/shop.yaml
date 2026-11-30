@@ -1,0 +1,89 @@
+# Grammar 2, ejercicio 1: «Circle, look and match», primera parte: Is o Are (la tienda: pan, galletas, atún, pasta,
+# arroz, verduras y fruta). Soluciones de los profes: 1 Is, 2 Are, 3 Are, 4 Is, 5 Are, 6 Is.
+titulo: Is or Are?
+subtitulo: Grammar 2 · Circle
+emoji: 🏪
+ejercicios:
+  - tipo: chat
+    titulo: ¿Is o Are?
+    mensajes:
+      - de: santiago
+        texto: 'En la ficha hay que rodear si la pregunta va con (*Is*) o con (*Are*).'
+      - de: hugo
+        texto: 'Pues con fruta, en plural, porque hay muchas frutas: (*Are there any fruit?*).'
+        dibujo: 🍎🍌🍇
+      - de: valentina
+        texto: '¡Cuidado! Mira la palabra: fruta (*fruit*) no lleva -s, no se cuenta. Va con (*Is there any fruit?*).'
+      - de: vega
+        texto: 'El truco: si la palabra acaba en -s, como galletas (*biscuits*) o verduras (*vegetables*), es (*Are*). Si no, como pollo (*chicken*) o helado (*ice cream*), es (*Is*).'
+        palabras:
+          - [Is there any chicken?, ¿Hay pollo?]
+          - [Are there any biscuits?, ¿Hay galletas?]
+
+  # 1 de la ficha (el ejemplo)
+  - tipo: elegir
+    enunciado: Rodea la palabra buena.
+    dibujo: 🏪
+    pregunta: ___ there any chicken?
+    correcta: Is
+    incorrectas:
+      - texto: Are
+        feedback: '*chicken* no lleva -s: **Is** *there any chicken?*'
+
+  # 2 de la ficha
+  - tipo: elegir
+    enunciado: Rodea la palabra buena.
+    dibujo: 🏪
+    pregunta: ___ there any crisps?
+    correcta: Are
+    incorrectas:
+      - texto: Is
+        feedback: '*crisps* va en plural, con -s: **Are** *there any crisps?*'
+
+  # 3 de la ficha
+  - tipo: elegir
+    enunciado: Rodea la palabra buena.
+    dibujo: 🏪
+    pregunta: ___ there any biscuits?
+    correcta: Are
+    incorrectas:
+      - texto: Is
+        feedback: '*biscuits* va en plural, con -s: **Are** *there any biscuits?*'
+
+  # 4 de la ficha
+  - tipo: elegir
+    enunciado: Rodea la palabra buena.
+    dibujo: 🏪
+    pregunta: ___ there any fruit?
+    correcta: Is
+    incorrectas:
+      - texto: Are
+        feedback: '*fruit* no lleva -s, no se cuenta: **Is** *there any fruit?*'
+
+  # 5 de la ficha
+  - tipo: elegir
+    enunciado: Rodea la palabra buena.
+    dibujo: 🏪
+    pregunta: ___ there any vegetables?
+    correcta: Are
+    incorrectas:
+      - texto: Is
+        feedback: '*vegetables* va en plural, con -s: **Are** *there any vegetables?*'
+
+  # 6 de la ficha
+  - tipo: elegir
+    enunciado: Rodea la palabra buena.
+    dibujo: 🏪
+    pregunta: ___ there any ice cream?
+    correcta: Is
+    incorrectas:
+      - texto: Are
+        feedback: '*ice cream* no lleva -s, no se cuenta: **Is** *there any ice cream?*'
+
+  - tipo: clasificar
+    enunciado: ¿Se pregunta con Is o con Are? Toca dónde va cada comida.
+    grupos:
+      - nombre: Is there any…?
+        fichas: [chicken, fruit, ice cream, bread]
+      - nombre: Are there any…?
+        fichas: [crisps, biscuits, vegetables, sandwiches]

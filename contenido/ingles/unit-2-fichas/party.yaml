@@ -1,0 +1,73 @@
+# Grammar 2, ejercicio 2: «Look and read. Write questions and answers», la comida de la fiesta de Adam (✓ fruit,
+# sandwiches, chocolate; ✗ vegetables, tuna, biscuits). Aquí, del 1 al 3. Soluciones de los profes:
+# 1 Is there any fruit? Yes, there is. 2 Are there any sandwiches? Yes, there are. 3 Is there any chocolate? Yes, there is.
+titulo: Adam's party food
+subtitulo: Grammar 2 · Write questions and answers
+emoji: 🎉
+ejercicios:
+  - tipo: recuerda
+    titulo: La fiesta de Adam
+    texto: |
+      ✅ Hay: 🍎🍌 *fruit* · 🥪 *sandwiches* · 🍫 *chocolate*
+      ❌ No hay: 🥕🥦 *vegetables* · 🐟 *tuna* · 🍪 *biscuits*
+      Primero, la pregunta (*Is there any…?* o *Are there any…?*); después, la respuesta corta.
+    ejemplos:
+      - Is there any fruit? Yes, there is.
+
+  # 1 de la ficha (el ejemplo)
+  - tipo: ordenar
+    enunciado: Forma la pregunta. ¡Sobra una ficha!
+    dibujo: ✅ 🍎🍌
+    piezas: Is / Are / there / any / fruit
+    sobran: [Are]
+    solucion: Is there any fruit?
+    explicacion: '*fruit* no lleva -s: *Is there any fruit?*'
+
+  - tipo: escribir
+    enunciado: Mira la lista de Adam y completa la respuesta.
+    dibujo: ✅ 🍎🍌
+    pregunta: Is there any fruit?
+    plantilla: Yes, there ___.
+    respuestas: [is]
+    errores:
+      - { igual: are, feedback: 'Se pregunta con *Is*: *Yes, there* **is**.' }
+    explicacion: 'Hay fruta y se pregunta con *Is*: *Yes, there is.*'
+
+  # 2 de la ficha
+  - tipo: ordenar
+    enunciado: Forma la pregunta. ¡Sobra una ficha!
+    dibujo: ✅ 🥪🥪
+    piezas: Is / Are / there / any / sandwiches
+    sobran: [Is]
+    solucion: Are there any sandwiches?
+    explicacion: '*sandwiches* va en plural: *Are there any sandwiches?*'
+
+  - tipo: escribir
+    enunciado: Mira la lista de Adam y completa la respuesta.
+    dibujo: ✅ 🥪🥪
+    pregunta: Are there any sandwiches?
+    plantilla: Yes, there ___.
+    respuestas: [are]
+    errores:
+      - { igual: is, feedback: 'Se pregunta con *Are*: *Yes, there* **are**.' }
+    explicacion: 'Hay sándwiches y se pregunta con *Are*: *Yes, there are.*'
+
+  # 3 de la ficha
+  - tipo: ordenar
+    enunciado: Forma la pregunta. ¡Sobra una ficha!
+    dibujo: ✅ 🍫
+    piezas: Is / Are / there / any / chocolate
+    sobran: [Are]
+    solucion: Is there any chocolate?
+    explicacion: '*chocolate* no se cuenta: *Is there any chocolate?*'
+
+  - tipo: elegir
+    enunciado: Mira la lista de Adam y elige la respuesta.
+    dibujo: ✅ 🍫
+    pregunta: Is there any chocolate?
+    correcta: Yes, there is.
+    incorrectas:
+      - texto: No, there isn't.
+        feedback: 'En la fiesta de Adam sí hay chocolate ✅🍫: **Yes, there is.**'
+      - texto: Yes, there are.
+        feedback: 'Se pregunta con *Is*, así que se contesta con *is*: **Yes, there is.**'

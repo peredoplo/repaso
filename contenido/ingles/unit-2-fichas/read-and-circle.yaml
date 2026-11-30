@@ -1,0 +1,71 @@
+# Vocabulary 1, ejercicio 2: «Read and circle», la conversación sobre la comida favorita (soluciones de los profes:
+# 1 tomato sauce, 2 cheese, 3 mushrooms, 4 chocolate, 5 tuna, 6 cheese).
+titulo: What's your favourite food?
+subtitulo: Read and circle
+emoji: 💬
+ejercicios:
+  # 1 de la ficha
+  - tipo: elegir
+    enunciado: Lee la conversación y elige.
+    dibujo: 🍝
+    pregunta: What's your favourite food? I like pasta with ___.
+    correcta: tomato sauce
+    incorrectas:
+      - texto: strawberries
+        feedback: '¿Pasta con fresas? ¡Qué raro! Con la pasta va la salsa de tomate: **tomato sauce**.'
+
+  # 2 de la ficha
+  - tipo: elegir
+    enunciado: Lee la conversación y elige.
+    dibujo: 🍝🧀
+    pregunta: Do you put ___ on your pasta?
+    correcta: cheese
+    incorrectas:
+      - texto: rice
+        feedback: 'El arroz no se pone encima de la pasta. Lo que se echa es queso: **cheese**.'
+
+  # 3 de la ficha
+  - tipo: elegir
+    enunciado: Lee la conversación y elige.
+    dibujo: 🍅🍄
+    pregunta: Yes, I do. And sometimes Dad puts ___ in the sauce.
+    correcta: mushrooms
+    incorrectas:
+      - texto: pancakes
+        feedback: 'Las tortitas no van en la salsa de tomate. Lo que se le echa son champiñones: **mushrooms**.'
+
+  # 4 de la ficha
+  - tipo: elegir
+    enunciado: Lee la conversación y elige.
+    dibujo: 🍫
+    pregunta: Well, it isn't healthy, but I love ___.
+    correcta: chocolate
+    incorrectas:
+      - texto: salad
+        feedback: 'Dice que no es sano (*it isn''t healthy*), y la ensalada sí lo es. Lo que no es sano es el chocolate: **chocolate**.'
+
+  # 5 de la ficha
+  - tipo: elegir
+    enunciado: Lee la conversación y elige.
+    dibujo: 🐟🥪
+    pregunta: Do you like fish? Not really, but I like ___ sandwiches.
+    correcta: tuna
+    incorrectas:
+      - texto: bread
+        feedback: 'Hablan de pescado (*fish*), y el atún es un pescado: no le gusta mucho el pescado, pero sí los sándwiches de atún, **tuna**.'
+
+  # 6 de la ficha
+  - tipo: elegir
+    enunciado: Lee la conversación y elige.
+    dibujo: 🧀🥪
+    pregunta: Yes, they're yummy! My favourite are ___ sandwiches.
+    correcta: cheese
+    incorrectas:
+      - texto: pasta
+        feedback: 'Los sándwiches de pasta no existen. Sus favoritos son los de queso: **cheese**.'
+
+  - tipo: ordenar
+    enunciado: Ordena la pregunta.
+    piezas: favourite / What's / food / your
+    solucion: What's your favourite food?
+    explicacion: 'Primero *What''s*, luego *your favourite food*: *What''s your favourite food?*'

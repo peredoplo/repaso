@@ -1,0 +1,77 @@
+# Grammar 1, ejercicio 2: «Look and complete the text», la bolsa de la compra de mamá (chocolate, fresas, queso,
+# champiñones, manzanas, atún y tomate). Soluciones de los profes: 1 there's some, 2 There aren't any, 3 there are some,
+# 4 There isn't any, 5 there's some, 6 There isn't any.
+titulo: Mum's shopping bag
+subtitulo: Grammar 1 · Look and complete
+emoji: 🛍️
+ejercicios:
+  - tipo: recuerda
+    titulo: La bolsa de mamá
+    texto: |
+      En la bolsa hay: 🍫 🍓🍓 🧀 🍄🍄 🍎🍎 🐟 🍅
+      Para completar, piensa dos cosas: ¿hay o no hay? ¿Va en plural o no se cuenta?
+    tabla:
+      - [there's some…, there isn't any…]
+      - [there are some…, there aren't any…]
+
+  # 1 de la ficha (el ejemplo)
+  - tipo: elegir
+    enunciado: Mira la bolsa y completa el texto.
+    dibujo: 🍫 🍓🍓 🧀 🍄🍄 🍎🍎 🐟 🍅
+    pregunta: I'm happy because ___ chocolate in the bag and I love chocolate.
+    correcta: there's some
+    incorrectas: [there isn't any, there are some, there aren't any]
+    explicacion: 'Sí hay chocolate 🍫, y no se cuenta: **there''s some** *chocolate*.'
+
+  # 2 de la ficha
+  - tipo: elegir
+    enunciado: Mira la bolsa y completa el texto.
+    dibujo: 🍫 🍓🍓 🧀 🍄🍄 🍎🍎 🐟 🍅
+    pregunta: ___ pancakes, but there are some strawberries and mushrooms.
+    correcta: There aren't any
+    incorrectas: [There are some, There isn't any, There's some]
+    explicacion: 'En la bolsa no hay tortitas 🥞, y van en plural (*pancakes*): **There aren''t any** *pancakes*.'
+
+  # 3 de la ficha
+  - tipo: elegir
+    enunciado: Mira la bolsa y completa el texto.
+    dibujo: 🍫 🍓🍓 🧀 🍄🍄 🍎🍎 🐟 🍅
+    pregunta: There aren't any pancakes, but ___ strawberries and mushrooms. That's good because they're healthy.
+    correcta: there are some
+    incorrectas: [there aren't any, there's some, there isn't any]
+    explicacion: 'Sí hay fresas y champiñones 🍓🍄, y van en plural: **there are some** *strawberries and mushrooms*.'
+
+  # 4 de la ficha
+  - tipo: elegir
+    enunciado: Mira la bolsa y completa el texto.
+    dibujo: 🍫 🍓🍓 🧀 🍄🍄 🍎🍎 🐟 🍅
+    pregunta: ___ rice, but there's some tuna.
+    correcta: There isn't any
+    incorrectas: [There's some, There aren't any, There are some]
+    explicacion: 'En la bolsa no hay arroz 🍚, y no se cuenta: **There isn''t any** *rice*.'
+
+  # 5 de la ficha
+  - tipo: elegir
+    enunciado: Mira la bolsa y completa el texto.
+    dibujo: 🍫 🍓🍓 🧀 🍄🍄 🍎🍎 🐟 🍅
+    pregunta: There isn't any rice, but ___ tuna, so I can have sandwiches for lunch.
+    correcta: there's some
+    incorrectas: [there isn't any, there are some, there aren't any]
+    explicacion: 'Sí hay atún 🐟 (la lata), y no se cuenta: **there''s some** *tuna*.'
+
+  # 6 de la ficha
+  - tipo: elegir
+    enunciado: Mira la bolsa y completa el texto.
+    dibujo: 🍫 🍓🍓 🧀 🍄🍄 🍎🍎 🐟 🍅
+    pregunta: Oh no! ___ bread!
+    correcta: There isn't any
+    incorrectas: [There's some, There aren't any, There are some]
+    explicacion: '«¡Oh, no!»: en la bolsa no hay pan 🍞, y no se cuenta: **There isn''t any** *bread*.'
+
+  - tipo: ordenar
+    enunciado: Ordena la frase sobre la bolsa. ¡Sobra una ficha!
+    dibujo: 🍫 🍓🍓 🧀 🍄🍄 🍎🍎 🐟 🍅
+    piezas: There are / some / any / apples
+    sobran: [any]
+    solucion: There are some apples.
+    explicacion: 'Sí hay manzanas 🍎: *There are some apples.*'
