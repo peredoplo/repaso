@@ -1,0 +1,14 @@
+# Fichas del cole: Lengua Castellana y Literatura 3.º, «Situación de aprendizaje 3. Poema, papel o tijeras»: «Conocer el
+# sustantivo y sus clases» (Edelvives) y las fichas de Santillana «El sustantivo y sus clases» (p. 14), «Género y número
+# de los sustantivos» (p. 16) y «Sílabas tónicas y sílabas átonas» (p. 6); 6 de diciembre de 2026. Corto, a petición
+# del autor. Las soluciones escritas a mano tenían dos fallos, que aquí van corregidos: en la tabla de propios y
+# colectivos, «Ismael» no es colectivo (lo es «equipo»), y en «Mi tío Alfredo vive en Vigo», Alfredo también es propio.
+asignatura: Lengua
+titulo: Poema, papel o tijeras · El sustantivo y las sílabas
+descripcion: Qué es un sustantivo, común o propio, individual o colectivo, su género y su número, y la sílaba tónica.
+idioma: es
+lecciones:
+  - sustantivo
+  - genero-numero
+  - silabas
+  - examen

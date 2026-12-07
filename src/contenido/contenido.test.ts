@@ -194,6 +194,52 @@ it('Social Sciences lleva los ejercicios de las dos fichas, y la teoría en el c
     expect(todos.filter((e) => e.tipo === 'chat').length).toBe(12);
   });
 
+  it('Matemáticas, unidad 5: las multiplicaciones de las dos fichas, con las soluciones bien', () => {
+    const tema = c.temas.get('matematicas/unidad-5')!;
+    expect(tema.idioma).toBe('es');
+    const todos = tema.lecciones.flatMap((l) => l.ejercicios);
+    for (const e of todos) expect(frasesInglesas(e), e.id).toEqual([]);
+    for (const l of tema.lecciones.filter((l) => !l.examen)) expect(l.ejercicios[0].tipo, l.ruta).toBe('chat');
+    // «Multiplicaciones llevando», ejercicios 1, 2 y 3 (356 × 2 y 465 × 3, resueltas en el chat).
+    const cuentas = todos.flatMap((e) => (e.tipo === 'cuenta' ? [e.operacion] : []));
+    for (const o of ['627 × 4', '132 × 5', '243 × 6', '532 × 7', '378 × 5', '409 × 8', '928 × 7', '1.672 × 4', '427 × 3', '1.275 × 5']) {
+      expect(cuentas).toContain(o);
+    }
+    // Las soluciones a mano tenían 378 × 5 = 1.790 y 1.275 × 5 = 2.375.
+    expect(leerOperacion('378 × 5')!.resultado).toBe(1890);
+    expect(leerOperacion('1.275 × 5')!.resultado).toBe(6375);
+    // «Estimación de multiplicaciones», ejercicio 1: las 12, al orden adecuado.
+    const estimadas = todos.flatMap((e) => (e.tipo === 'calcula' ? e.cuentas.map((x) => (typeof x === 'string' ? x : x.cuenta)) : []));
+    expect(estimadas.length).toBe(9);
+    const elegir = todos.flatMap((e) => (e.tipo === 'elegir' && e.pregunta ? [e.pregunta] : []));
+    for (const p of ['78 × 4', '3.612 × 2']) expect(elegir).toContain(p);
+  });
+
+  it('Lengua, Poema, papel o tijeras: el sustantivo y las sílabas, de las cuatro fichas', () => {
+    const tema = c.temas.get('lengua/poema-papel-tijeras')!;
+    expect(tema.idioma).toBe('es');
+    const todos = tema.lecciones.flatMap((l) => l.ejercicios);
+    const grabado = new Set(Object.keys((voces as { sinLeer?: object }).sinLeer ?? {}));
+    for (const e of todos) {
+      expect(frasesInglesas(e), e.id).toEqual([]);
+      for (const clave of dichoEnEspanol(e)) expect(grabado, clave).toContain(clave);
+    }
+    for (const l of tema.lecciones.filter((l) => !l.examen)) expect(l.ejercicios[0].tipo, l.ruta).toBe('chat');
+    const preguntas = todos.flatMap((e) => ('pregunta' in e && e.pregunta ? [e.pregunta] : []));
+    for (const p of ['La bandada de gorriones sobrevolaba Granada.', 'En el recreo los niños juegan a la ___ y a las canicas.', 'En el frutero hay una ___ y muchas fresas.']) {
+      expect(preguntas).toContain(p);
+    }
+    // Los individuales y colectivos de la ficha de Santillana, y los propios de «Mi tío Alfredo» (con Alfredo).
+    const pares = todos.flatMap((e) => (e.tipo === 'unir' ? e.pares.map((p) => p.join(' ')) : []));
+    for (const p of ['rosa rosal', 'cubierto cubertería', 'pájaro bandada', 'diente dentadura', 'árbol bosque']) expect(pares).toContain(p);
+    const grupos = todos.flatMap((e) => (e.tipo === 'clasificar' ? e.grupos : []));
+    const propios = grupos.find((g) => g.nombre === 'Sustantivo propio')!.fichas.map((f) => (typeof f === 'string' ? f : f.texto));
+    expect(propios).toEqual(['Alfredo', 'Vigo', 'Jujo']);
+    // Las tónicas, en los tres grupos de la ficha.
+    const ultima = grupos.find((g) => g.nombre === 'La última')!.fichas.map((f) => (typeof f === 'string' ? f : f.texto));
+    expect(ultima).toEqual(['camión', 'autobús', 'monitor']);
+  });
+
   it('cuenta y calcula: el validador comprueba las operaciones', () => {
     const errores = (ejercicios: string) =>
       cargarContenido({
@@ -201,8 +247,12 @@ it('Social Sciences lleva los ejercicios de las dos fichas, y la teoría en el c
         'contenido/t/tema.yaml': 'asignatura: x\ntitulo: x\nidioma: es\nlecciones: [l]',
         'contenido/t/l.yaml': `titulo: x\nemoji: x\nejercicios:\n${ejercicios}`,
       }).errores.join('\n');
-    expect(errores("  - { tipo: cuenta, operacion: '2.534 - 4.152' }")).toMatch(/no es una suma o una resta/);
+    expect(errores("  - { tipo: cuenta, operacion: '2.534 - 4.152' }")).toMatch(/no es una suma, una resta o una multiplicación/);
     expect(errores("  - { tipo: cuenta, operacion: '2.534 + 4.152' }")).toBe('');
+    expect(errores("  - { tipo: cuenta, operacion: '378 × 5' }")).toBe('');
+    // En 3.º se multiplica por una cifra.
+    expect(errores("  - { tipo: cuenta, operacion: '623 × 10' }")).toMatch(/multiplicación por una cifra/);
+    expect(errores("  - { tipo: calcula, enunciado: x, cuentas: ['80 × 4 = [320]'], explicacion: x }")).toBe('');
     expect(errores("  - { tipo: calcula, enunciado: x, cuentas: ['6 + [5] = 10'], explicacion: x }")).toMatch(/no está bien/);
     expect(errores("  - { tipo: calcula, enunciado: x, cuentas: ['6 + [4] = 10'] }")).toMatch(/su feedback/);
     expect(errores("  - { tipo: elegir, enunciado: '*Hola*', correcta: a, incorrectas: [b] }")).toMatch(/sin cursiva/);

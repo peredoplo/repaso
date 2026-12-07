@@ -12,7 +12,9 @@ perfiles:
       - natural-sciences/unit-2
       - social-sciences/unit-1
       - matematicas/unidades-1-2
+      - matematicas/unidad-5
       - lengua/universo-avatar
+      - lengua/poema-papel-tijeras
   # Aún no lee: sus temas son sin leer (todo se oye).
   - id: miguel
     nombre: Miguel

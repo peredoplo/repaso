@@ -143,7 +143,7 @@ function comprobarEjercicio(e: EjercicioT, donde: string, errores: string[]): vo
     }
     case 'cuenta': {
       const o = leerOperacion(e.operacion);
-      if (!o) errores.push(`${donde}: «${e.operacion}» no es una suma o una resta en columna (la resta, del grande el pequeño)`);
+      if (!o) errores.push(`${donde}: «${e.operacion}» no es una suma, una resta o una multiplicación por una cifra en columna (la resta, del grande el pequeño)`);
       else if (columnasDe(o) > 5) errores.push(`${donde}: «${e.operacion}» tiene demasiadas cifras`);
       break;
     }

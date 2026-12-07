@@ -202,6 +202,8 @@ export function paraDecir(t: string): string {
     .replace(/(\d+|___)\s?(UM|C|D|U)\b/g, (_, n: string, c: string) => `${n} ${COLUMNA[c][n === '1' ? 0 : 1]}`)
     .replace(/\s[−-]\s/g, ' menos ')
     .replace(/\s\+\s/g, ' más ')
+    .replace(/\s×\s/g, ' por ')
+    .replace(/\s≈\s/g, ' es más o menos ')
     .replace(/\s=\s/g, ' es igual a ')
     .replace(/\s<\s/g, ' es menor que ')
     .replace(/\s>\s/g, ' es mayor que ')

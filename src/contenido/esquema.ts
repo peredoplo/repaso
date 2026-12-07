@@ -43,7 +43,7 @@ export const Senal = z
 export const Columnas = z
   .object({
     filas: z.array(z.string()).min(1).max(3),
-    signo: z.enum(['+', '-']).optional(),
+    signo: z.enum(['+', '-', '×']).optional(),
     resultado: z.string().optional(),
     /** Las que te llevas, encima de cada columna, empezando por las unidades («» si no hay). */
     llevadas: z.array(z.string()).optional(),
@@ -199,15 +199,16 @@ export const Clasificar = z
   .strict();
 
 /**
- * Una suma o una resta en columna, como en el cuaderno: se escribe el resultado cifra a cifra, empezando por las
- * unidades, y arriba se pueden apuntar las que te llevas (no se corrigen). El resultado lo calcula la web, y al fallar
- * dice el fallo: olvidar la que te llevas, restar el pequeño del grande o en qué columna está mal.
+ * Una suma, una resta o una multiplicación por una cifra en columna, como en el cuaderno: se escribe el resultado
+ * cifra a cifra, empezando por las unidades, y arriba se pueden apuntar las que te llevas (no se corrigen). El
+ * resultado lo calcula la web, y al fallar dice el fallo: olvidar la que te llevas, restar el pequeño del grande,
+ * sumar la que te llevas antes de multiplicar o en qué columna está mal.
  */
 export const Cuenta = z
   .object({
     tipo: z.literal('cuenta'),
     enunciado: z.string().default('Calcula.'),
-    /** «5.783 + 2.439» o «4.152 - 2.534». */
+    /** «5.783 + 2.439», «4.152 - 2.534» o «378 × 5» (por una cifra, de 2 a 9). */
     operacion: z.string(),
     /** Un problema: lo que se cuenta antes de la cuenta. */
     problema: z.string().optional(),

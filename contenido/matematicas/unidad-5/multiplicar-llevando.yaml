@@ -1,0 +1,57 @@
+titulo: Multiplicar llevando
+subtitulo: Cifra a cifra, sin olvidar las que te llevas
+emoji: ✖️
+ejercicios:
+  # Las dos primeras de la ficha (356 × 2 y 465 × 3), resueltas en el chat
+  - tipo: chat
+    titulo: Multiplicar en columna
+    mensajes:
+      - de: hugo
+        texto: 'Para multiplicar en columna, el número de una cifra va debajo, en las unidades. Se multiplica por él cada cifra de arriba, empezando por las unidades.'
+        columnas: { filas: ['356', '2'], signo: '×' }
+      - de: vega
+        texto: 'Vamos con 356 × 2. Unidades: 6 × 2 = 12, pongo el 2 y me llevo 1. Decenas: 5 × 2 = 10, y 1 que me llevaba, 11: pongo el 1 y me llevo 1.'
+      - de: valentina
+        texto: 'Centenas: 3 × 2 = 6, y 1 que me llevaba, 7. Resultado, 712. Las que te llevas se apuntan arriba, como en la suma.'
+        columnas: { filas: ['356', '2'], signo: '×', llevadas: ['', '1', '1'], resultado: '712' }
+      - de: santiago
+        texto: 'Yo he hecho 465 × 3 y me sale 1.285. ¿Por qué no está bien?'
+        columnas: { filas: ['465', '3'], signo: '×', resultado: '1.285', mal: [1, 2] }
+      - de: hugo
+        texto: '¡Te has olvidado de las que te llevas! 5 × 3 = 15: pones 5 y te llevas 1. En las decenas, 6 × 3 = 18, y 1 que te llevabas, 19: pones 9 y te llevas 1.'
+      - de: vega
+        texto: 'Y en las centenas, 4 × 3 = 12, y 1 que te llevabas, 13. Con las llevadas sale 1.395.'
+        columnas: { filas: ['465', '3'], signo: '×', llevadas: ['', '1', '1'], resultado: '1.395' }
+      - de: valentina
+        texto: '¡Ojo con otro fallo! Lo que te llevas se suma **después** de multiplicar: 6 × 3 = 18, y luego 18 + 1 = 19. No se hace 6 + 1 = 7 y después 7 × 3.'
+
+  # Ejercicio 1 de la ficha de refuerzo «Multiplicaciones llevando» (p. 24)
+  - tipo: cuenta
+    operacion: 627 × 4
+
+  # Ejercicio 1 de la ficha
+  - tipo: cuenta
+    operacion: 132 × 5
+
+  # Idea de Numeritis: buscar el fallo de un personaje
+  - tipo: elegir
+    enunciado: Santiago ha hecho esta multiplicación. ¿Qué ha hecho mal?
+    columnas: { filas: ['254', '3'], signo: '×', resultado: '652', mal: [1, 2] }
+    correcta: Se ha olvidado de las que se lleva
+    incorrectas:
+      - texto: Ha sumado en vez de multiplicar
+        feedback: 'Sumando saldría 254 + 3 = 257. Sí ha multiplicado: 4 × 3 = 12, y ha puesto el 2… ¡pero no se ha llevado el 1! Bien hecha da 762.'
+      - texto: Ha empezado por las centenas
+        feedback: 'Las unidades están bien: 4 × 3 = 12, pone el 2. El fallo está en las decenas: 5 × 3 = 15, y 1 que se llevaba, 16. Bien hecha da 762.'
+
+  # Ejercicio 1 de la ficha
+  - tipo: cuenta
+    operacion: 243 × 6
+
+  # Ejercicio 1 de la ficha
+  - tipo: cuenta
+    operacion: 532 × 7
+
+  # Ejercicio 2 de la ficha (la de tres cifras)
+  - tipo: cuenta
+    operacion: 928 × 7

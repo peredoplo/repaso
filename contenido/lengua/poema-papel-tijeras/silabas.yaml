@@ -1,0 +1,107 @@
+titulo: La sílaba tónica
+subtitulo: La que suena más fuerte
+emoji: 🥁
+ejercicios:
+  - tipo: chat
+    titulo: Golpes de voz
+    mensajes:
+      - de: valentina
+        texto: 'Las palabras se dividen en **sílabas**, que son golpes de voz. Da una palmada en cada una: plu-me-ro, ¡tres palmadas!'
+        dibujo: 👏 👏 👏
+      - de: hugo
+        texto: 'Una de ellas suena más fuerte que las demás: es la sílaba **tónica**. Las otras son **átonas**. En plu-**me**-ro, la tónica es **me**.'
+      - de: santiago
+        texto: 'En **báscula**, la tónica es **cu**, la del medio.'
+        dibujo: 😎
+      - de: vega
+        texto: '¡No! Dila en voz alta: **bás**-cu-la. Suena fuerte la primera. Además lleva tilde, y si una palabra lleva tilde, esa sílaba es la tónica.'
+        dibujo: ⚖️
+      - de: valentina
+        texto: 'Truco: di la palabra despacio, como si llamaras a alguien que está lejos. La sílaba que alargas sin querer es la tónica: le-ña-**dor**.'
+        dibujo: 📣
+      - de: hugo
+        texto: 'Se cuenta desde el final. La tónica puede ser la **última** (ca-**mión**), la **penúltima**, que es la de antes (sar-**di**-na), o la **antepenúltima**, la de antes de esa (**miér**-co-les).'
+
+  # 1. de la ficha de Santillana (p. 6): «Divide en sílabas estas palabras y rodea la sílaba tónica»
+  - tipo: elegir
+    enunciado: ¿Cómo se divide en sílabas?
+    pregunta: leñador
+    dibujo: 🪓
+    correcta: le-ña-dor
+    incorrectas:
+      - texto: leñ-a-dor
+        feedback: 'Una consonante entre dos vocales va con la vocal de detrás: **le-ña-dor**. Tres palmadas.'
+      - texto: le-ñad-or
+        feedback: 'Una consonante entre dos vocales va con la vocal de detrás: **le-ña-dor**. Tres palmadas.'
+
+  # 1. de la ficha: plumero
+  - tipo: elegir
+    enunciado: ¿Cuál es la sílaba tónica?
+    pregunta: plu-me-ro
+    dibujo: 🪶
+    correcta: me
+    incorrectas:
+      - texto: plu
+        feedback: 'Dila en voz alta: plu-**me**-ro. La que suena más fuerte es la del medio, **me**.'
+      - texto: ro
+        feedback: 'Dila en voz alta: plu-**me**-ro. La que suena más fuerte es la del medio, **me**.'
+
+  # 2. de la ficha: «Escribe sus nombres y rodea la sílaba tónica» (la cámara)
+  - tipo: elegir
+    enunciado: ¿Cuál es la sílaba tónica?
+    pregunta: cá-ma-ra
+    dibujo: 📷
+    correcta: cá
+    incorrectas:
+      - texto: ma
+        feedback: 'La tilde da la pista: **cá**-ma-ra. La sílaba con tilde es la tónica.'
+      - texto: ra
+        feedback: 'La tilde da la pista: **cá**-ma-ra. La sílaba con tilde es la tónica.'
+
+  # 2. de la ficha: la trompeta
+  - tipo: elegir
+    enunciado: ¿Cuál es la sílaba tónica?
+    pregunta: trom-pe-ta
+    dibujo: 🎺
+    correcta: pe
+    incorrectas:
+      - texto: trom
+        feedback: 'Dila en voz alta: trom-**pe**-ta. La que suena más fuerte es **pe**, la penúltima.'
+      - texto: ta
+        feedback: 'Dila en voz alta: trom-**pe**-ta. La que suena más fuerte es **pe**, la penúltima.'
+
+  # 3. de la ficha: «¿Cuál es la sílaba tónica en estos grupos de palabras? Une»
+  - tipo: clasificar
+    enunciado: ¿Dónde está la sílaba tónica?
+    grupos:
+      - nombre: La última
+        dibujo: ⬜⬜🟥
+        fichas:
+          - camión
+          - autobús
+          - texto: monitor
+            feedback: 'Mo-ni-**tor**: suena fuerte la última, aunque no lleve tilde.'
+      - nombre: La penúltima
+        dibujo: ⬜🟥⬜
+        fichas:
+          - sardina
+          - pelota
+          - texto: retahíla
+            feedback: 'Re-ta-**hí**-la: la tónica es la de la tilde, **hí**, la penúltima.'
+      - nombre: La antepenúltima
+        dibujo: 🟥⬜⬜
+        fichas:
+          - miércoles
+          - análisis
+          - texto: brújula
+            feedback: '**Brú**-ju-la: la tónica es la de la tilde, la antepenúltima.'
+
+  # 4. de la ficha: «Escribe una palabra con la antepenúltima sílaba tónica» (con los dibujos del 2)
+  - tipo: elegir
+    enunciado: ¿Qué palabra tiene la sílaba tónica en la antepenúltima?
+    correcta: 🖊️ bolígrafo
+    incorrectas:
+      - texto: 🏺 jarrón
+        feedback: 'Ja-**rrón**: suena fuerte la última. En bo-**lí**-gra-fo, la tónica es la antepenúltima.'
+      - texto: 👕 camiseta
+        feedback: 'Ca-mi-**se**-ta: suena fuerte la penúltima. En bo-**lí**-gra-fo, la tónica es la antepenúltima.'

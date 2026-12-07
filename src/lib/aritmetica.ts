@@ -1,7 +1,8 @@
 /**
  * Las cuentas de Matemáticas: leer números como los escribe el libro («5.783»), resolver sumas y restas en columna y
  * decir en qué columna está el fallo y por qué (idea de Numeritis: los errores se trabajan, no se castigan). Los
- * fallos típicos de 3.º: olvidar la que te llevas, restar el pequeño del grande y olvidar el cero.
+ * fallos típicos de 3.º: olvidar la que te llevas, restar el pequeño del grande y olvidar el cero. Y en la
+ * multiplicación por una cifra (unidad 5), olvidar la que te llevas o sumarla antes de multiplicar.
  */
 
 /** «5.783», «5783» o «5 783» → 5783. Si no es un número, NaN. */
@@ -13,22 +14,29 @@ export function leerNumero(t: string): number {
 /** 5783 → «5.783», como en el libro (también los de cuatro cifras). */
 export const escribirNumero = (n: number) => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, '.');
 
-/** Una suma (de dos o tres números) o una resta (de dos), como se escribe en el YAML: «5.783 + 2.439». */
+export type Signo = '+' | '-' | '×';
+
+/**
+ * Una suma (de dos o tres números), una resta (de dos) o una multiplicación por una cifra, como se escribe en el YAML:
+ * «5.783 + 2.439», «4.152 - 2.534», «378 × 5».
+ */
 export interface Operacion {
   numeros: number[];
-  signo: '+' | '-';
+  signo: Signo;
   resultado: number;
 }
 
-/** «5.783 + 2.439» → la operación; null si no es una suma o una resta que se pueda hacer en columna. */
+/** «5.783 + 2.439» → la operación; null si no es una suma, una resta o una multiplicación que se pueda hacer en columna. */
 export function leerOperacion(texto: string): Operacion | null {
-  const partes = texto.replace(/−/g, '-').split(/\s*([+-])\s*/);
+  const partes = texto.replace(/−/g, '-').split(/\s*([+×-])\s*/);
   const numeros = partes.filter((_, i) => i % 2 === 0).map(leerNumero);
   const signos = new Set(partes.filter((_, i) => i % 2 === 1));
   if (numeros.length < 2 || numeros.some(isNaN) || signos.size !== 1) return null;
-  const signo = [...signos][0] as '+' | '-';
+  const signo = [...signos][0] as Signo;
   if (signo === '-' && (numeros.length !== 2 || numeros[0] < numeros[1])) return null;
-  const resultado = signo === '+' ? numeros.reduce((a, b) => a + b, 0) : numeros[0] - numeros[1];
+  // En 3.º se multiplica por una cifra: el número de arriba, por el de abajo (de 2 a 9).
+  if (signo === '×' && (numeros.length !== 2 || numeros[1] < 2 || numeros[1] > 9)) return null;
+  const resultado = signo === '+' ? numeros.reduce((a, b) => a + b, 0) : signo === '-' ? numeros[0] - numeros[1] : numeros[0] * numeros[1];
   return { numeros, signo, resultado };
 }
 
@@ -41,13 +49,17 @@ export const columnasDe = (o: Operacion) => Math.max(...[...o.numeros, o.resulta
 export const NOMBRE_COLUMNA = ['unidades', 'decenas', 'centenas', 'unidades de millar', 'decenas de millar'];
 export const SIGLA_COLUMNA = ['U', 'D', 'C', 'UM', 'DM'];
 
-/** Lo que te llevas al pasar a cada columna (en la suma, lo que pasa de diez; en la resta, 1 si se pidió). */
+/**
+ * Lo que te llevas al pasar a cada columna (en la suma, lo que pasa de diez; en la resta, 1 si se pidió; en la
+ * multiplicación, las decenas de lo que da la columna).
+ */
 export function llevadas(o: Operacion): number[] {
   const cols = columnasDe(o);
   const filas = o.numeros.map((n) => cifras(n, cols));
   const lleva = [0];
   for (let i = 0; i < cols; i++) {
     if (o.signo === '+') lleva.push(Math.floor((filas.reduce((s, f) => s + f[i], 0) + lleva[i]) / 10));
+    else if (o.signo === '×') lleva.push(Math.floor((filas[0][i] * o.numeros[1] + lleva[i]) / 10));
     else lleva.push(filas[0][i] < filas[1][i] + lleva[i] ? 1 : 0);
   }
   return lleva.slice(0, cols);
@@ -67,6 +79,15 @@ export function explicarColumna(o: Operacion, i: number): string {
     const cuenta = llegan.length
       ? `${llegan.map((x) => x.d).join(' + ')} = ${suma}${lleva ? `, y ${lleva} que te llevabas, ${total}` : ''}`
       : `no hay cifras que sumar, solo ${lleva} que te llevabas`;
+    if (total < 10 || ultima) return `${cuenta}: pones ${total}`;
+    return `${cuenta}: pones ${total % 10} y te llevas ${Math.floor(total / 10)}`;
+  }
+  if (o.signo === '×') {
+    const [cifra, por] = [filas[0][i], o.numeros[1]];
+    if (o.numeros[0] < 10 ** i) return `no hay cifra que multiplicar, solo ${lleva} que te llevabas: pones ${lleva}`;
+    const producto = cifra * por;
+    const total = producto + lleva;
+    const cuenta = `${cifra} × ${por} = ${producto}${lleva ? `, y ${lleva} que te llevabas, ${total}` : ''}`;
     if (total < 10 || ultima) return `${cuenta}: pones ${total}`;
     return `${cuenta}: pones ${total % 10} y te llevas ${Math.floor(total / 10)}`;
   }
@@ -98,9 +119,13 @@ export interface Correccion {
   columna?: number;
 }
 
+/** Las cifras (desde las unidades) puestas una detrás de otra: [0, 5, 15] → 1550. */
+const juntar = (columnas: number[]) => Number([...columnas].reverse().join(''));
+
 /**
- * Corrige el resultado y, si está mal, busca el fallo típico (olvidar la que te llevas, restar el pequeño del grande)
- * o, si no, explica la primera columna que está mal, empezando por las unidades.
+ * Corrige el resultado y, si está mal, busca el fallo típico (olvidar la que te llevas, restar el pequeño del grande,
+ * sumar la que te llevas antes de multiplicar) o, si no, explica la primera columna que está mal, empezando por las
+ * unidades.
  */
 export function corregirCuenta(o: Operacion, casillas: Casillas): Correccion {
   const cols = columnasDe(o);
@@ -126,6 +151,33 @@ export function corregirCuenta(o: Operacion, casillas: Casillas): Correccion {
         bien: false,
         columna: primeraLlevada,
         feedback: `Te has olvidado de **las que te llevas**. En las ${NOMBRE_COLUMNA[i]}, ${explicarColumna(o, i)}. Lo que te llevas se suma en las ${NOMBRE_COLUMNA[i + 1]}.`,
+      };
+    }
+  } else if (o.signo === '×') {
+    const [arriba, por] = [cifras(o.numeros[0]), o.numeros[1]];
+    const ultimaCifra = arriba.length - 1;
+    // Cada cifra multiplicada por separado, sin sumar lo que te llevas (la última se pone entera).
+    const sinLlevar = arriba.map((d, i) => (i === ultimaCifra ? d * por : (d * por) % 10));
+    // Sumar lo que te llevas antes de multiplicar: (7 + 4) × 5 en vez de 7 × 5 + 4.
+    let antes = 0;
+    const sumaAntes = arriba.map((d, i) => {
+      const t = (d + antes) * por;
+      antes = Math.floor(t / 10);
+      return i === ultimaCifra ? t : t % 10;
+    });
+    if (primeraLlevada > 0 && tuyo === juntar(sinLlevar)) {
+      const i = primeraLlevada - 1;
+      return {
+        bien: false,
+        columna: primeraLlevada,
+        feedback: `Te has olvidado de **las que te llevas**. En las ${NOMBRE_COLUMNA[i]}, ${explicarColumna(o, i)}. Lo que te llevas se suma en las ${NOMBRE_COLUMNA[i + 1]}, después de multiplicar.`,
+      };
+    }
+    if (primeraLlevada > 0 && tuyo === juntar(sumaAntes)) {
+      return {
+        bien: false,
+        columna: primeraLlevada,
+        feedback: `Lo que te llevas se suma **después** de multiplicar, no antes. En las ${NOMBRE_COLUMNA[primeraLlevada]}, ${explicarColumna(o, primeraLlevada)}.`,
       };
     }
   } else {
@@ -157,12 +209,13 @@ export function corregirCuenta(o: Operacion, casillas: Casillas): Correccion {
 
 /* ── Cálculo mental: «80 + 30 = [110]», «6 + [4] = 10» ── */
 
-/** «45 + 32 - 7» → 70 (de izquierda a derecha); NaN si no se puede leer. */
+/** «45 + 32 - 7» → 70 (de izquierda a derecha, y antes las multiplicaciones: «80 × 4»); NaN si no se puede leer. */
 export function evaluar(expresion: string): number {
   const partes = expresion.replace(/−/g, '-').trim().split(/\s*([+-])\s*/);
-  let total = leerNumero(partes[0]);
+  const termino = (t: string) => t.split(/\s*×\s*/).map(leerNumero).reduce((a, b) => a * b);
+  let total = termino(partes[0]);
   for (let i = 1; i < partes.length; i += 2) {
-    const n = leerNumero(partes[i + 1]);
+    const n = termino(partes[i + 1]);
     total = partes[i] === '+' ? total + n : total - n;
   }
   return total;
@@ -174,11 +227,26 @@ export function partirHueco(cuenta: string): { antes: string; despues: string; r
   return m ? { antes: m[1], despues: m[3], respuesta: m[2].trim() } : null;
 }
 
-/** ¿Es verdad la igualdad con la respuesta puesta? (lo comprueba el validador). */
+/** Aproximar al orden adecuado, el de la primera cifra: 85 → 90, 471 → 500, 3.612 → 4.000 (y 6 se queda en 6). */
+export function aproximar(n: number): number {
+  const orden = 10 ** (String(n).length - 1);
+  return Math.round(n / orden) * orden;
+}
+
+/**
+ * ¿Es verdad la igualdad con la respuesta puesta? (lo comprueba el validador). Con «≈» es una estimación: «85 × 6 ≈
+ * [540]» se comprueba aproximando antes cada número al orden adecuado (90 × 6 = 540).
+ */
 export function cuentaCierta(cuenta: string): boolean {
   const h = partirHueco(cuenta);
   if (!h) return false;
   const completa = `${h.antes}${h.respuesta}${h.despues}`;
+  const estimacion = completa.split('≈');
+  if (estimacion.length === 2) {
+    const aproximada = estimacion[0].replace(/\d[\d.]*/g, (n) => String(aproximar(leerNumero(n))));
+    const [a, b] = [evaluar(aproximada), evaluar(estimacion[1])];
+    return !isNaN(a) && a === b;
+  }
   const lados = completa.split('=');
   if (lados.length !== 2) return false;
   const [a, b] = lados.map(evaluar);

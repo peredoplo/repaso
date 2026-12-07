@@ -74,8 +74,60 @@ describe('aritmética', () => {
     expect(r.feedback).toMatch(/3 \+ 1 que te llevabas = 4; 5 − 4 = 1/);
   });
 
+  it('lee multiplicaciones por una cifra', () => {
+    expect(leerOperacion('378 × 5')).toEqual({ numeros: [378, 5], signo: '×', resultado: 1890 });
+    expect(leerOperacion('1.672 × 4')?.resultado).toBe(6688);
+    // Por una cifra (de 2 a 9), y nada de mezclar signos.
+    expect(leerOperacion('623 × 10')).toBeNull();
+    expect(leerOperacion('5 × 378')).toBeNull();
+    expect(leerOperacion('2 × 3 × 4')).toBeNull();
+    expect(leerOperacion('2 × 3 + 4')).toBeNull();
+    expect(llevadas(leerOperacion('378 × 5')!)).toEqual([0, 4, 3, 1]);
+    expect(llevadas(leerOperacion('409 × 8')!)).toEqual([0, 7, 0, 3]);
+  });
+
+  it('multiplicación: da por buena la cuenta y explica cada columna', () => {
+    const o = leerOperacion('378 × 5')!;
+    expect(corregirCuenta(o, casillas('1.890')).bien).toBe(true);
+    // Con el cero en medio: 0 × 8 = 0, y 7 que te llevabas (poner 0 es olvidar la que te llevas).
+    expect(corregirCuenta(leerOperacion('409 × 8')!, casillas('3.202')).feedback).toMatch(/las que te llevas/);
+    const r = corregirCuenta(leerOperacion('409 × 8')!, casillas('3.282'));
+    expect(r.columna).toBe(1);
+    expect(r.feedback).toBe('Mira las decenas: 0 × 8 = 0, y 7 que te llevabas, 7: pones 7.');
+    // La última cifra se pone entera; y si falta la que te llevas al final, se dice.
+    expect(corregirCuenta(o, casillas('1.790')).feedback).toBe('Mira las centenas: 3 × 5 = 15, y 3 que te llevabas, 18: pones 18.');
+    expect(corregirCuenta(o, casillas('890')).feedback).toBe('Mira las unidades de millar: no hay cifra que multiplicar, solo 1 que te llevabas: pones 1.');
+  });
+
+  it('multiplicación: se da cuenta de que se han olvidado las llevadas', () => {
+    const o = leerOperacion('378 × 5')!;
+    // 8 × 5 = 40 → 0; 7 × 5 = 35 → 5; 3 × 5 = 15.
+    const r = corregirCuenta(o, casillas('1.550'));
+    expect(r.feedback).toMatch(/las que te llevas/);
+    expect(r.feedback).toMatch(/8 × 5 = 40: pones 0 y te llevas 4/);
+    expect(r.columna).toBe(1);
+  });
+
+  it('multiplicación: se da cuenta de que la llevada se ha sumado antes de multiplicar', () => {
+    const o = leerOperacion('378 × 5')!;
+    // (7 + 4) × 5 = 55 en vez de 7 × 5 + 4 = 39.
+    const r = corregirCuenta(o, casillas('4.050'));
+    expect(r.feedback).toMatch(/después\*\* de multiplicar/);
+    expect(r.feedback).toMatch(/7 × 5 = 35, y 4 que te llevabas, 39: pones 9 y te llevas 3/);
+    expect(r.columna).toBe(1);
+  });
+
   it('cálculo mental: comprueba las igualdades con el hueco', () => {
     expect(evaluar('45 + 32 - 7')).toBe(70);
+    expect(evaluar('80 × 4')).toBe(320);
+    expect(evaluar('2 + 3 × 4')).toBe(14);
+    expect(cuentaCierta('4.000 × 2 = [8.000]')).toBe(true);
+    // Estimar: cada número, aproximado al orden de su primera cifra.
+    expect(cuentaCierta('85 × 6 ≈ [540]')).toBe(true);
+    expect(cuentaCierta('471 × 6 ≈ [3.000]')).toBe(true);
+    expect(cuentaCierta('3.612 × 2 ≈ [8.000]')).toBe(true);
+    expect(cuentaCierta('3.612 × 2 ≈ [6.000]')).toBe(false);
+    expect(cuentaCierta('3.612 × 2 ≈ [7.224]')).toBe(false);
     expect(cuentaCierta('6 + [4] = 10')).toBe(true);
     expect(cuentaCierta('[649] - 258 = 391')).toBe(true);
     expect(cuentaCierta('3.140 = 3.000 + [100] + 40')).toBe(true);
@@ -86,6 +138,8 @@ describe('aritmética', () => {
   it('la voz dice los signos y las siglas con palabras', () => {
     expect(paraDecir('1 UM = 10 C = 1.000 U')).toBe('1 unidad de millar es igual a 10 centenas es igual a 1.000 unidades');
     expect(paraDecir('4.152 − 2.534')).toBe('4.152 menos 2.534');
+    expect(paraDecir('378 × 5')).toBe('378 por 5');
+    expect(paraDecir('85 × 6 ≈ 540')).toBe('85 por 6 es más o menos 540');
     expect(paraDecir('8 < 9 y 7 > 5')).toBe('8 es menor que 9 y 7 es mayor que 5');
     expect(paraDecir('el 13.º y la 18.ª')).toBe('el decimotercero y la decimoctava');
     expect(paraDecir('4 UM + ___ C + 5 D')).toBe('4 unidades de millar más ___ centenas más 5 decenas');

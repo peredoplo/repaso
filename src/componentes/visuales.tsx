@@ -4,7 +4,7 @@
  */
 import { Fragment, type ReactNode } from 'react';
 import type { ColumnasT, GraficoT, RectaT } from '../contenido/esquema';
-import { escribirNumero, SIGLA_COLUMNA } from '../lib/aritmetica';
+import { escribirNumero, SIGLA_COLUMNA, type Signo } from '../lib/aritmetica';
 
 const soloCifras = (t: string) => t.replace(/\D/g, '');
 
@@ -17,8 +17,11 @@ const enColumnas = (t: string, columnas: number) => {
 interface PropsRejilla {
   columnas: number;
   filas: string[];
-  signo?: '+' | '-';
-  /** Las que te llevas en cada columna, desde las unidades: encima en la suma, entre los dos números en la resta. */
+  signo?: Signo;
+  /**
+   * Las que te llevas en cada columna, desde las unidades: encima en la suma y en la multiplicación, entre los dos
+   * números en la resta.
+   */
   llevadas?: ReactNode[];
   /** La fila del resultado, desde las unidades; sin ella, no hay raya. */
   abajo?: ReactNode[];
@@ -56,7 +59,7 @@ export function Rejilla({ columnas, filas, signo, llevadas, abajo, mal = [] }: P
         return (
           <Fragment key={k}>
             <div className="columnas__fila" role="row">
-              <span className="columnas__signo">{k === filas.length - 1 && signo ? (signo === '-' ? '−' : '+') : ''}</span>
+              <span className="columnas__signo">{k === filas.length - 1 && signo ? (signo === '-' ? '−' : signo) : ''}</span>
               {orden.map((i) => (
                 <span key={i} className={clase(i)} role="cell">
                   {cifras[i]}

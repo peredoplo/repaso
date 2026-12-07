@@ -1,0 +1,57 @@
+titulo: Coloca y multiplica
+subtitulo: Con ceros, con cuatro cifras y en problemas
+emoji: 🏀
+ejercicios:
+  - tipo: chat
+    titulo: Números más grandes
+    mensajes:
+      - de: valentina
+        texto: 'Con números de cuatro cifras se hace igual: el de una cifra, debajo de las unidades, y a multiplicar desde las unidades, columna a columna.'
+        columnas: { filas: ['1.672', '4'], signo: '×' }
+      - de: santiago
+        texto: 'He hecho 306 × 4. Unidades: 6 × 4 = 24, pongo el 4 y me llevo 2. Decenas: 0 × 4 = 0… ¡pongo 0! Me sale 1.204.'
+        columnas: { filas: ['306', '4'], signo: '×', resultado: '1.204', mal: [1] }
+      - de: vega
+        texto: 'Es verdad que 0 × 4 = 0, pero te llevabas 2: 0 + 2 = 2. Pones el 2, y sale 1.224. ¡El cero no se come lo que te llevas!'
+        columnas: { filas: ['306', '4'], signo: '×', llevadas: ['', '2'], resultado: '1.224' }
+      - de: hugo
+        texto: 'En los problemas, multiplicar es sumar muchas veces lo mismo. 427 canastas de 3 puntos son 427 veces 3 puntos: 427 × 3.'
+        dibujo: 🏀
+      - de: valentina
+        texto: 'Y multiplicar por 10 es facilísimo: se le pone un cero detrás. 623 × 10 = 6.230.'
+
+  # Ejercicio 2 de la ficha «Multiplicaciones llevando» (p. 24): «Coloca los números y calcula» (en las soluciones, 1.790)
+  - tipo: cuenta
+    operacion: 378 × 5
+
+  # Ejercicio 2 de la ficha: con un cero
+  - tipo: cuenta
+    operacion: 409 × 8
+
+  # Ejercicio 2 de la ficha
+  - tipo: cuenta
+    operacion: 1.672 × 4
+
+  # Ejercicio 3 de la ficha: Lara
+  - tipo: cuenta
+    problema: Lara ha marcado en esta temporada 427 canastas de 3 puntos. ¿Cuántos puntos ha anotado de esa forma?
+    dibujo: 🏀
+    operacion: 427 × 3
+
+  # Ejercicio 3 de la ficha: los billetes, paso a paso (en las soluciones, 2.375 € y la respuesta al revés)
+  - tipo: cuenta
+    enunciado: 'Primer paso: calcula.'
+    problema: En las cajas del hipermercado han recogido hoy 1.275 billetes de 5 €. ¿Cuánto dinero es?
+    dibujo: 💶
+    operacion: 1.275 × 5
+
+  - tipo: elegir
+    enunciado: 'Segundo paso: compara.'
+    pregunta: Han recogido 1.275 billetes de 5 €, que son 6.375 €, y 623 billetes de 10 €, que son 6.230 €. ¿En qué tipo de billete han recogido más dinero?
+    dibujo: 💶
+    correcta: En los billetes de 5 €
+    incorrectas:
+      - texto: En los billetes de 10 €
+        feedback: 'Cada billete de 10 € vale más, pero hay muchos menos. Mira el dinero: 6.375 € con los de 5 € y 6.230 € con los de 10 €. 6.375 > 6.230.'
+      - texto: Lo mismo en los dos
+        feedback: 'Casi, pero no: 6.375 € con los de 5 € y 6.230 € con los de 10 €. Hay 145 € más en los de 5 €.'

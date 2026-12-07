@@ -7,9 +7,9 @@ import { Rejilla } from '../visuales';
 import type { PropsEjercicio } from './tipos';
 
 /**
- * Una suma o una resta en columna, como en el cuaderno: el resultado se escribe cifra a cifra, empezando por las
- * unidades (al escribir una, se salta a la columna de la izquierda), y se pueden apuntar las que te llevas (encima en la
- * suma; en la resta, entre los dos números, porque se suman al de abajo),
+ * Una suma, una resta o una multiplicación por una cifra en columna, como en el cuaderno: el resultado se escribe cifra
+ * a cifra, empezando por las unidades (al escribir una, se salta a la columna de la izquierda), y se pueden apuntar las
+ * que te llevas (encima en la suma y en la multiplicación; en la resta, entre los dos números, porque se suman al de abajo),
  * que no se corrigen. Al fallar, la columna del fallo sale en rojo y el pie dice qué ha pasado en ella.
  */
 export default function Cuenta({ ejercicio: e, resultado, registrar }: PropsEjercicio<CuentaT>) {

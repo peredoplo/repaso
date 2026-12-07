@@ -1,0 +1,108 @@
+titulo: El sustantivo
+subtitulo: Común o propio, individual o colectivo
+emoji: 🏷️
+ejercicios:
+  - tipo: chat
+    titulo: La palabra que nombra
+    mensajes:
+      - de: vega
+        texto: 'El **sustantivo** es la palabra que sirve para nombrar a personas, animales o cosas: **tío**, **perro**, **pelota**.'
+        dibujo: 🧑 🐶 ⚽
+      - de: hugo
+        texto: 'El sustantivo **común** nombra seres vivos o cosas de una misma clase: «perro» vale para todos los perros.'
+        dibujo: 🐕 🐩 🐶
+      - de: valentina
+        texto: 'El sustantivo **propio** dice cómo se llama una persona, un animal o un lugar: **Alfredo**, **Jujo**, **Vigo**. Siempre empieza por mayúscula.'
+        dibujo: 🔠
+      - de: santiago
+        texto: 'Entonces en «Mi tío Alfredo vive en Vigo», el sustantivo es **vive**.'
+        dibujo: 😎
+      - de: vega
+        texto: '¡No! **Vive** dice lo que hace: es una acción. Los sustantivos son **tío**, **Alfredo** y **Vigo**, que nombran a alguien o algo.'
+      - de: hugo
+        texto: 'Truco para los comunes: delante se puede poner **el**, **la**, **un** o **una**. El tío, la casa, un palo… ¡pero «el vive» no se dice!'
+      - de: valentina
+        texto: 'Otra pareja: el sustantivo **individual** nombra uno solo, como **pájaro**; el **colectivo** nombra un grupo, como **bandada**, aunque esté en singular.'
+        dibujo: 🐦 → 🐦🐦🐦
+      - de: santiago
+        texto: '¡Pues **gorriones** es colectivo, que son muchos!'
+      - de: vega
+        texto: 'No: son muchos porque está en plural, pero un gorrión es uno solo. Colectivo es el que ya nombra un grupo en singular: una **bandada**, un **equipo**.'
+
+  # 1. de la ficha de Santillana: «¿Qué es el sustantivo? Marca la definición correcta»
+  - tipo: elegir
+    enunciado: ¿Qué es el sustantivo? Marca la definición correcta.
+    dibujo: 🏷️
+    correcta: Es la palabra que sirve para nombrar a personas, animales o cosas.
+    incorrectas:
+      - texto: Es la palabra que sirve para explicar cómo nos encontramos.
+        feedback: 'Cómo nos encontramos lo dicen palabras como **contento** o **cansado**. El sustantivo **nombra** a personas, animales o cosas.'
+      - texto: Es la palabra que dice lo que hacemos.
+        feedback: 'Lo que hacemos (correr, saltar, vivir) son acciones. El sustantivo **nombra** a personas, animales o cosas.'
+
+  # 1. de la ficha de Edelvives: «Subraya los sustantivos»
+  - tipo: elegir
+    enunciado: ¿Cuál es un sustantivo?
+    pregunta: La bandada de gorriones sobrevolaba Granada.
+    dibujo: 🐦
+    correcta: gorriones
+    incorrectas:
+      - texto: sobrevolaba
+        feedback: '**Sobrevolaba** dice lo que hacían: es una acción. **Gorriones** nombra a unos animales: es un sustantivo (y también **bandada** y **Granada**).'
+      - texto: la
+        feedback: '**La** va delante del sustantivo, pero no nombra nada. **Gorriones** nombra a unos animales: es un sustantivo.'
+      - texto: de
+        feedback: '**De** solo une palabras: no nombra nada. **Gorriones** nombra a unos animales: es un sustantivo.'
+
+  # 2. de la ficha de Santillana: «Completa cada afirmación con la palabra adecuada» (común, propio)
+  - tipo: elegir
+    enunciado: Completa con la palabra adecuada.
+    pregunta: El sustantivo ___ sirve para decir cómo se llama una persona, un animal o un lugar.
+    dibujo: 🔠
+    correcta: propio
+    incorrectas:
+      - texto: común
+        feedback: 'El **común** nombra seres vivos o cosas de una misma clase (perro, ciudad). El que dice cómo se llama alguien o un lugar (Jujo, Vigo) es el **propio**.'
+
+  # 3. de la ficha de Santillana: «Lee y rodea los sustantivos. Después, escribe» (en las soluciones faltaba Alfredo)
+  - tipo: clasificar
+    enunciado: 'Mi tío Alfredo vive en Vigo. Le gusta pasear con su perro Jujo. ¿Común o propio?'
+    grupos:
+      - nombre: Sustantivo común
+        dibujo: 🐶
+        fichas:
+          - texto: tío
+            feedback: '**Tío** vale para todos los tíos: no dice cómo se llama. Es **común**.'
+          - texto: perro
+            feedback: '**Perro** vale para todos los perros; el suyo se llama Jujo. Perro es **común**.'
+      - nombre: Sustantivo propio
+        dibujo: 🔠
+        fichas:
+          - texto: Alfredo
+            feedback: '**Alfredo** es el nombre de una persona, con mayúscula: es **propio**.'
+          - texto: Vigo
+            feedback: '**Vigo** es el nombre de un lugar, una ciudad: es **propio**.'
+          - texto: Jujo
+            feedback: '**Jujo** es el nombre del perro, con mayúscula: es **propio**.'
+
+  # 4. de la ficha de Santillana: «Une cada sustantivo individual con su correspondiente colectivo»
+  - tipo: unir
+    enunciado: Une cada sustantivo individual con su colectivo.
+    pares:
+      - [rosa, rosal]
+      - [cubierto, cubertería]
+      - [pájaro, bandada]
+      - [diente, dentadura]
+      - [árbol, bosque]
+
+  # 2. de la ficha de Edelvives: la tabla de propios y colectivos (en las soluciones, Ismael estaba en los colectivos)
+  - tipo: elegir
+    enunciado: ¿Cuál es un sustantivo colectivo?
+    pregunta: En aquel autobús viajaba todo el equipo de fútbol.
+    dibujo: 🚌
+    correcta: equipo
+    incorrectas:
+      - texto: autobús
+        feedback: 'Un **autobús** es uno solo: es individual. **Equipo** nombra a muchos jugadores juntos: es colectivo.'
+      - texto: fútbol
+        feedback: '**Fútbol** nombra un deporte, no un grupo. **Equipo** nombra a muchos jugadores juntos: es colectivo.'

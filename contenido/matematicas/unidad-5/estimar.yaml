@@ -1,0 +1,97 @@
+titulo: Estimar multiplicaciones
+subtitulo: Aproximar primero y multiplicar después
+emoji: 🔮
+ejercicios:
+  - tipo: chat
+    titulo: Más o menos
+    mensajes:
+      - de: santiago
+        texto: 'Estimar es calcular más o menos. Para estimar 78 × 4, aproximo 78 a las decenas, 80, y multiplico: 80 × 4 = 320.'
+        dibujo: 78 × 4 → 80 × 4 = 320
+      - de: valentina
+        texto: 'Con números redondos es fácil: multiplicas las cifras y pones los ceros. 8 × 4 = 32, y un cero, 320. En 900 × 2, 9 × 2 = 18, y dos ceros, 1.800.'
+      - de: hugo
+        texto: 'Se aproxima al orden adecuado: los números de dos cifras, a las decenas; los de tres, a las centenas; y los de cuatro, a los millares.'
+      - de: vega
+        texto: 'Yo, para estimar 1.976 × 4, he quitado lo de detrás: 1.000 × 4 = 4.000.'
+        dibujo: 😅
+      - de: santiago
+        texto: '¡Mira las centenas! Son un 9, y con 5 o más se aproxima hacia arriba, a 2.000. 2.000 × 4 = 8.000. La cuenta exacta da 7.904: ¡mucho más cerca!'
+        recta: { desde: 1000, hasta: 2000, paso: 100, marcas: [1976] }
+      - de: valentina
+        texto: 'Si el problema pregunta «aproximadamente» o «más o menos», se estima. Y para saber si algo pasa de un número, muchas veces basta con estimar.'
+
+  # Ejercicio 1 de la ficha «Estimación de multiplicaciones» (p. 25): a las decenas
+  - tipo: elegir
+    enunciado: Estima aproximando a las decenas.
+    pregunta: 78 × 4
+    correcta: '320'
+    incorrectas:
+      - texto: '312'
+        feedback: '312 es la cuenta exacta. Para estimar, aproxima: 78 se aproxima a 80, y 80 × 4 = 320.'
+      - texto: '280'
+        feedback: '78 se aproxima a 80, no a 70: las unidades son un 8, y 8 > 5. 80 × 4 = 320.'
+
+  # Ejercicio 1 de la ficha: a las decenas y a las centenas (en las soluciones, 69 × 8 = 752; es 552)
+  - tipo: calcula
+    enunciado: Estima cada multiplicación aproximando al orden adecuado.
+    cuentas:
+      - cuenta: 85 × 6 ≈ [540]
+        feedback: '85 se aproxima a 90 (con un 5 se sube): 9 × 6 = 54, y un cero, 540.'
+      - cuenta: 69 × 8 ≈ [560]
+        feedback: '69 se aproxima a 70: 7 × 8 = 56, y un cero, 560.'
+      - cuenta: 926 × 2 ≈ [1.800]
+        feedback: '926 se aproxima a 900: 9 × 2 = 18, y dos ceros, 1.800.'
+      - cuenta: 784 × 7 ≈ [5.600]
+        feedback: '784 se aproxima a 800: 8 × 7 = 56, y dos ceros, 5.600.'
+      - cuenta: 471 × 6 ≈ [3.000]
+        feedback: '471 se aproxima a 500 (las decenas son un 7): 5 × 6 = 30, y dos ceros, 3.000.'
+      - cuenta: 819 × 4 ≈ [3.200]
+        feedback: '819 se aproxima a 800: 8 × 4 = 32, y dos ceros, 3.200.'
+
+  # Ejercicio 1 de la ficha: a los millares
+  - tipo: elegir
+    enunciado: Estima aproximando a los millares.
+    pregunta: 3.612 × 2
+    recta: { desde: 3000, hasta: 4000, paso: 100, marcas: [3612] }
+    correcta: '8.000'
+    incorrectas:
+      - texto: '6.000'
+        feedback: '3.612 se aproxima a 4.000, no a 3.000: las centenas son un 6, y 6 > 5. 4.000 × 2 = 8.000.'
+      - texto: '7.224'
+        feedback: '7.224 es la cuenta exacta. Para estimar: 3.612 se aproxima a 4.000, y 4.000 × 2 = 8.000.'
+
+  # Ejercicio 1 de la ficha: a los millares
+  - tipo: calcula
+    enunciado: Estima aproximando a los millares.
+    cuentas:
+      - cuenta: 1.976 × 4 ≈ [8.000]
+        feedback: '1.976 se aproxima a 2.000 (las centenas son un 9): 2 × 4 = 8, y tres ceros, 8.000.'
+      - cuenta: 1.228 × 9 ≈ [9.000]
+        feedback: '1.228 se aproxima a 1.000 (las centenas son un 2): 1.000 × 9 = 9.000.'
+      - cuenta: 1.399 × 7 ≈ [7.000]
+        feedback: '1.399 se aproxima a 1.000 (las centenas son un 3): 1.000 × 7 = 7.000.'
+
+  # Ejercicio 3 de la ficha: las tabletas
+  - tipo: elegir
+    enunciado: Piensa y resuelve.
+    pregunta: María quiere comprar tabletas iguales para sus 3 nietas. Cada una cuesta 325 €. ¿Cuánto le costarán aproximadamente?
+    dibujo: 📱 📱 📱
+    correcta: Unos 900 €
+    incorrectas:
+      - texto: Justo 975 €
+        feedback: '975 € es el precio exacto. Te preguntan «aproximadamente»: 325 se aproxima a 300, y 300 × 3 = 900 €.'
+      - texto: Unos 1.200 €
+        feedback: '325 se aproxima a 300, no a 400: las decenas son un 2. 300 × 3 = 900 €.'
+
+  # Ejercicio 3 de la ficha: la exposición
+  - tipo: elegir
+    enunciado: Piensa y resuelve.
+    pregunta: Una exposición recibió 1.089 visitantes. Cada entrada costaba 8 €. ¿Fueron más o menos de 7.500 € los ingresos? ¿Necesitas hacer el cálculo exacto para saberlo?
+    dibujo: 🖼️ 🎟️
+    correcta: Más, y basta con estimar
+    incorrectas:
+      - texto: Menos de 7.500 €
+        feedback: 'Estima: 1.089 se aproxima a 1.000, y 1.000 × 8 = 8.000 €, que ya pasa de 7.500. Y como 1.089 es más que 1.000, los ingresos son aún más (8.712 €).'
+      - texto: Más, pero hay que hacer la cuenta exacta
+        feedback: 'Basta con estimar: 1.089 es más que 1.000, así que los ingresos son más que 1.000 × 8 = 8.000 €, y 8.000 > 7.500. No hace falta la cuenta exacta.'

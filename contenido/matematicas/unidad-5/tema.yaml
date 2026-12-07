@@ -1,0 +1,14 @@
+# Fichas del cole: Matemáticas 3.º (Santillana), unidad 5, fichas de refuerzo «Multiplicaciones llevando» (p. 24) y
+# «Estimación de multiplicaciones» (p. 25); 6 de diciembre de 2026. Corto, a petición del autor. Las soluciones
+# escritas a mano tenían fallos, que aquí van corregidos: 378 × 5 = 1.890 (no 1.790), 69 × 8 = 552 (no 752) y
+# 1.275 × 5 = 6.375 (no 2.375): con los billetes de 5 € se recoge más dinero (6.375 €) que con los de 10 € (6.230 €).
+# Como en Numeritis: la teoría la cuentan los personajes, uno se equivoca y otro explica por qué.
+asignatura: Matemáticas
+titulo: Unidad 5 · Multiplicaciones llevando
+descripcion: Multiplicar por una cifra llevando, con ceros y con números de cuatro cifras, problemas y estimar multiplicaciones.
+idioma: es
+lecciones:
+  - multiplicar-llevando
+  - coloca-y-multiplica
+  - estimar
+  - examen

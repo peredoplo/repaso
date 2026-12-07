@@ -1,0 +1,104 @@
+titulo: Género y número
+subtitulo: Y cómo se analiza un sustantivo
+emoji: 🐱
+ejercicios:
+  - tipo: chat
+    titulo: El gato, la gata, los gatos y las gatas
+    mensajes:
+      - de: hugo
+        texto: 'Los sustantivos tienen **género**: pueden ser **masculinos** (el gato, un frutero) o **femeninos** (la gata, una naranja).'
+        dibujo: 🐈
+      - de: valentina
+        texto: 'Y tienen **número**: **singular** si nombran uno solo (gato) y **plural** si nombran varios (gatos). El plural suele acabar en **s** o en **es**: árbol, árboles.'
+        dibujo: 🐈 → 🐈🐈
+      - de: santiago
+        texto: 'Fácil: los masculinos acaban en o y los femeninos en a. Así que **mano** es masculino.'
+        dibujo: 😎
+      - de: vega
+        texto: '¡Trampa! Se dice **la** mano: es femenino. Para saber el género, ponle delante **el** o **la**: con el, es masculino, y con la, femenino.'
+        dibujo: ✋
+      - de: hugo
+        texto: 'Más cosas: los sustantivos que nombran personas o animales son **animados** (Javier, manada); los que nombran cosas, **inanimados** (reloj, teclado).'
+        dibujo: 🐺 ⌚
+      - de: valentina
+        texto: 'Para analizar un sustantivo, se dice todo: «**alfombra**: sustantivo común, femenino, singular, individual, inanimado».'
+      - de: santiago
+        texto: '¡Ahora yo! **Manada**: común, femenino, singular, colectivo y animado. Es singular, una manada, aunque tenga muchos animales.'
+        dibujo: 🐺🐺🐺
+
+  # 1. de la ficha de Santillana (p. 16): «Lee y completa» (masculino, singular, femenino, plural)
+  - tipo: elegir
+    enunciado: Completa.
+    pregunta: El número de un sustantivo puede ser singular o ___.
+    dibujo: 🔢
+    correcta: plural
+    incorrectas:
+      - texto: masculino
+        feedback: 'Masculino y femenino son el **género**. El número dice si es uno o varios: **singular** o **plural**.'
+      - texto: femenino
+        feedback: 'Masculino y femenino son el **género**. El número dice si es uno o varios: **singular** o **plural**.'
+
+  # 2. de la ficha de Santillana: «Repasa y escribe el sustantivo que corresponda en cada caso» (la tabla del gato)
+  - tipo: escribir
+    enunciado: Escribe el sustantivo que falta, femenino y plural.
+    pregunta: 'el gato → la gata → los gatos → las ___'
+    dibujo: 🐈
+    respuestas: [gatas]
+    errores:
+      - igual: gatos
+        feedback: '**Gatos** es masculino. Falta el femenino plural: **gatas**.'
+      - igual: gata
+        feedback: 'Está bien el femenino, pero son varias: **gatas**, con s.'
+    explicacion: 'Gato (masculino singular), gata (femenino singular), gatos (masculino plural) y **gatas** (femenino plural).'
+
+  # 3. de la ficha de Santillana: «Escribe cada palabra donde corresponda» (canicas, niños, recreo, pelota)
+  - tipo: elegir
+    enunciado: ¿Qué palabra va en el hueco?
+    pregunta: En el recreo los niños juegan a la ___ y a las canicas.
+    dibujo: ⚽
+    correcta: pelota
+    incorrectas:
+      - texto: canicas
+        feedback: 'Delante pone **la**: singular y femenino. **Canicas** es plural (las canicas). Va **pelota**: la pelota.'
+      - texto: recreo
+        feedback: 'Delante pone **la**: femenino. **Recreo** es masculino (el recreo). Va **pelota**: la pelota.'
+
+  # 3. de la ficha de Santillana: fresas, naranja, frutero
+  - tipo: elegir
+    enunciado: ¿Qué palabra va en el hueco?
+    pregunta: En el frutero hay una ___ y muchas fresas.
+    dibujo: 🍊 🍓
+    correcta: naranja
+    incorrectas:
+      - texto: fresas
+        feedback: '**Una** va con un sustantivo singular, y **fresas** es plural (muchas fresas). Va **naranja**: una naranja.'
+      - texto: frutero
+        feedback: '**Una** va con un sustantivo femenino, y **frutero** es masculino (el frutero). Va **naranja**: una naranja.'
+
+  # 4. de la ficha de Edelvives: «Analiza los nombres como en el ejemplo» (reloj)
+  - tipo: elegir
+    enunciado: ¿Cómo se analiza este sustantivo?
+    pregunta: reloj
+    dibujo: ⌚
+    correcta: Común, masculino, singular, individual, inanimado
+    incorrectas:
+      - texto: Común, femenino, singular, individual, inanimado
+        feedback: 'Se dice **el** reloj: es masculino.'
+      - texto: Propio, masculino, singular, individual, inanimado
+        feedback: '**Reloj** vale para todos los relojes y va con minúscula: es **común**.'
+      - texto: Común, masculino, singular, individual, animado
+        feedback: 'Un reloj es una cosa, no una persona ni un animal: es **inanimado**.'
+
+  # 4. de la ficha de Edelvives: manada
+  - tipo: elegir
+    enunciado: ¿Cómo se analiza este sustantivo?
+    pregunta: manada
+    dibujo: 🐺🐺🐺
+    correcta: Común, femenino, singular, colectivo, animado
+    incorrectas:
+      - texto: Común, femenino, plural, colectivo, animado
+        feedback: 'Es **una** manada: singular. Tiene muchos animales, pero eso la hace **colectiva**, no plural.'
+      - texto: Común, femenino, singular, individual, animado
+        feedback: 'Una manada es un grupo de muchos animales: es **colectivo**.'
+      - texto: Común, femenino, singular, colectivo, inanimado
+        feedback: 'Una manada es de animales, seres vivos: es **animado**.'
