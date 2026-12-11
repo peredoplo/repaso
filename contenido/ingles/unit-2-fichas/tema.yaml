@@ -1,6 +1,6 @@
 # Fichas del aula virtual de los profes: «Lead the Way 3, Unit 2», Vocabulary 1 y 2 y Grammar 1 y 2 (30 de noviembre de
 # 2026), con las soluciones que dieron. Para el mismo examen que «Unit 2 · Eat well», que sigue como estaba.
-# Lecciones cortas (como mucho 8 pantallas): cada dos, un cofre.
+# Lecciones cortas (como mucho 8 pantallas): el test «¿Cuánto sabes ya?» dice cuáles ya se saben.
 asignatura: Inglés
 titulo: Unit 2 · Fichas del aula virtual
 descripcion: Las fichas de Vocabulary y Grammar de los profes, con la comida, some y any, Is there any…? y Are there any…?
@@ -16,3 +16,29 @@ lecciones:
   - party
   - party-2
   - examen
+# Los cromos del álbum: uno por hazaña (src/lib/cromos.ts), las comidas de las fichas con su some, any, Is o Are.
+cromos:
+  - emoji: 🍓
+    nombre: Strawberries
+    dato: 'Las fresas se pueden contar, así que se dice hay algunas fresas (*There are some strawberries*).'
+  - emoji: 🧀
+    nombre: Cheese
+    dato: 'El queso no se cuenta de uno en uno, así que se dice hay queso (*There''s some cheese*).'
+  - emoji: 🍄
+    nombre: Mushrooms
+    dato: 'Para preguntar si hay champiñones, se empieza con (*Are*), porque son muchos: (*Are there any mushrooms?*)'
+  - emoji: 🍚
+    nombre: Rice
+    dato: 'El arroz no se cuenta, así que se pregunta con (*Is*): ¿hay arroz? (*Is there any rice?*)'
+  - emoji: 🥞
+    nombre: Pancakes
+    dato: 'Las tortitas (*pancakes*) se cuentan. Si no hay ninguna: no hay tortitas (*There aren''t any pancakes*).'
+  - emoji: 🐟
+    nombre: Tuna
+    dato: 'El atún (*tuna*) es un pescado. Un sándwich de atún es un (*tuna sandwich*).'
+  - emoji: 🍝
+    nombre: Pasta
+    dato: '¿Cuál es tu comida favorita? (*What''s your favourite food?*) Pasta con salsa de tomate (*pasta with tomato sauce*).'
+  - emoji: 🍪
+    nombre: Biscuits
+    dato: 'En Gran Bretaña, las galletas son (*biscuits*); en Estados Unidos, (*cookies*).'

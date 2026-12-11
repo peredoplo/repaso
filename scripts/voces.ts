@@ -186,6 +186,13 @@ async function main() {
       mensajes.set(claveMensaje(m.de, m.texto), { voz: VOCES[m.de as keyof typeof VOCES], texto: m.texto.trim() });
     }
   }
+  // Los cromos: el nombre, en inglés, con la voz de las frases; el dato, como un mensaje del narrador («narrador|texto»).
+  for (const t of c.temas.values()) {
+    for (const cromo of t.cromos) {
+      todas.add(cromo.nombre.trim());
+      mensajes.set(claveMensaje('narrador', cromo.dato), { voz: NARRADOR, texto: cromo.dato.trim() });
+    }
+  }
   const archivoMensaje = (m: { voz: Voz; texto: string }) => `${hash(m.texto, firmaMensaje(m.voz), VELOCIDAD_CHAT)}.mp3`;
   // El principio de cada ejercicio: la orden (en el idioma de su tema) y sus frases.
   const inicios = new Map<string, { inicio: Inicio; enIngles: boolean; sinLeer: boolean }>();

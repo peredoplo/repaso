@@ -55,6 +55,7 @@ ejercicios:
         feedback: 'El helado es lo que le gusta a Jimmy. A Sue no le gustan los champiñones: **mushrooms**.'
 
   - tipo: elegir
+    test: false # No sale en el test: sin la tabla no se sabe a quién le gusta.
     enunciado: ¿A quién le gusta?
     dibujo: 👍🥔🛍️🍝
     pregunta: ___ likes crisps and pasta.

@@ -7,7 +7,9 @@ import type { z } from 'zod';
 import { columnasDe, cuentaCierta, leerOperacion } from '../lib/aritmetica';
 import { opcionesDe, partirOpcion, textoFicha } from '../lib/frases';
 import { HUECO, normalizar, partirPiezas } from '../lib/normalizar';
-import { esTeoria, Leccion, Perfiles, Tema, type ColumnasT, type EjercicioT, type GraficoT, type Perfil, type RectaT } from './esquema';
+import { HAZANAS } from '../lib/cromos';
+import { MIN_EN_EL_TEST, testables } from '../lib/saber';
+import { esTeoria, Leccion, Perfiles, Tema, type ColumnasT, type CromoT, type EjercicioT, type GraficoT, type Perfil, type RectaT } from './esquema';
 
 type VisualesT = { columnas?: ColumnasT; recta?: RectaT; grafico?: GraficoT };
 
@@ -42,6 +44,10 @@ export interface TemaC {
   sinLeer: boolean;
   idioma: 'es' | 'en';
   lecciones: LeccionC[];
+  /** «2026-12-18»: el día del examen del cole. */
+  fechaExamen?: string;
+  /** Los cromos del álbum, con su id («natural-sciences/unit-2/dolphin»). */
+  cromos: (CromoT & { id: string })[];
 }
 
 export interface Contenido {
@@ -159,14 +165,18 @@ function comprobarEjercicio(e: EjercicioT, donde: string, errores: string[]): vo
       break;
     case 'chat':
       if (e.mensajes.length > MAX_MENSAJES) errores.push(`${donde}: el chat tiene ${e.mensajes.length} mensajes; como mucho ${MAX_MENSAJES}`);
-      // Primero en español y luego, entre paréntesis, en inglés: «nutrición (*nutrition*)». Si no, la voz dice el inglés
-      // seguido, y una «y» suelta entre dos palabras en inglés la leía «y griega» (revisión del autor, 3 de noviembre de 2026).
-      for (const m of e.mensajes) {
-        if (m.texto.replace(/\(\*[^*]+\*\)/g, '').replace(/\*\*[^*]+\*\*/g, '').includes('*')) {
-          errores.push(`${donde}: «${m.texto.slice(0, 40)}…»: el inglés va entre paréntesis detrás del español, «nutrición (*nutrition*)»`);
-        }
-      }
+      for (const m of e.mensajes) comprobarInglesEntreParentesis(m.texto, donde, errores);
       break;
+  }
+}
+
+/**
+ * Primero en español y luego, entre paréntesis, en inglés: «nutrición (*nutrition*)». Si no, la voz dice el inglés
+ * seguido, y una «y» suelta entre dos palabras en inglés la leía «y griega» (revisión del autor, 3 de noviembre de 2026).
+ */
+function comprobarInglesEntreParentesis(texto: string, donde: string, errores: string[]): void {
+  if (texto.replace(/\(\*[^*]+\*\)/g, '').replace(/\*\*[^*]+\*\*/g, '').includes('*')) {
+    errores.push(`${donde}: «${texto.slice(0, 40)}…»: el inglés va entre paréntesis detrás del español, «nutrición (*nutrition*)»`);
   }
 }
 
@@ -234,9 +244,33 @@ export function cargarContenido(archivos: Record<string, string>): Contenido {
       for (const d of l.examen?.de ?? []) {
         if (!tema.lecciones.includes(d)) errores.push(`${archivo}: el examen usa «${d}», que no está en el tema`);
       }
-      lecciones.push({ id: lid, ruta, titulo: l.titulo, subtitulo: l.subtitulo, emoji: l.emoji, ejercicios: conId, examen: l.examen });
+      const leccion = { id: lid, ruta, titulo: l.titulo, subtitulo: l.subtitulo, emoji: l.emoji, ejercicios: conId, examen: l.examen };
+      // El test «¿Cuánto sabes ya?» pregunta dos de cada lección: con menos, no se sabe si se sabe.
+      const enElTest = testables(leccion).length;
+      if (!tema.sinLeer && !l.examen && enElTest > 0 && enElTest < MIN_EN_EL_TEST) {
+        errores.push(`${archivo}: solo ${enElTest} ejercicio puede salir en el test; hacen falta ${MIN_EN_EL_TEST} (elegir, ordenar, escribir, cuenta o calcula, sin «test: false»)`);
+      }
+      lecciones.push(leccion);
     }
-    temas.set(id, { id, asignatura: tema.asignatura, titulo: tema.titulo, descripcion: tema.descripcion, enunciados: tema.enunciados, sinLeer: tema.sinLeer, idioma: tema.idioma, lecciones });
+    const cromos = (tema.cromos ?? []).map((c) => ({ ...c, id: `${id}/${c.nombre.toLowerCase().replace(/[^a-z0-9]+/g, '-')}` }));
+    if (tema.cromos) {
+      if (tema.sinLeer) errores.push(`${archivoTema}: los cromos son para los temas con test, no para los sin leer`);
+      if (cromos.length !== HAZANAS.length) errores.push(`${archivoTema}: tiene ${cromos.length} cromos; van ${HAZANAS.length}, uno por hazaña`);
+      if (new Set(cromos.map((c) => c.id)).size !== cromos.length) errores.push(`${archivoTema}: cromos repetidos`);
+      for (const c of cromos) comprobarInglesEntreParentesis(c.dato, `${archivoTema} (cromo ${c.nombre})`, errores);
+    }
+    temas.set(id, {
+      id,
+      asignatura: tema.asignatura,
+      titulo: tema.titulo,
+      descripcion: tema.descripcion,
+      enunciados: tema.enunciados,
+      sinLeer: tema.sinLeer,
+      idioma: tema.idioma,
+      lecciones,
+      fechaExamen: tema.fechaExamen,
+      cromos,
+    });
   }
 
   let perfiles: Perfil[] = [];

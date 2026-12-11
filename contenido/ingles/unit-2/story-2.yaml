@@ -71,6 +71,7 @@ ejercicios:
         feedback: 'El chocolate no quita el enfado. Mejor sentarse y respirar hondo: **Sit down and breathe in and out.**'
 
   - tipo: elegir
+    test: false # No sale en el test: sin el cuento no se entiende.
     enunciado: Elige la palabra que falta.
     pregunta: Remember, the sandwich competition is for ___.
     correcta: fun

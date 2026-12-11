@@ -1,7 +1,7 @@
 # Fichas del cole: «Vertebrate animals · Unit 2 Support» y «Unit 2 Reach higher», y la guía para las familias con el
 # vocabulario (Outside the Box, Natural Science 3; 29 de noviembre de 2026).
 # La teoría, en español, la cuentan los personajes en el chat (con el vocabulario en inglés); los ejercicios, en inglés.
-# Lecciones cortas (como mucho 8 pantallas): cada dos, un cofre.
+# Lecciones cortas (como mucho 8 pantallas): el test «¿Cuánto sabes ya?» dice cuáles ya se saben.
 asignatura: Natural Sciences
 titulo: Unit 2 · Vertebrate animals
 descripcion: Los vertebrados y sus cinco grupos, qué comen, cómo nacen, cómo se relacionan, la sangre caliente y fría, y la metamorfosis de la rana.
@@ -21,3 +21,29 @@ lecciones:
   - metamorfosis
   - crucigrama
   - examen
+# Los cromos del álbum: uno por hazaña (src/lib/cromos.ts), un animal de cada grupo con lo que se aprende de él.
+cromos:
+  - emoji: 🐬
+    nombre: Dolphin
+    dato: 'Vive en el mar, pero es un mamífero (*mammal*): respira con pulmones (*lungs*) y es vivíparo (*viviparous*).'
+  - emoji: 🦇
+    nombre: Bat
+    dato: 'Es el único mamífero (*mammal*) que vuela de verdad, con unas alas (*wings*) de piel.'
+  - emoji: 🐧
+    nombre: Penguin
+    dato: 'Es un ave (*bird*), con plumas (*feathers*) y pico (*beak*), pero no vuela: nada muy bien.'
+  - emoji: 🦅
+    nombre: Eagle
+    dato: 'Es un ave (*bird*) carnívora (*carnivore*): su pico (*beak*) curvo es para comer carne. El pico de cada ave depende de lo que come.'
+  - emoji: 🦁
+    nombre: Lion
+    dato: 'Es un mamífero (*mammal*) carnívoro (*carnivore*), con dientes grandes y afilados (*big, sharp teeth*). Ruge para defender su territorio.'
+  - emoji: 🐍
+    nombre: Snake
+    dato: 'Es un reptil (*reptile*) de sangre fría (*cold-blooded*). No tiene patas: se mueve reptando (*slither*).'
+  - emoji: 🦈
+    nombre: Shark
+    dato: 'Es un pez (*fish*), con aletas (*fins*) y branquias (*gills*). Algunos son ovovivíparos (*ovoviviparous*): los huevos se abren dentro de la madre.'
+  - emoji: 🐸
+    nombre: Frog
+    dato: 'Es un anfibio (*amphibian*) de piel húmeda (*moist skin*). De pequeña es un renacuajo (*tadpole*) que respira por branquias (*gills*).'

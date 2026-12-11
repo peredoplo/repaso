@@ -14,6 +14,17 @@ export interface Progreso {
   cofres: string[];
   /** Pegatinas conseguidas: id → cuántas (las repetidas también cuentan). */
   pegatinas: Record<string, number>;
+  /**
+   * Lo que se sabe, por ruta de lección (src/lib/saber.ts): en verde o en ámbar, desde qué día, y si se puso en verde
+   * después de estar en ámbar (para las hazañas).
+   */
+  sabe: Record<string, { verde: boolean; fecha: string; deAmbar?: boolean }>;
+  /** Cromos conseguidos (src/lib/cromos.ts): id → día. */
+  cromos: Record<string, string>;
+  /** Hazañas hechas: «tema#hazaña». */
+  hazanas: string[];
+  /** El récord del juego de cada tema. */
+  records: Record<string, number>;
 }
 
 export const progresoVacio = (): Progreso => ({
@@ -23,6 +34,10 @@ export const progresoVacio = (): Progreso => ({
   fallos: [],
   cofres: [],
   pegatinas: {},
+  sabe: {},
+  cromos: {},
+  hazanas: [],
+  records: {},
 });
 
 const clave = (perfil: string) => `repaso.progreso.${perfil}`;

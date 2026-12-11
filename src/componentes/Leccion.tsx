@@ -5,17 +5,8 @@ import type { Resultado } from '../lib/corregir';
 import { alEmpezar, BIEN, claveInicio, claveRespuesta, textoInicio, textoRespuesta, todoLoQueSeOye } from '../lib/frases';
 import { sonar } from '../lib/sonido';
 import { callar, hablar, precargar } from '../lib/voz';
-import Calcula from './ejercicios/Calcula';
-import Chat from './ejercicios/Chat';
-import Clasificar from './ejercicios/Clasificar';
-import Completar from './ejercicios/Completar';
-import Cuenta from './ejercicios/Cuenta';
-import Elegir from './ejercicios/Elegir';
-import Escribir from './ejercicios/Escribir';
-import Ordenar from './ejercicios/Ordenar';
-import Recuerda from './ejercicios/Recuerda';
 import type { PropsEjercicio } from './ejercicios/tipos';
-import Unir from './ejercicios/Unir';
+import { COMPONENTES } from './ejercicios/todos';
 import { BotonSonido, BotonVoz, Texto } from './piezas';
 
 export type Modo = 'leccion' | 'examen' | 'repaso';
@@ -29,19 +20,6 @@ export interface Resumen {
   /** Lo contestado la primera vez que salió cada ejercicio (sin la teoría: «Recuerda» y el chat). */
   primeros: Contestado[];
 }
-
-const COMPONENTES: { [T in EjercicioT['tipo']]: ComponentType<PropsEjercicio<Extract<EjercicioT, { tipo: T }>>> } = {
-  elegir: Elegir,
-  ordenar: Ordenar,
-  escribir: Escribir,
-  unir: Unir,
-  completar: Completar,
-  clasificar: Clasificar,
-  cuenta: Cuenta,
-  calcula: Calcula,
-  recuerda: Recuerda,
-  chat: Chat,
-};
 
 /** Las veces que vuelve a salir al final un ejercicio fallado (en las lecciones; en el examen, ninguna). Una sola, para que no se haga pesado. */
 const REINTENTOS = 1;

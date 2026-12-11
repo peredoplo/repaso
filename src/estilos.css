@@ -2190,3 +2190,515 @@ h3 {
 .chat__burbuja .columnas {
   font-size: 1.3rem;
 }
+
+/* ── El test «¿Cuánto sabes ya?», la revancha y el juego (docs/enganche-y-novedad.md) ── */
+.boton--blanco {
+  background: var(--blanco);
+  color: var(--violeta-osc);
+  border: 2px solid var(--linea);
+  box-shadow: 0 4px 0 var(--linea);
+}
+.contador--cromos {
+  color: var(--violeta-osc);
+  border-color: var(--violeta-claro);
+  text-decoration: none;
+}
+.contador--cromos:hover {
+  background: var(--violeta-claro);
+}
+
+/* La cuenta atrás al examen */
+.cuenta-atras {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  width: 100%;
+  margin: 14px 0;
+  padding: 12px 16px;
+  border-radius: var(--radio);
+  background: var(--cielo-claro);
+  border: 2px solid var(--cielo);
+  box-shadow: 0 4px 0 var(--cielo);
+  color: var(--tinta);
+  text-decoration: none;
+}
+.cuenta-atras__emoji {
+  font-size: 34px;
+}
+.cuenta-atras strong {
+  display: block;
+  font-family: var(--titulos);
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: var(--cielo-osc);
+}
+.cuenta-atras__sub {
+  font-size: 0.9rem;
+}
+
+/* Lo que se sabe: verde, ámbar y, sin probar, gris */
+.barra-saber {
+  display: flex;
+  flex: 0 1 160px;
+  height: 12px;
+  border-radius: 999px;
+  background: var(--linea);
+  overflow: hidden;
+}
+.tarjeta-tema .barra-saber {
+  background: rgb(255 255 255 / 0.3);
+}
+.barra-saber__verde {
+  background: var(--verde);
+}
+.barra-saber__ambar {
+  background: var(--sol);
+}
+.panel-test .barra-saber {
+  flex-basis: auto;
+  width: 100%;
+  height: 16px;
+}
+
+.panel-test {
+  margin: 16px 0 0;
+  padding: 18px;
+  border-radius: var(--radio);
+  background: var(--blanco);
+  border: 2px solid var(--linea);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  text-align: center;
+}
+.panel-test__titulo {
+  margin: 0;
+  font-size: 1.5rem;
+}
+.panel-test p {
+  margin: 0;
+}
+.panel-test__boton {
+  width: 100%;
+  max-width: 380px;
+}
+.panel-test__pie {
+  color: var(--gris);
+  font-size: 0.9rem;
+}
+.sabes__texto {
+  margin: 0;
+  font-family: var(--titulos);
+  font-size: 1.4rem;
+  font-weight: 600;
+}
+.sabes__texto strong {
+  color: var(--verde-osc);
+  font-size: 1.8rem;
+}
+.boton-juego {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  max-width: 380px;
+  margin-top: 4px;
+  padding: 10px 16px;
+  border-radius: var(--radio);
+  border: 2px solid var(--violeta);
+  background: var(--violeta-claro);
+  box-shadow: 0 4px 0 var(--violeta);
+  color: var(--tinta);
+  text-align: left;
+  cursor: pointer;
+}
+.boton-juego:active {
+  transform: translateY(4px);
+  box-shadow: none;
+}
+.boton-juego > span:first-child {
+  font-size: 30px;
+}
+.boton-juego strong {
+  display: block;
+  font-family: var(--titulos);
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: var(--violeta-osc);
+}
+
+/* El camino en verde y ámbar */
+.nodo {
+  position: relative;
+}
+.nodo--verde {
+  background: var(--verde);
+  box-shadow: 0 7px 0 var(--verde-osc);
+}
+.nodo--ambar {
+  background: var(--sol);
+  box-shadow: 0 7px 0 var(--sol-osc);
+}
+.nodo--ambar.nodo--siguiente {
+  box-shadow: 0 7px 0 var(--sol-osc), 0 0 0 8px var(--sol-claro);
+}
+.nodo__marca {
+  position: absolute;
+  right: -4px;
+  bottom: -2px;
+  width: 30px;
+  height: 30px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--blanco);
+  color: var(--verde-osc);
+  border: 3px solid var(--verde);
+  font-size: 16px;
+  font-weight: 900;
+}
+.nodo__estado {
+  margin-top: 2px;
+  font-weight: 800;
+  font-size: 0.85rem;
+}
+.nodo__estado--verde {
+  color: var(--verde-osc);
+}
+.nodo__estado--ambar {
+  color: var(--sol-osc);
+}
+
+/* La partida: el test y el juego */
+.partida__titulo {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 6px;
+  color: var(--gris);
+  font-family: var(--titulos);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  font-size: 0.9rem;
+}
+.partida__racha {
+  color: var(--coral-osc);
+  background: var(--coral-claro);
+  border-radius: 999px;
+  padding: 2px 10px;
+  text-transform: none;
+  letter-spacing: 0;
+  font-size: 1rem;
+  animation: saltar 0.4s ease-out;
+}
+.partida__vidas {
+  display: flex;
+  gap: 2px;
+  font-size: 1.4rem;
+}
+.vida--perdida {
+  opacity: 0.5;
+}
+.partida__puntos {
+  font-family: var(--titulos);
+  font-weight: 700;
+  font-size: 1.3rem;
+  color: var(--sol-osc);
+}
+.reloj-juego {
+  flex: 1;
+  height: 14px;
+  background: var(--linea);
+  border-radius: 999px;
+  overflow: hidden;
+}
+.reloj-juego__relleno {
+  height: 100%;
+  background: var(--cielo);
+  border-radius: 999px;
+}
+.reloj-juego__relleno--poco {
+  background: var(--coral);
+}
+.pie__ayuda {
+  margin: 0;
+  color: var(--gris);
+  font-weight: 700;
+}
+/* En el test, fallar no es rojo: ámbar, como lo que queda por aprender. */
+.pie--casi {
+  background: var(--sol-claro);
+  border-color: var(--sol-claro);
+  color: #8a6400;
+}
+.partida .opcion--mal {
+  border-color: var(--sol);
+  background: var(--sol-claro);
+  box-shadow: 0 4px 0 var(--sol);
+  color: #8a6400;
+}
+.partida .linea-respuesta--mal .ficha,
+.partida .escribir__caja--mal {
+  border-color: var(--sol);
+  color: #8a6400;
+}
+
+/* El final del test, la revancha y el juego */
+.probadas {
+  list-style: none;
+  padding: 0;
+  margin: 8px 0;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.probada {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 14px;
+  border-radius: var(--radio);
+  border: 2px solid;
+  text-align: left;
+  animation: aparecer 0.3s ease-out both;
+}
+.probada:nth-child(2) {
+  animation-delay: 0.15s;
+}
+.probada:nth-child(3) {
+  animation-delay: 0.3s;
+}
+.probada:nth-child(4) {
+  animation-delay: 0.45s;
+}
+.probada--verde {
+  border-color: var(--verde);
+  background: var(--verde-claro);
+}
+.probada--ambar {
+  border-color: var(--sol);
+  background: var(--sol-claro);
+}
+.probada__emoji {
+  font-size: 28px;
+}
+.probada__titulo {
+  flex: 1;
+  font-family: var(--titulos);
+  font-weight: 600;
+}
+.probada__estado {
+  font-weight: 800;
+  font-size: 0.9rem;
+}
+.probada--verde .probada__estado {
+  color: var(--verde-osc);
+}
+.probada--ambar .probada__estado {
+  color: #8a6400;
+}
+.sabes {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+.sabes__barra {
+  width: 100%;
+  height: 14px;
+  border-radius: 999px;
+  background: var(--linea);
+  overflow: hidden;
+}
+.sabes__barra span {
+  display: block;
+  height: 100%;
+  background: var(--verde);
+  transition: width 0.6s ease;
+}
+.final__verde {
+  margin: 0;
+  padding: 6px 16px;
+  border-radius: 999px;
+  background: var(--verde-claro);
+  color: var(--verde-osc);
+  font-weight: 800;
+}
+.final__aciertos {
+  margin: 0;
+  color: var(--gris);
+  font-weight: 800;
+}
+.final__explica {
+  font-weight: 400 !important;
+  color: var(--tinta);
+}
+.final__botones {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 4px 12px;
+}
+
+/* Los cromos */
+.cromos-ganados {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  margin: 8px 0;
+}
+.cromos-ganados h2 {
+  margin: 0;
+  color: var(--violeta-osc);
+}
+.cromo-sorpresa {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+.cromo-sorpresa__hazana {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+}
+.cromo-sorpresa__hazana strong {
+  color: var(--sol-osc);
+  font-family: var(--titulos);
+  font-size: 1.15rem;
+}
+.cromo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  width: 220px;
+  min-height: 250px;
+  padding: 14px 12px;
+  border-radius: 20px;
+  background: linear-gradient(170deg, var(--blanco), var(--violeta-claro));
+  border: 3px solid var(--violeta);
+  box-shadow: 0 5px 0 var(--violeta-osc);
+  text-align: center;
+}
+.cromo--nuevo {
+  animation: girar-cromo 0.6s ease-out;
+}
+@keyframes girar-cromo {
+  from {
+    transform: rotateY(90deg) scale(0.8);
+  }
+}
+.cromo--dorso {
+  justify-content: center;
+  cursor: pointer;
+  background: repeating-linear-gradient(45deg, var(--violeta), var(--violeta) 12px, var(--violeta-osc) 12px, var(--violeta-osc) 24px);
+  color: var(--blanco);
+  animation: latir 1.6s ease-in-out infinite;
+}
+.cromo--falta {
+  min-height: 120px;
+  justify-content: center;
+  background: var(--fondo);
+  border: 3px dashed var(--linea);
+  box-shadow: none;
+  color: var(--linea);
+}
+.cromo__emoji {
+  font-size: 64px;
+  line-height: 1.1;
+}
+.cromo__girar {
+  font-family: var(--titulos);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+.cromo__nombre {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--titulos);
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: var(--violeta-osc);
+}
+.cromo__dato {
+  font-size: 0.9rem;
+  line-height: 1.35;
+}
+.cromo__dato .voz {
+  margin-left: 4px;
+  vertical-align: middle;
+}
+.album__explica {
+  margin: -8px 0 16px;
+  color: var(--gris);
+}
+.pagina-cromos {
+  margin-bottom: 28px;
+  padding: 16px;
+  border-radius: var(--radio);
+  background: var(--blanco);
+  border: 2px solid var(--linea);
+}
+.pagina-cromos--completa {
+  border-color: var(--sol);
+  box-shadow: 0 0 0 4px var(--sol-claro);
+}
+.pagina-cromos__titulo {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 0 0 12px;
+  font-size: 1.2rem;
+}
+.pagina-cromos__completa {
+  margin: 0 0 12px;
+  font-weight: 800;
+  color: var(--sol-osc);
+}
+.cromos {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 14px;
+}
+.cromos .cromo {
+  width: 100%;
+  max-width: 230px;
+  height: 100%;
+  margin: 0 auto;
+}
+.hazanas__titulo {
+  margin: 18px 0 8px;
+  font-size: 1rem;
+}
+.hazanas {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.hazana {
+  display: flex;
+  gap: 8px;
+  color: var(--gris);
+}
+.hazana--hecha {
+  color: var(--tinta);
+}
+.final__tiempo {
+  color: var(--sol-osc);
+}

@@ -82,6 +82,12 @@ const comunes = {
   explicacion: z.string().optional(),
 };
 
+/**
+ * `test: false`: no sale en el test «¿Cuánto sabes ya?» ni en el juego, porque suelta no se entiende (la que dice «la
+ * frase 6», o «¿a quién le gusta?» sin la tabla). Solo en los que pueden salir: elegir, ordenar, escribir, cuenta y calcula.
+ */
+const enElTest = { test: z.boolean().optional() };
+
 export const Elegir = z
   .object({
     tipo: z.literal('elegir'),
@@ -98,6 +104,7 @@ export const Elegir = z
     correcta: z.string(),
     incorrectas: z.array(Opcion).min(1).max(3),
     ...comunes,
+    ...enElTest,
   })
   .strict();
 
@@ -119,6 +126,7 @@ export const Ordenar = z
     pregunta: z.string().optional(),
     debajo: z.string().optional(),
     ...comunes,
+    ...enElTest,
   })
   .strict();
 
@@ -140,6 +148,7 @@ export const Escribir = z
     errores: z.array(z.object({ contiene: z.string().optional(), igual: z.string().optional(), feedback: z.string() }).strict()).optional(),
     ...visuales,
     ...comunes,
+    ...enElTest,
   })
   .strict();
 
@@ -214,6 +223,7 @@ export const Cuenta = z
     problema: z.string().optional(),
     dibujo: z.string().optional(),
     ...comunes,
+    ...enElTest,
   })
   .strict();
 
@@ -231,6 +241,7 @@ export const Calcula = z
       .max(6),
     dibujo: z.string().optional(),
     ...comunes,
+    ...enElTest,
   })
   .strict();
 
@@ -289,6 +300,9 @@ export const Leccion = z
   })
   .strict();
 
+/** Un cromo del álbum: algo de lo que se aprende en el tema. */
+export const Cromo = z.object({ emoji: z.string(), nombre: z.string(), dato: z.string() }).strict();
+
 export const Tema = z
   .object({
     asignatura: z.string(),
@@ -307,6 +321,16 @@ export const Tema = z
      */
     idioma: z.enum(['es', 'en']).default('en'),
     lecciones: z.array(z.string()).min(1),
+    /** El día del examen del cole («2026-12-18»): la portada y el camino dicen cuántos días faltan. */
+    fechaExamen: z
+      .string()
+      .regex(/^\d{4}-\d{2}-\d{2}$/, 'la fecha, como «2026-12-18»')
+      .optional(),
+    /**
+     * Los cromos del tema, uno por hazaña (src/lib/cromos.ts), de lo que se aprende en él. `nombre`, en inglés (lo dice
+     * la voz inglesa); `dato`, una frase en español con el inglés en *cursiva* entre paréntesis (la dice el narrador).
+     */
+    cromos: z.array(Cromo).optional(),
   })
   .strict();
 
@@ -343,5 +367,6 @@ export type ColumnasT = z.infer<typeof Columnas>;
 export type RectaT = z.infer<typeof Recta>;
 export type GraficoT = z.infer<typeof Grafico>;
 export type ChatT = z.infer<typeof Chat>;
+export type CromoT = z.infer<typeof Cromo>;
 export type EjercicioT = z.infer<typeof Ejercicio>;
 export type Perfil = z.infer<typeof Perfiles>['perfiles'][number];

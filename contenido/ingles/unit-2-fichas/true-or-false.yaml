@@ -74,6 +74,7 @@ ejercicios:
         feedback: 'En el mantel no hay arroz 🍚. Es **False**: *There isn''t any rice.*'
 
   - tipo: ordenar
+    test: false # No sale en el test: habla de «la frase 6».
     enunciado: Corrige la frase 6 con las fichas. ¡Sobra una!
     dibujo: 🍞 🍌🍌 🍄🍄 🥪🥪 🧀 🍓🍓
     pregunta: There's some rice.

@@ -1,5 +1,7 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
+import type { Ganado } from '../lib/cromos';
 import type { Premio } from '../lib/premios';
+import { CromosGanados } from './Cromos';
 import { sonar } from '../lib/sonido';
 import type { Contestado, Modo } from './Leccion';
 import { Confeti, Estrellas } from './piezas';
@@ -17,6 +19,11 @@ export interface DatosFinal {
   falladas: Contestado[];
   /** Si esta lección ha dejado un cofre listo para abrir. */
   cofre?: string;
+  /** De un tema con test (Julia): sin gemas ni racha, y con lo que está en verde y los cromos. */
+  conTest?: boolean;
+  /** La lección se acaba de poner en verde. */
+  verde?: boolean;
+  ganados?: Ganado[];
 }
 
 const nota1 = (n: number) => n.toLocaleString('es-ES', { maximumFractionDigits: 1 });
@@ -38,8 +45,11 @@ export default function Final({ datos, onSeguir, onAbrirCofre }: Props) {
   // Mientras haya un cofre sin abrir, Enter lo abre (es el botón que tiene el foco), no pasa de pantalla.
   const [cofrePendiente, setCofrePendiente] = useState(!!datos.cofre);
 
+  // El foco en «Continuar», pero sin bajar la página: arriba están las estrellas y lo que se ha ganado.
+  const seguir = useRef<HTMLButtonElement>(null);
   useEffect(() => {
     sonar('final');
+    seguir.current?.focus({ preventScroll: true });
   }, []);
 
   useEffect(() => {
@@ -74,6 +84,13 @@ export default function Final({ datos, onSeguir, onAbrirCofre }: Props) {
         <Estrellas n={datos.estrellas} />
       )}
 
+      {datos.verde && <p className="final__verde">✔ ¡En verde! Esto ya lo sabes.</p>}
+
+      {datos.conTest ? (
+        <p className="final__aciertos">
+          {datos.aciertos} de {datos.total} a la primera
+        </p>
+      ) : (
       <div className="final__datos">
         <div className="dato dato--verde">
           <span className="dato__etiqueta">Aciertos</span>
@@ -92,6 +109,9 @@ export default function Final({ datos, onSeguir, onAbrirCofre }: Props) {
           </span>
         </div>
       </div>
+      )}
+
+      {datos.ganados && <CromosGanados ganados={datos.ganados} />}
 
       {datos.cofre && (
         <section className="final__cofre">
@@ -131,7 +151,7 @@ export default function Final({ datos, onSeguir, onAbrirCofre }: Props) {
       )}
 
       {!cofrePendiente && (
-        <button type="button" className="boton boton--verde final__boton" onClick={onSeguir} autoFocus>
+        <button type="button" className="boton boton--verde final__boton" onClick={onSeguir} ref={seguir}>
           Continuar
         </button>
       )}

@@ -247,12 +247,17 @@ it('Social Sciences lleva los ejercicios de las dos fichas, y la teoría en el c
         'contenido/t/tema.yaml': 'asignatura: x\ntitulo: x\nidioma: es\nlecciones: [l]',
         'contenido/t/l.yaml': `titulo: x\nemoji: x\nejercicios:\n${ejercicios}`,
       }).errores.join('\n');
-    expect(errores("  - { tipo: cuenta, operacion: '2.534 - 4.152' }")).toMatch(/no es una suma, una resta o una multiplicación/);
-    expect(errores("  - { tipo: cuenta, operacion: '2.534 + 4.152' }")).toBe('');
-    expect(errores("  - { tipo: cuenta, operacion: '378 × 5' }")).toBe('');
+    // Con otro ejercicio, porque cada lección necesita al menos dos preguntas para el test «¿Cuánto sabes ya?».
+    const otro = "\n  - { tipo: cuenta, operacion: '820 - 225' }";
+    expect(errores("  - { tipo: cuenta, operacion: '2.534 - 4.152' }" + otro)).toMatch(/no es una suma, una resta o una multiplicación/);
+    expect(errores("  - { tipo: cuenta, operacion: '2.534 + 4.152' }" + otro)).toBe('');
+    expect(errores("  - { tipo: cuenta, operacion: '378 × 5' }" + otro)).toBe('');
     // En 3.º se multiplica por una cifra.
-    expect(errores("  - { tipo: cuenta, operacion: '623 × 10' }")).toMatch(/multiplicación por una cifra/);
-    expect(errores("  - { tipo: calcula, enunciado: x, cuentas: ['80 × 4 = [320]'], explicacion: x }")).toBe('');
+    expect(errores("  - { tipo: cuenta, operacion: '623 × 10' }" + otro)).toMatch(/multiplicación por una cifra/);
+    expect(errores("  - { tipo: calcula, enunciado: x, cuentas: ['80 × 4 = [320]'], explicacion: x }" + otro)).toBe('');
+    // Con una sola pregunta para el test, el validador avisa; lo marcado con «test: false» no cuenta.
+    expect(errores("  - { tipo: cuenta, operacion: '2.534 + 4.152' }")).toMatch(/solo 1 ejercicio puede salir en el test/);
+    expect(errores("  - { tipo: cuenta, operacion: '2.534 + 4.152' }\n  - { tipo: cuenta, operacion: '820 - 225', test: false }")).toMatch(/solo 1 ejercicio/);
     expect(errores("  - { tipo: calcula, enunciado: x, cuentas: ['6 + [5] = 10'], explicacion: x }")).toMatch(/no está bien/);
     expect(errores("  - { tipo: calcula, enunciado: x, cuentas: ['6 + [4] = 10'] }")).toMatch(/su feedback/);
     expect(errores("  - { tipo: elegir, enunciado: '*Hola*', correcta: a, incorrectas: [b] }")).toMatch(/sin cursiva/);

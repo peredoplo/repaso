@@ -51,6 +51,7 @@ ejercicios:
 
   # Lesson 3, 2 del libro: «Who takes Mia's sandwich?»
   - tipo: elegir
+    test: false # No sale en el test: sin el cuento no se entiende.
     enunciado: Elige la respuesta.
     pregunta: Who takes Mia's sandwich?
     correcta: Mia's mum
@@ -62,6 +63,7 @@ ejercicios:
 
   # Lesson 4, 2 del libro (1)
   - tipo: elegir
+    test: false # No sale en el test: sin el cuento no se entiende.
     enunciado: Esta frase está mal. ¿Cuál es la buena?
     pregunta: Mia makes a tuna sandwich.
     correcta: Mia makes a sunshine sandwich.
@@ -71,6 +73,7 @@ ejercicios:
 
   # Lesson 4, 2 del libro (2)
   - tipo: elegir
+    test: false # No sale en el test: sin el cuento no se entiende.
     enunciado: Esta frase está mal. ¿Cuál es la buena?
     pregunta: Mia's dad goes to work with Mia.
     correcta: Mia's dad goes to the competition with Mia.
@@ -80,6 +83,7 @@ ejercicios:
 
   # Lesson 4, 2 del libro (3)
   - tipo: elegir
+    test: false # No sale en el test: sin el cuento no se entiende.
     enunciado: Esta frase está mal. ¿Cuál es la buena?
     pregunta: Mia's mum wants to win the competition.
     correcta: Mia wants to win the competition.
@@ -89,6 +93,7 @@ ejercicios:
 
   # Lesson 4, 2 del libro (4)
   - tipo: elegir
+    test: false # No sale en el test: sin el cuento no se entiende.
     enunciado: Esta frase está mal. ¿Cuál es la buena?
     pregunta: Mia wins the prize.
     correcta: Mia doesn't win the prize.
@@ -98,6 +103,7 @@ ejercicios:
 
   # Activity Book, p. 25, 1
   - tipo: elegir
+    test: false # No sale en el test: sin el cuento no se entiende.
     enunciado: Elige la respuesta.
     dibujo: ⏰🏃
     pregunta: Mia and Dad are too late. How does Mia feel?
@@ -109,6 +115,7 @@ ejercicios:
         feedback: '*hungry* es «con hambre». Mia está triste y enfadada: **sad and angry**.'
 
   - tipo: elegir
+    test: false # No sale en el test: sin el cuento no se entiende.
     enunciado: Elige la respuesta.
     pregunta: What does Mia do to feel better?
     correcta: She sits down and breathes in and out.
