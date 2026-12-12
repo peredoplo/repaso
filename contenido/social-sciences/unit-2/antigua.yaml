@@ -1,0 +1,93 @@
+titulo: La Historia Antigua
+subtitulo: Egipto, Grecia y Roma
+emoji: 🏛️
+ejercicios:
+  - tipo: chat
+    titulo: Empieza con la escritura
+    mensajes:
+      - de: hugo
+        texto: 'La **Historia Antigua** comenzó con la invención de la **escritura**, hace más de 5.000 años. ¡Por fin alguien apuntaba lo que pasaba!'
+        dibujo: ✍️
+      - de: valentina
+        texto: 'En **Egipto** escribían con dibujos, los **jeroglíficos**, en hojas de **papiro**. Y construyeron las **pirámides**, que eran tumbas.'
+        dibujo: 👁️ 📜
+      - de: vega
+        texto: 'En **Grecia** vivían en **ciudades-estado**, como Atenas. Allí nacieron la **democracia** y los **Juegos Olímpicos**.'
+        dibujo: 🏛️ 🏃
+      - de: santiago
+        texto: 'Los **romanos** construían **acueductos**, que eran para bañarse.'
+        dibujo: 🛁
+      - de: vega
+        texto: '¡No! El acueducto **llevaba el agua** a la ciudad. Para bañarse estaban los **baños públicos**. También hicieron **calzadas**, que eran caminos de piedra, y usaban los **números romanos**.'
+        dibujo: 🌉
+
+  # Actividades, 2: «Observa las fotos y rodea las palabras correctas» (las fotos, contadas con palabras)
+  - tipo: unir
+    enunciado: Une cada cosa con su nombre.
+    pares:
+      - [Escritura con dibujos, jeroglíficos]
+      - [Tumba enorme acabada en punta, pirámide]
+      - [Puente que lleva agua, acueducto]
+      - [Edificio para los dioses, templo]
+      - [Camino de piedra, calzada]
+
+  # Parecido, con lo de la tabla del repaso (3) y la foto del papiro
+  - tipo: clasificar
+    enunciado: ¿De dónde es?
+    grupos:
+      - nombre: Egipto
+        dibujo: 👁️
+        fichas:
+          - texto: las pirámides
+            feedback: 'Las pirámides eran tumbas de **Egipto**.'
+          - texto: el papiro
+            feedback: 'El papiro era el papel de **Egipto**: se hacía con una planta del río Nilo.'
+      - nombre: Grecia
+        dibujo: 🏛️
+        fichas:
+          - texto: la democracia
+            feedback: 'La democracia nació en **Grecia**, en la ciudad de Atenas.'
+          - texto: los primeros Juegos Olímpicos
+            feedback: 'Los primeros Juegos Olímpicos se celebraron en **Grecia**, en Olimpia.'
+      - nombre: Roma
+        dibujo: 🏟️
+        fichas:
+          - texto: los baños públicos
+            feedback: 'Los baños públicos, o termas, eran muy típicos de **Roma**.'
+          - texto: las calzadas
+            feedback: 'Las calzadas eran los caminos de **Roma**.'
+
+  # Repaso, 2 c: «La Historia Antigua comenzó con la invención de la escritura» (verdadero)
+  - tipo: escribir
+    enunciado: Completa la oración.
+    dibujo: ✍️
+    plantilla: La Historia Antigua comenzó con la invención de la ___.
+    respuestas: [escritura]
+    errores:
+      - igual: rueda
+        feedback: 'La rueda fue muy importante, pero lo que separa la Prehistoria de la Historia es la **escritura**.'
+    explicacion: 'Antes de la **escritura** es la Prehistoria; con ella empieza la Historia Antigua.'
+
+  # Repaso, 1 e: «Vivo en una ciudad-estado»
+  - tipo: elegir
+    enunciado: Lee la descripción. ¿En qué periodo histórico vivo?
+    pregunta: Vivo en una ciudad-estado.
+    dibujo: 🏛️
+    correcta: Historia Antigua
+    incorrectas:
+      - texto: Prehistoria
+        feedback: 'En la Prehistoria había aldeas, no ciudades-estado. Las ciudades-estado, como Atenas, son de Grecia: **Historia Antigua**.'
+      - texto: Edad Moderna
+        feedback: 'Las ciudades-estado, como Atenas, son de Grecia, mucho antes: de la **Historia Antigua**.'
+
+  # Ficha (segunda parte), 2 d
+  - tipo: elegir
+    enunciado: ¿A qué periodo histórico se refiere?
+    pregunta: En este periodo se celebraron los primeros Juegos Olímpicos.
+    dibujo: 🏃
+    correcta: Historia Antigua
+    incorrectas:
+      - texto: Edad Contemporánea
+        feedback: 'Hoy también hay Juegos Olímpicos, pero los **primeros** fueron en Grecia, en la **Historia Antigua**.'
+      - texto: Edad Media
+        feedback: 'Los primeros Juegos Olímpicos fueron en Grecia, en la **Historia Antigua**.'

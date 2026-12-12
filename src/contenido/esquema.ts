@@ -328,7 +328,7 @@ export const Tema = z
       .optional(),
     /**
      * Los cromos del tema, uno por hazaña (src/lib/cromos.ts), de lo que se aprende en él. `nombre`, en inglés (lo dice
-     * la voz inglesa); `dato`, una frase en español con el inglés en *cursiva* entre paréntesis (la dice el narrador).
+     * la voz inglesa) o, si el tema va en español, en español (lo dice el narrador); `dato`, una frase en español con el inglés en *cursiva* entre paréntesis (la dice el narrador).
      */
     cromos: z.array(Cromo).optional(),
   })

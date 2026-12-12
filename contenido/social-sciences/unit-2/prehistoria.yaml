@@ -1,0 +1,86 @@
+titulo: La Prehistoria
+subtitulo: La Edad de Piedra y la de los Metales
+emoji: 🦴
+ejercicios:
+  - tipo: chat
+    titulo: Antes de la escritura
+    mensajes:
+      - de: valentina
+        texto: 'La **Prehistoria** va desde los primeros humanos hasta que se inventó la escritura. Se divide en dos: la **Edad de Piedra** y la **Edad de los Metales**.'
+        dibujo: 🦴
+      - de: hugo
+        texto: 'En la **Edad de Piedra**, las personas eran **nómadas**: iban de un sitio a otro para cazar y recoger frutos. Hacían herramientas de piedra y comenzaron a cocinar con fuego.'
+        dibujo: 🏹 🔥
+      - de: vega
+        texto: 'Al final de la Edad de Piedra aprendieron a cultivar y a criar animales domésticos. Ya no hacía falta moverse, y comenzaron a vivir en **aldeas**.'
+        dibujo: 🌾 🐑 🛖
+      - de: santiago
+        texto: 'Y en la Edad de los Metales hacían las herramientas con huesos.'
+        dibujo: 😎
+      - de: vega
+        texto: '¡Lo dice el nombre! Con **metales**: cobre, bronce y hierro. Comenzó a haber **trabajos especializados**, como quien trabajaba el metal, y aumentó el **comercio**.'
+        dibujo: ⚒️
+
+  # Ficha, 5 b, c y d; repaso, 1 b («Uso herramientas de hierro para hacer collares»)
+  - tipo: clasificar
+    enunciado: ¿De qué parte de la Prehistoria es?
+    grupos:
+      - nombre: Edad de Piedra
+        dibujo: 🪨
+        fichas:
+          - texto: Las personas eran nómadas.
+            feedback: 'Las personas nómadas, que cazaban y recogían frutos, son de la **Edad de Piedra**.'
+          - texto: Comenzaron a cocinar con fuego.
+            feedback: 'El fuego es de mucho antes que los metales: de la **Edad de Piedra**.'
+          - texto: Tuvieron los primeros animales domésticos.
+            feedback: 'Los primeros animales domésticos son del final de la **Edad de Piedra**.'
+      - nombre: Edad de los Metales
+        dibujo: ⚒️
+        fichas:
+          - texto: Usaban herramientas de hierro para hacer collares.
+            feedback: 'El hierro es un metal: es de la **Edad de los Metales**.'
+          - texto: Había trabajos especializados.
+            feedback: 'Los trabajos especializados, como el de quien hacía objetos de metal, son de la **Edad de los Metales**.'
+          - texto: Aumentó el comercio.
+            feedback: 'El comercio aumentó en la **Edad de los Metales**: se cambiaban metales y otros objetos.'
+
+  # Repaso, 1 c: «Soy un nómada y cazo para conseguir alimento»
+  - tipo: escribir
+    enunciado: Lee la descripción y escribe el periodo histórico.
+    pregunta: Soy nómada y cazo para conseguir alimento.
+    dibujo: 🏹
+    plantilla: Vivo en la ___.
+    respuestas: [Prehistoria, Edad de Piedra]
+    explicacion: 'Las personas nómadas que cazaban para comer vivían en la **Prehistoria**, en la Edad de Piedra.'
+
+  # Ficha, 5 a: «Las personas comenzaron a vivir en aldeas en la…»
+  - tipo: elegir
+    enunciado: Elige las palabras correctas.
+    pregunta: Las personas comenzaron a vivir en aldeas en la ___.
+    dibujo: 🛖
+    correcta: Edad de Piedra
+    incorrectas:
+      - texto: Edad de los Metales
+        feedback: 'Las primeras aldeas son de antes: del final de la **Edad de Piedra**, cuando aprendieron a cultivar y a criar animales.'
+
+  # Repaso, 2 b: «Durante las Edades de los Metales, las personas usaban huesos para fabricar herramientas» (falso)
+  - tipo: elegir
+    enunciado: Esta oración es falsa. ¿Cuál es la correcta?
+    pregunta: Durante la Edad de los Metales, las personas usaban huesos para fabricar herramientas.
+    dibujo: ⚒️
+    correcta: Durante la Edad de los Metales, las personas usaban metales para fabricar herramientas.
+    incorrectas:
+      - texto: Durante la Edad de los Metales, las personas usaban plástico para fabricar herramientas.
+        feedback: 'El plástico es de nuestra época. Lo dice el nombre: usaban **metales**, como el cobre, el bronce y el hierro.'
+      - texto: Durante la Edad de los Metales, las personas no tenían herramientas.
+        feedback: 'Sí tenían, y muy buenas: las hacían de **metales**, como el cobre, el bronce y el hierro.'
+
+  # Ficha, 5 e
+  - tipo: elegir
+    enunciado: Elige la palabra correcta.
+    pregunta: En la Edad de Hierro, las personas perfeccionaron ___ para trabajar la tierra.
+    dibujo: 🌾
+    correcta: herramientas
+    incorrectas:
+      - texto: armas
+        feedback: 'Las armas son para luchar o cazar. Para trabajar la tierra hacen falta **herramientas**, como el arado.'

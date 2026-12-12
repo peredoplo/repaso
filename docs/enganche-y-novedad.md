@@ -118,7 +118,9 @@ Con el test, lo largo de un tema importa menos, porque solo se hace lo que falta
 3. **El examen de la semana que viene:** como aún no está el material, todo se probó con los dos últimos temas, *Vertebrate animals* y *Fichas del aula virtual*. La cuenta atrás está lista: basta con poner `fechaExamen` en el `tema.yaml` del tema nuevo.
 4. **Premios que tengan que ver con lo aprendido, con sorpresa y por hacer algo concreto:** en los temas de Julia ya no hay gemas, cofres ni sobres. Cada tema tiene 8 **cromos** de su contenido (en *Vertebrate animals*, un animal de cada grupo con lo que lo hace especial, como el murciélago, el único mamífero que vuela; en las *Fichas*, una comida con su *some*, *any*, *Is* o *Are*). Se ganan con **hazañas**: terminar una ronda, cinco seguidas, una lección sin fallos, pasar algo de ámbar a verde, un 9 en el examen, todo en verde, y dos secretas. No se sabe qué cromo va a salir: sale boca abajo y hay que darle la vuelta, y entonces el narrador lee el dato. El álbum, en «Mis cromos»; las pegatinas que ya tenía siguen ahí.
 
-**Lo que queda:** hablar con Julia (§6, punto 1), ponerle cromos al tema del examen que viene (8 por tema; los temas antiguos funcionan igual, pero sin cromos), y mirar si lo abre sola, cuánto tarda en el test y si llega al examen de prueba.
+**El examen que venía (12 de diciembre de 2026):** Social Sciences, *Unidad 2 · La historia*, el primer tema escrito ya para el test: 10 lecciones de una sola cosa, de 5 a 7 pantallas, con sus 8 cromos. El test son 3 rondas de unos 2 minutos. El reloj del juego da ahora más tiempo a lo que tiene mucho que leer.
+
+**Lo que queda:** hablar con Julia (§6, punto 1), poner la fecha del examen y mirar si lo abre sola, cuánto tarda en el test y si llega al examen de prueba.
 
 ## 7. Miguel, más adelante
 

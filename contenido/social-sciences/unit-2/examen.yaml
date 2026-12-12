@@ -1,0 +1,7 @@
+# Examen de prueba: preguntas al azar de las lecciones, con nota al final. Cada vez sale distinto.
+titulo: Examen de prueba
+subtitulo: Como el del cole, con nota
+emoji: 🏆
+examen:
+  de: [fuentes, tiempo, prehistoria, antigua, media, moderna, contemporanea, personajes, madrid-1, madrid-2]
+  preguntas: 10

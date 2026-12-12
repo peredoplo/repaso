@@ -47,7 +47,7 @@ export interface TemaC {
   /** «2026-12-18»: el día del examen del cole. */
   fechaExamen?: string;
   /** Los cromos del álbum, con su id («natural-sciences/unit-2/dolphin»). */
-  cromos: (CromoT & { id: string })[];
+  cromos: (CromoT & { id: string; espanol: boolean })[];
 }
 
 export interface Contenido {
@@ -252,7 +252,7 @@ export function cargarContenido(archivos: Record<string, string>): Contenido {
       }
       lecciones.push(leccion);
     }
-    const cromos = (tema.cromos ?? []).map((c) => ({ ...c, id: `${id}/${c.nombre.toLowerCase().replace(/[^a-z0-9]+/g, '-')}` }));
+    const cromos = (tema.cromos ?? []).map((c) => ({ ...c, espanol: tema.idioma === 'es', id: `${id}/${c.nombre.toLowerCase().replace(/[^a-z0-9]+/g, '-')}` }));
     if (tema.cromos) {
       if (tema.sinLeer) errores.push(`${archivoTema}: los cromos son para los temas con test, no para los sin leer`);
       if (cromos.length !== HAZANAS.length) errores.push(`${archivoTema}: tiene ${cromos.length} cromos; van ${HAZANAS.length}, uno por hazaña`);

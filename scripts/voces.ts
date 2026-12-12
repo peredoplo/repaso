@@ -186,10 +186,11 @@ async function main() {
       mensajes.set(claveMensaje(m.de, m.texto), { voz: VOCES[m.de as keyof typeof VOCES], texto: m.texto.trim() });
     }
   }
-  // Los cromos: el nombre, en inglés, con la voz de las frases; el dato, como un mensaje del narrador («narrador|texto»).
+  // Los cromos: el nombre, en inglés, con la voz de las frases (en un tema en español, con la del narrador); el dato, como un mensaje del narrador («narrador|texto»).
   for (const t of c.temas.values()) {
     for (const cromo of t.cromos) {
-      todas.add(cromo.nombre.trim());
+      if (cromo.espanol) mensajes.set(claveMensaje('narrador', cromo.nombre), { voz: NARRADOR, texto: cromo.nombre.trim() });
+      else todas.add(cromo.nombre.trim());
       mensajes.set(claveMensaje('narrador', cromo.dato), { voz: NARRADOR, texto: cromo.dato.trim() });
     }
   }

@@ -1,0 +1,81 @@
+titulo: La Edad Media
+subtitulo: La época de los castillos
+emoji: 🏰
+ejercicios:
+  - tipo: chat
+    titulo: Mil años de castillos
+    mensajes:
+      - de: vega
+        texto: 'La **Edad Media** comenzó con el fin del **Imperio Romano de Occidente**, en el año 476, y duró unos mil años.'
+        dibujo: 🏛️ → 🏰
+      - de: hugo
+        texto: 'Se construyeron muchos **castillos** para defenderse.'
+        dibujo: 🏰
+      - de: valentina
+        texto: 'En el año 711 llegaron los **moros** a la Península Ibérica. Se quedaron muchos siglos y llamaron **Al-Ándalus** a sus tierras.'
+        dibujo: 🕌
+      - de: santiago
+        texto: 'Y hubo una pandemia, la **Peste Negra**. Fue hace poco, en la Edad Contemporánea.'
+        dibujo: 🐀
+      - de: vega
+        texto: '¡Qué va! La **Peste Negra** fue en la **Edad Media**, hace casi 700 años. La pandemia de hace poco fue la del coronavirus.'
+
+  # Repaso, 3: la tabla (primera mitad), con la Peste Negra de la ficha
+  - tipo: clasificar
+    enunciado: ¿De qué periodo histórico es?
+    grupos:
+      - nombre: Prehistoria
+        dibujo: 🦴
+        fichas:
+          - texto: herramientas de piedra
+            feedback: 'Las herramientas de piedra son de la Edad de Piedra: **Prehistoria**.'
+          - texto: primeros humanos
+            feedback: 'Los primeros humanos vivieron en la **Prehistoria**.'
+      - nombre: Historia Antigua
+        dibujo: 🏛️
+        fichas:
+          - texto: pirámides
+            feedback: 'Las pirámides son de Egipto: **Historia Antigua**.'
+          - texto: democracia
+            feedback: 'La democracia nació en Grecia: **Historia Antigua**.'
+          - texto: números romanos
+            feedback: 'Los números romanos son de Roma: **Historia Antigua**.'
+      - nombre: Edad Media
+        dibujo: 🏰
+        fichas:
+          - texto: moros en la Península Ibérica
+            feedback: 'Los moros llegaron a la Península Ibérica en el año 711: **Edad Media**.'
+          - texto: Peste Negra
+            feedback: 'La Peste Negra fue una pandemia de la **Edad Media**.'
+
+  # Ficha (segunda parte), 2 f: la Peste Negra
+  - tipo: escribir
+    enunciado: Completa la oración.
+    dibujo: 🐀
+    plantilla: Hubo una pandemia llamada la Peste Negra en la Edad ___.
+    respuestas: [Media]
+    errores:
+      - igual: Moderna
+        feedback: 'Fue antes de la Edad Moderna: en la Edad **Media**, hace casi 700 años.'
+    explicacion: 'La Peste Negra fue en la Edad **Media**, hace casi 700 años.'
+
+  # Repaso, 2 e: «Durante la Edad Media, se construyeron muchos castillos» (verdadero)
+  - tipo: elegir
+    enunciado: ¿Verdadero o falso?
+    pregunta: Durante la Edad Media, se construyeron muchos castillos.
+    dibujo: 🏰
+    correcta: Verdadero
+    incorrectas:
+      - texto: Falso
+        feedback: 'Es verdad: la gente construía **castillos** para la defensa. Es lo más típico de la Edad Media.'
+
+  # De la línea del tiempo (actividades, 5): el fin del Imperio Romano de Occidente
+  - tipo: elegir
+    enunciado: ¿Con qué acontecimiento comenzó la Edad Media?
+    dibujo: 🏰
+    correcta: El fin del Imperio Romano de Occidente
+    incorrectas:
+      - texto: La invención de la escritura
+        feedback: 'Con la escritura comenzó la Historia Antigua. La Edad Media, con el **fin del Imperio Romano de Occidente**.'
+      - texto: La llegada de Colón a América
+        feedback: 'Con Colón acabó la Edad Media y comenzó la Moderna. La Edad Media comenzó con el **fin del Imperio Romano de Occidente**.'

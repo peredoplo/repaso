@@ -1,0 +1,51 @@
+# Fichas del cole: «Actividades U 2 SOCIAL» (cuatro páginas: Prehistoria y Edad Antigua, De la Edad Media a la Edad
+# Contemporánea y Repaso de la unidad), «Ficha actividades SOCIAL U2» (cuatro páginas) y el esquema de la historia de
+# Madrid (12 de diciembre de 2026). Es de historia y se da en castellano: todo en español, como Matemáticas y Lengua.
+# Las fichas venían sin soluciones. Lo que conviene mirar en el libro:
+# - No está «los ejércitos comenzaron a tener más importancia» (ficha, 2 c): puede ser más de un periodo.
+# - No está el cómic (ficha, 3): tiene dibujos y texto, así que puede ser visual o escrita.
+# - Las aldeas van en la Edad de Piedra (al final, en el Neolítico), como los animales domésticos.
+# - La máquina de vapor va en la Edad Moderna: es del siglo XVIII, de antes de 1789.
+# - La ficha pone 1895 a Marie Curie; descubrió el polonio y el radio en 1898 (en 1895 se descubrieron los rayos X).
+asignatura: Social Sciences
+titulo: Unidad 2 · La historia
+descripcion: Las fuentes históricas, los cinco periodos de la historia, los personajes famosos y la historia de Madrid.
+idioma: es
+lecciones:
+  - fuentes
+  - tiempo
+  - prehistoria
+  - antigua
+  - media
+  - moderna
+  - contemporanea
+  - personajes
+  - madrid-1
+  - madrid-2
+  - examen
+# Los cromos del álbum: uno por hazaña (src/lib/cromos.ts), de los cinco periodos y de Madrid.
+cromos:
+  - emoji: 🔥
+    nombre: El fuego
+    dato: 'En la **Prehistoria**, la gente comenzó a cocinar con fuego. También daba luz y calor, y asustaba a los animales salvajes.'
+  - emoji: 👁️
+    nombre: Los jeroglíficos
+    dato: 'En la **Historia Antigua**, los egipcios escribían con dibujos. Había cientos: ojos, pájaros, serpientes, manos…'
+  - emoji: 🌉
+    nombre: El acueducto de Segovia
+    dato: 'Lo construyeron los romanos en la **Historia Antigua** para llevar agua a la ciudad. Sus piedras se sujetan sin cemento, ¡y sigue en pie!'
+  - emoji: 🏰
+    nombre: El castillo
+    dato: 'En la **Edad Media** se construyeron muchos para defenderse. Algunos tenían un foso alrededor y un puente que se levantaba.'
+  - emoji: ⛵
+    nombre: La carabela
+    dato: 'Un barco nuevo de la época de los descubrimientos. La Pinta y la Niña, dos de los tres barcos de Colón, eran carabelas.'
+  - emoji: 💉
+    nombre: La vacuna
+    dato: 'La palabra **vacuna** viene de **vaca**: Edward Jenner descubrió la primera, en 1796, gracias a una enfermedad de las vacas.'
+  - emoji: 🤖
+    nombre: El Curiosity
+    dato: 'Es un robot que llegó a Marte en 2012. Cuando cumplió un año allí, tocó él solo el «Cumpleaños feliz».'
+  - emoji: 🐻
+    nombre: Mayrit
+    dato: 'Así se llamaba Madrid cuando nació, en el siglo IX. Era una fortaleza para defender la ciudad de Toledo.'

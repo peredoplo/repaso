@@ -141,10 +141,19 @@ export const VIDAS = 3;
 /** Todas las preguntas del tema que pueden salir en el juego. */
 export const preguntasDelJuego = (t: TemaC) => leccionesDelTest(t).flatMap(testables);
 
+const palabras = (...ts: (string | undefined)[]) => ts.join(' ').split(/\s+/).filter((t) => /[\p{L}\p{N}]/u.test(t)).length;
+
+/** Para que el reloj no mida lo rápido que se lee: una oración falsa con tres correcciones largas pide más que «True or false?». */
+function segundosDeLeer(e: EjercicioC): number {
+  if (e.tipo === 'elegir') return 5 + 0.6 * palabras(e.pregunta, e.correcta, ...e.incorrectas.map((o) => (typeof o === 'string' ? o : o.texto)));
+  if (e.tipo === 'ordenar') return 10 + 1.2 * palabras(e.piezas);
+  return 0;
+}
+
 /** Segundos para contestar: más para ordenar o escribir que para elegir, y más aún para una cuenta; cada 5 aciertos, algo menos (hasta el 60 %). */
 export function segundosPara(e: EjercicioC, aciertos: number): number {
   const base = e.tipo === 'elegir' ? 15 : e.tipo === 'cuenta' || e.tipo === 'calcula' ? 45 : 25;
-  return Math.round(base * Math.max(0.6, 1 - 0.1 * Math.floor(aciertos / 5)));
+  return Math.round(Math.max(base, segundosDeLeer(e)) * Math.max(0.6, 1 - 0.1 * Math.floor(aciertos / 5)));
 }
 
 /* ── La cuenta atrás al examen ── */

@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { leerContenido } from '../../scripts/leer';
 import { cifras, columnasDe, leerOperacion, partirHueco } from '../lib/aritmetica';
 import { corregirCalcula, corregirCompletar, corregirCuenta, corregirElegir, corregirEscribir, corregirOrdenar } from '../lib/corregir';
-import { alEmpezar, claveInicio, dichoEnEspanol, dichoSinLeer, frasesInglesas, partirOpcion } from '../lib/frases';
+import { alEmpezar, claveInicio, dichoEnEspanol, dichoSinLeer, frasesInglesas, paraDecir, partirOpcion } from '../lib/frases';
 import voces from '../voces.json';
 import { esTeoria } from './esquema';
 import { partirPiezas } from '../lib/normalizar';
@@ -238,6 +238,44 @@ it('Social Sciences lleva los ejercicios de las dos fichas, y la teoría en el c
     // Las tónicas, en los tres grupos de la ficha.
     const ultima = grupos.find((g) => g.nombre === 'La última')!.fichas.map((f) => (typeof f === 'string' ? f : f.texto));
     expect(ultima).toEqual(['camión', 'autobús', 'monitor']);
+  });
+
+  it('Social Sciences, Unidad 2: la historia, en español, con los ejercicios de las fichas', () => {
+    const tema = c.temas.get('social-sciences/unit-2')!;
+    expect(tema.idioma).toBe('es');
+    const todos = tema.lecciones.flatMap((l) => l.ejercicios);
+    const grabado = new Set(Object.keys((voces as { sinLeer?: object }).sinLeer ?? {}));
+    for (const e of todos) {
+      expect(frasesInglesas(e), e.id).toEqual([]);
+      for (const clave of dichoEnEspanol(e)) expect(grabado, clave).toContain(clave);
+    }
+    // Los cromos, con su nombre y su dato grabados por el narrador.
+    for (const x of tema.cromos) for (const t of [x.nombre, x.dato]) expect(Object.keys(voces.mensajes)).toContain(`narrador|${t}`);
+    for (const l of tema.lecciones.filter((l) => !l.examen)) expect(l.ejercicios[0].tipo, l.ruta).toBe('chat');
+    // Las líneas del tiempo, por fechas.
+    const orden = (id: string) => todos.flatMap((e) => (e.tipo === 'ordenar' && e.id.includes(`/${id}#`) ? [e.solucion.split(', ')] : []))[0];
+    expect(orden('tiempo')).toEqual(['Prehistoria', 'Historia Antigua', 'Edad Media', 'Edad Moderna', 'Edad Contemporánea']);
+    expect(orden('contemporanea').map((x) => x.split(' ').at(-1))).toEqual(['Occidente', 'América', 'vapor', 'Francesa', 'España']);
+    // Las 12 palabras de la tabla del repaso, cada una en su periodo.
+    const tabla = todos.flatMap((e) => (e.tipo === 'clasificar' ? e.grupos.flatMap((g) => g.fichas.map((f) => [typeof f === 'string' ? f : f.texto, g.nombre])) : []));
+    for (const par of [
+      ['herramientas de piedra', 'Prehistoria'], ['primeros humanos', 'Prehistoria'],
+      ['pirámides', 'Historia Antigua'], ['democracia', 'Historia Antigua'], ['números romanos', 'Historia Antigua'],
+      ['moros en la Península Ibérica', 'Edad Media'],
+      ['carabela', 'Edad Moderna'], ['establecieron colonias', 'Edad Moderna'], ['máquina de vapor', 'Edad Moderna'],
+      ['Rover Curiosity en Marte', 'Edad Contemporánea'], ['primera vacuna contra la viruela', 'Edad Contemporánea'], ['rayos X', 'Edad Contemporánea'],
+    ]) {
+      expect(tabla).toContainEqual(par);
+    }
+  });
+
+  it('la voz dice los siglos y los reyes con palabras', () => {
+    expect(paraDecir('entre los siglos XI y XV')).toBe('entre los siglos once y quince');
+    expect(paraDecir('Siglos XI a XV')).toBe('Siglos once a quince');
+    expect(paraDecir('En el siglo XVI, el rey Felipe II')).toBe('En el siglo dieciséis, el rey Felipe segundo');
+    expect(paraDecir('en el siglo ___.')).toBe('en el siglo ___.');
+    expect(paraDecir('en el siglo IX, con Mayrit')).toBe('en el siglo nueve, con Mayrit');
+    expect(paraDecir('rayos X')).toBe('rayos X');
   });
 
   it('cuenta y calcula: el validador comprueba las operaciones', () => {

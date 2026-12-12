@@ -1,0 +1,101 @@
+titulo: Las fuentes históricas
+subtitulo: Orales, escritas, visuales y físicas
+emoji: 🔍
+ejercicios:
+  - tipo: chat
+    titulo: ¿Cómo sabemos lo que pasó?
+    mensajes:
+      - de: vega
+        texto: 'Las **fuentes históricas** son las pistas que nos cuentan el pasado. Hay cuatro tipos.'
+        dibujo: 🔍
+      - de: hugo
+        texto: 'Las **orales** se oyen: una entrevista, un discurso, un pódcast. Las **escritas** se leen: una carta, una revista, un periódico.'
+        dibujo: 🎙️ ✉️
+      - de: valentina
+        texto: 'Las **visuales** son imágenes del pasado: un retrato, los dibujos animados, las fotos, también las del móvil. Las **físicas** son objetos de muchos tipos: herramientas, estatuas, edificios.'
+        dibujo: 🖼️ 🏺
+      - de: santiago
+        texto: 'Un castillo lo veo con los ojos. ¡Es una fuente visual!'
+        dibujo: 🏰
+      - de: vega
+        texto: '¡Trampa! El castillo se puede tocar: es una fuente **física**. Visual sería una **foto** del castillo.'
+        dibujo: 📷
+
+  # Actividades, 1: «Escribe visual, oral, escrita o física»; ficha, 3 (pódcast, carta, entrevista, discurso)
+  - tipo: clasificar
+    enunciado: ¿Qué tipo de fuente histórica es?
+    grupos:
+      - nombre: Oral
+        dibujo: 🎙️
+        fichas:
+          - texto: entrevistas
+            feedback: 'En una entrevista hay gente que habla: se oye. Es **oral**.'
+          - texto: un discurso
+            feedback: 'Un discurso se dice en voz alta, para que lo oigan. Es **oral**.'
+          - texto: un pódcast
+            feedback: 'Un pódcast se escucha. Es **oral**.'
+      - nombre: Escrita
+        dibujo: ✉️
+        fichas:
+          - texto: revistas
+            feedback: 'Una revista se lee. Es **escrita**.'
+          - texto: una carta
+            feedback: 'Una carta se lee. Es **escrita**.'
+          - texto: tarjetas de cumpleaños
+            feedback: 'Una tarjeta de cumpleaños lleva un mensaje escrito. Es **escrita**.'
+      - nombre: Visual
+        dibujo: 🖼️
+        fichas:
+          - texto: dibujos animados
+            feedback: 'Los dibujos animados son imágenes. Son una fuente **visual**.'
+          - texto: retratos
+            feedback: 'Un retrato es una imagen de una persona. Es **visual**.'
+          - texto: fotos
+            feedback: 'Una foto es una imagen. Es **visual**.'
+
+  # Actividades, 1: herramientas, estatuas
+  - tipo: escribir
+    enunciado: Escribe el tipo de fuente histórica.
+    dibujo: 🔨 🗿
+    plantilla: Las herramientas y las estatuas son fuentes ___.
+    respuestas: [físicas, fisicas]
+    errores:
+      - igual: visuales
+        feedback: 'Se ven, pero también se pueden tocar: son objetos, así que son **físicas**. Las visuales son imágenes, como una foto.'
+      - igual: física
+        feedback: '¡Casi! Son varias: **físicas**, con s.'
+      - igual: fisica
+        feedback: '¡Casi! Son varias: **físicas**, con s.'
+    explicacion: 'Las herramientas y las estatuas son objetos que se pueden tocar: son fuentes **físicas**.'
+
+  # Ficha, 4 b: «Los edificios, como los castillos, son fuentes visuales» (falso)
+  - tipo: elegir
+    enunciado: Esta oración es falsa. ¿Cuál es la correcta?
+    pregunta: Los edificios, como los castillos, son fuentes visuales.
+    dibujo: 🏰
+    correcta: Los edificios, como los castillos, son fuentes físicas.
+    incorrectas:
+      - texto: Los edificios, como los castillos, son fuentes orales.
+        feedback: 'Las orales se oyen, como una entrevista. Un castillo se puede tocar: es una fuente **física**.'
+      - texto: Los edificios, como los castillos, son fuentes escritas.
+        feedback: 'Las escritas se leen, como una carta. Un castillo se puede tocar: es una fuente **física**.'
+
+  # Ficha, 4 e: «Las cartas y las revistas son ejemplos de fuentes visuales» (falso)
+  - tipo: elegir
+    enunciado: ¿Verdadero o falso?
+    pregunta: Las cartas y las revistas son ejemplos de fuentes visuales.
+    dibujo: ✉️ 📰
+    correcta: Falso
+    incorrectas:
+      - texto: Verdadero
+        feedback: 'Las cartas y las revistas se leen: son fuentes **escritas**. Visuales son las fotos y los retratos.'
+
+  # Repaso, 2 a: «Las postales y los periódicos son ejemplos de fuentes históricas escritas» (verdadero)
+  - tipo: elegir
+    enunciado: ¿Verdadero o falso?
+    pregunta: Las postales y los periódicos son ejemplos de fuentes históricas escritas.
+    dibujo: 🗞️
+    correcta: Verdadero
+    incorrectas:
+      - texto: Falso
+        feedback: 'Es verdad: las postales y los periódicos se leen, así que son fuentes **escritas**.'

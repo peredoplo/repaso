@@ -162,12 +162,13 @@ export function dichoSinLeer(e: ConTema): string[] {
 export const claveDicho = (t: string) => `dicho|${t.trim()}`;
 
 /**
- * Lo que se oye al tocar o al salir una ficha en un tema en español: las de clasificar y las tarjetas de unir. Antes
+ * Lo que se oye al tocar o al salir una ficha en un tema en español: las de clasificar, las tarjetas de unir y, al
+ * contestar, las frases de completar. Antes
  * las leía la voz inglesa del navegador, porque no estaban grabadas (aviso del autor, 9 de noviembre de 2026).
  */
 export function dichoEnEspanol(e: ConTema): string[] {
   if (!e.espanol) return [];
-  const textos = e.tipo === 'clasificar' ? e.grupos.flatMap((g) => g.fichas.map(textoFicha)) : e.tipo === 'unir' ? e.pares.flat() : [];
+  const textos = e.tipo === 'clasificar' ? e.grupos.flatMap((g) => g.fichas.map(textoFicha)) : e.tipo === 'unir' ? e.pares.flat() : e.tipo === 'completar' ? frasesCompletar(e) : [];
   return textos.filter((t) => /[\p{L}\p{N}]/u.test(t)).map(claveDicho);
 }
 
@@ -187,14 +188,25 @@ export const todoLoQueSeOye = (e: ConTema) => {
 export const sinMarcas = (t: string) => t.replace(/\*\*?([^*]+)\*\*?/g, '$1').trim();
 
 const ORDINALES = ['', 'primero', 'segundo', 'tercero', 'cuarto', 'quinto', 'sexto', 'séptimo', 'octavo', 'noveno', 'décimo', 'undécimo', 'duodécimo', 'decimotercero', 'decimocuarto', 'decimoquinto', 'decimosexto', 'decimoséptimo', 'decimoctavo', 'decimonoveno', 'vigésimo'];
+/** «XVI» → 16 (los siglos y los reyes). */
+export function deRomanos(r: string): number {
+  const v: Record<string, number> = { I: 1, V: 5, X: 10, L: 50 };
+  return [...r].reduce((n, c, i) => n + (v[c] < (v[r[i + 1]] ?? 0) ? -v[c] : v[c]), 0);
+}
+const SIGLOS = ['', 'uno', 'dos', 'tres', 'cuatro', 'cinco', 'seis', 'siete', 'ocho', 'nueve', 'diez', 'once', 'doce', 'trece', 'catorce', 'quince', 'dieciséis', 'diecisiete', 'dieciocho', 'diecinueve', 'veinte', 'veintiuno'];
+const siglo = (r: string) => SIGLOS[deRomanos(r)] ?? r;
 const COLUMNA: Record<string, [string, string]> = { UM: ['unidad de millar', 'unidades de millar'], C: ['centena', 'centenas'], D: ['decena', 'decenas'], U: ['unidad', 'unidades'] };
 
 /**
  * Lo que dice la voz española en Matemáticas: los signos y las siglas, con palabras («3 C» → «3 centenas», «13.º» →
- * «decimotercero», «<» → «es menor que»). Los números con punto («1.342») ya los lee bien la voz.
+ * «decimotercero», «<» → «es menor que»), y en Historia, los números romanos («siglos XI a XV» → «siglos once a
+ * quince», «Felipe II» → «Felipe segundo»). Los números con punto («1.342») ya los lee bien la voz.
  */
 export function paraDecir(t: string): string {
   return t
+    .replace(/\b([Ss]iglos?) ([IVX]+)( a | y )([IVX]+)\b/g, (_, s: string, a: string, y: string, b: string) => `${s} ${siglo(a)}${y}${siglo(b)}`)
+    .replace(/\b([Ss]iglos?) ([IVX]+)\b/g, (_, s: string, a: string) => `${s} ${siglo(a)}`)
+    .replace(/\b(Felipe|Alfonso|Carlos) ([IVX]+)\b/g, (_, n: string, r: string) => `${n} ${deRomanos(r) <= 10 ? ORDINALES[deRomanos(r)] : siglo(r)}`)
     .replace(/(\d+)\.([ºª])/g, (m, n: string, g: string) => {
       const o = ORDINALES[Number(n)];
       return o ? (g === 'ª' ? o.replace(/o$/, 'a') : o) : m;

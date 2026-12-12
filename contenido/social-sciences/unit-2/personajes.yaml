@@ -1,0 +1,104 @@
+titulo: Personajes famosos
+subtitulo: Quién fue y qué hizo
+emoji: 🌟
+ejercicios:
+  - tipo: chat
+    titulo: La galería de la historia
+    mensajes:
+      - de: valentina
+        texto: 'De la **Historia Antigua**: **Hipatia de Alejandría**, que enseñaba matemáticas y astronomía, y **Livia Drusila**, la mujer del emperador romano Augusto.'
+        dibujo: 🏛️
+      - de: hugo
+        texto: 'De la **Edad Media**: **Juana de Arco**, una joven que dirigió al ejército francés.'
+        dibujo: ⚔️
+      - de: vega
+        texto: 'De la **Edad Moderna**: **Cristóbal Colón**; **Galileo Galilei**, que miraba el cielo con su telescopio, y **Maria Gaetana Agnesi**, que escribió el primer libro de cálculo, en 1748.'
+        dibujo: ⛵ 🔭 📘
+      - de: santiago
+        texto: '¡Y los hermanos **Wright**, que inventaron la bicicleta!'
+        dibujo: 🚲
+      - de: vega
+        texto: 'Vendían bicicletas, pero son famosos por el primer vuelo en **avión** con motor, en 1903: **Edad Contemporánea**, como **Edward Jenner**, por la vacuna contra la viruela, y **Marie Curie**, por descubrir el radio y el polonio.'
+        dibujo: ✈️ 💉 ⚛️
+      - de: valentina
+        texto: '**Malala Yousafzai** defiende que todas las niñas puedan ir a la escuela. Ganó el Premio Nobel de la Paz en 2014, ¡con 17 años!'
+        dibujo: 🏅
+
+  # Ficha (segunda parte), 4: «¿Por qué son famosas estas personas de la historia? ¿Qué hicieron?»
+  - tipo: unir
+    enunciado: ¿Por qué son famosas estas personas?
+    pares:
+      - [Los hermanos Wright, El primer vuelo en avión con motor (1903)]
+      - [Malala Yousafzai, El Nobel de la Paz por defender la educación de las niñas (2014)]
+      - [Marie Curie, El descubrimiento del radio y el polonio]
+      - [Cristóbal Colón, La llegada a América (1492)]
+      - [Edward Jenner, La primera vacuna contra la viruela (1796)]
+
+  # Ficha, 6: «¿Con qué período histórico se asocian las siguientes personas?»
+  - tipo: clasificar
+    enunciado: ¿Con qué periodo histórico se asocia cada persona?
+    grupos:
+      - nombre: Historia Antigua
+        dibujo: 🏛️
+        fichas:
+          - texto: Hipatia de Alejandría
+            feedback: 'Hipatia enseñaba en Alejandría, en Egipto, en tiempos de los romanos: **Historia Antigua**.'
+          - texto: Livia Drusila
+            feedback: 'Livia Drusila era la mujer del emperador romano Augusto: **Historia Antigua**.'
+      - nombre: Edad Moderna
+        dibujo: ⛵
+        fichas:
+          - texto: Cristóbal Colón
+            feedback: 'Con la llegada de Colón a América, en 1492, comenzó la **Edad Moderna**.'
+          - texto: Galileo Galilei
+            feedback: 'Galileo miraba el cielo con su telescopio hace unos 400 años: **Edad Moderna**.'
+      - nombre: Edad Contemporánea
+        dibujo: 🚀
+        fichas:
+          - texto: Los hermanos Wright
+            feedback: 'Volaron en 1903, después de 1789: **Edad Contemporánea**.'
+          - texto: Marie Curie
+            feedback: 'Marie Curie hizo sus descubrimientos hacia 1900, después de 1789: **Edad Contemporánea**.'
+
+  # Ficha, 6 c
+  - tipo: elegir
+    enunciado: ¿Con qué periodo histórico se asocia a esta persona?
+    pregunta: Juana de Arco
+    dibujo: ⚔️
+    correcta: Edad Media
+    incorrectas:
+      - texto: Prehistoria
+        feedback: 'Juana de Arco dirigió al ejército francés hace unos 600 años, en la **Edad Media**.'
+      - texto: Historia Antigua
+        feedback: 'Juana de Arco no es de Grecia ni de Roma: dirigió al ejército francés en la **Edad Media**.'
+
+  # Parecido, con personas de la ficha
+  - tipo: ordenar
+    enunciado: Ordena a estas personas, de la más antigua a la más reciente.
+    piezas: Marie Curie / Juana de Arco / Malala / Livia Drusila / Galileo
+    solucion: Livia Drusila, Juana de Arco, Galileo, Marie Curie, Malala
+    explicacion: 'Livia Drusila es de la Historia Antigua; Juana de Arco, de la Edad Media; Galileo, de la Moderna; Marie Curie y Malala, de la Contemporánea, pero Malala vive hoy.'
+
+  # Ficha (segunda parte), 4 f
+  - tipo: elegir
+    enunciado: ¿Quién fue?
+    pregunta: Descubrió la primera vacuna contra la viruela, en 1796.
+    dibujo: 💉 🐄
+    correcta: Edward Jenner
+    incorrectas:
+      - texto: Marie Curie
+        feedback: 'Marie Curie descubrió el radio y el polonio. La vacuna es de **Edward Jenner**.'
+      - texto: Galileo Galilei
+        feedback: 'Galileo miraba el cielo con su telescopio. La vacuna es de **Edward Jenner**.'
+
+  # Ficha (segunda parte), 4 a: el ejemplo, Maria Gaetana Agnesi
+  - tipo: elegir
+    enunciado: ¿Qué hizo?
+    pregunta: Maria Gaetana Agnesi (1748)
+    dibujo: 📘
+    correcta: Escribió el primer libro de cálculo.
+    incorrectas:
+      - texto: Voló en el primer avión con motor.
+        feedback: 'Eso lo hicieron los hermanos Wright, en 1903. Maria Gaetana Agnesi **escribió el primer libro de cálculo**, que es una parte de las matemáticas.'
+      - texto: Dirigió al ejército francés.
+        feedback: 'Esa fue Juana de Arco. Maria Gaetana Agnesi **escribió el primer libro de cálculo**, que es una parte de las matemáticas.'

@@ -1,0 +1,85 @@
+titulo: La Edad Moderna
+subtitulo: Descubrimientos e inventos
+emoji: ⛵
+ejercicios:
+  - tipo: chat
+    titulo: ¡Tierra a la vista!
+    mensajes:
+      - de: valentina
+        texto: 'La **Edad Moderna** comenzó en **1492**, con la llegada de Cristóbal Colón a **América**.'
+        dibujo: ⛵ 🌎
+      - de: santiago
+        texto: 'Yo creía que había llegado a la India.'
+        dibujo: 🤔
+      - de: vega
+        texto: '¡Eso creía también Colón! Buscaba un camino nuevo a la India, pero llegó a **América**.'
+      - de: hugo
+        texto: 'Los exploradores descubrieron nuevas **rutas** comerciales y establecieron **colonias**. Usaban la **carabela**, un barco nuevo, y el **astrolabio**, que ayudaba a orientarse en el mar mirando el sol y las estrellas.'
+        dibujo: 🧭 ⭐
+      - de: valentina
+        texto: 'Se avanzó mucho en la **navegación** y en la **cartografía**, que es hacer mapas. Y ya en el siglo XVIII llegó la **máquina de vapor**.'
+        dibujo: 🗺️ 🚂
+
+  # Actividades, 4: «Completa las oraciones. Usa las palabras del cuadro»
+  - tipo: completar
+    enunciado: Completa las oraciones. Usa las palabras del cuadro.
+    frases:
+      - frase: La Edad Moderna fue una época de descubrimiento e ___.
+        respuesta: inventos
+        feedback: 'Fue una época de descubrimiento e **inventos**: se dice «e» porque la palabra siguiente empieza por i.'
+      - frase: El ___ ayudó a los navegantes a orientarse.
+        respuesta: astrolabio
+        feedback: 'El **astrolabio** servía para orientarse en el mar.'
+      - frase: La ___ fue un nuevo tipo de barco.
+        respuesta: carabela
+        feedback: 'El nuevo tipo de barco era la **carabela**.'
+      - frase: Los exploradores descubrieron nuevas ___ comerciales.
+        respuesta: rutas
+        feedback: 'Las **rutas** comerciales son los caminos para ir a comprar y vender.'
+
+  # Actividades, 3 a: «Durante la Edad Media, se lograron grandes avances en la navegación y la cartografía» (corrige)
+  - tipo: elegir
+    enunciado: Esta oración es falsa. ¿Cuál es la correcta?
+    pregunta: Durante la Edad Media, se lograron grandes avances en la navegación y la cartografía.
+    dibujo: 🗺️
+    correcta: Durante la Edad Moderna, se lograron grandes avances en la navegación y la cartografía.
+    incorrectas:
+      - texto: Durante la Prehistoria, se lograron grandes avances en la navegación y la cartografía.
+        feedback: 'En la Prehistoria no había mapas como los de los exploradores. Los grandes avances fueron en la **Edad Moderna**.'
+      - texto: Durante la Historia Antigua, se lograron grandes avances en la navegación y la cartografía.
+        feedback: 'Los grandes avances en barcos y mapas fueron con los exploradores, en la **Edad Moderna**.'
+
+  # Actividades, 3 b: «Los astrolabios eran instrumentos antiguos utilizados en la medicina» (corrige)
+  - tipo: elegir
+    enunciado: Elige la palabra correcta.
+    pregunta: Los astrolabios eran instrumentos antiguos utilizados en la ___.
+    dibujo: ⭐ 🧭
+    correcta: navegación
+    incorrectas:
+      - texto: medicina
+        feedback: 'No curaban a nadie: servían para orientarse en el mar, o sea, en la **navegación**.'
+      - texto: música
+        feedback: 'No sonaban: servían para orientarse en el mar, o sea, en la **navegación**.'
+
+  # Repaso, 2 d: «La Edad Moderna comenzó en 1492 con la llegada de Cristóbal Colón a la India» (falso)
+  - tipo: elegir
+    enunciado: ¿Verdadero o falso?
+    pregunta: La Edad Moderna comenzó en 1492 con la llegada de Cristóbal Colón a la India.
+    dibujo: ⛵
+    correcta: Falso
+    incorrectas:
+      - texto: Verdadero
+        feedback: 'El año está bien, pero el lugar no: Colón llegó a **América**.'
+
+  # Parecido, con la fecha de la línea del tiempo (actividades, 5)
+  - tipo: escribir
+    enunciado: Escribe el año.
+    dibujo: ⛵ 🌎
+    plantilla: Cristóbal Colón llegó a América en el año ___.
+    respuestas: ['1492']
+    errores:
+      - igual: '1789'
+        feedback: 'En 1789 fue la Revolución Francesa, y comenzó la Edad Contemporánea. Colón llegó a América en **1492**.'
+      - igual: '476'
+        feedback: 'En el 476 comenzó la Edad Media. Colón llegó a América en **1492**.'
+    explicacion: 'Colón llegó a América en **1492**, y con eso comenzó la Edad Moderna.'

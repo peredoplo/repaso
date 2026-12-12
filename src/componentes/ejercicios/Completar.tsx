@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from 'react';
 import type { CompletarT } from '../../contenido/esquema';
 import { barajar } from '../../lib/barajar';
 import { corregirCompletar } from '../../lib/corregir';
+import { claveDicho } from '../../lib/frases';
 import { normalizar, rellenar } from '../../lib/normalizar';
 import { sonar } from '../../lib/sonido';
 import { BotonVoz, Dibujo, Senal, Texto } from '../piezas';
@@ -12,7 +13,7 @@ import type { PropsEjercicio } from './tipos';
  * primer hueco libre (o al hueco elegido); tocando un hueco lleno, la palabra vuelve al recuadro. Las palabras no se
  * oyen al tocarlas (algunas sobran); al contestar, cada frase tiene su altavoz.
  */
-export default function Completar({ ejercicio: e, resultado, registrar }: PropsEjercicio<CompletarT>) {
+export default function Completar({ ejercicio: e, resultado, registrar, espanol }: PropsEjercicio<CompletarT>) {
   const palabras = useMemo(() => barajar([...e.frases.map((f) => f.respuesta), ...(e.sobran ?? [])].map((texto, id) => ({ id, texto }))), [e]);
   /** La palabra (su id) de cada hueco. */
   const [huecos, setHuecos] = useState<(number | null)[]>(() => e.frases.map(() => null));
@@ -39,6 +40,8 @@ export default function Completar({ ejercicio: e, resultado, registrar }: PropsE
     else setElegido(elegido === i ? null : i);
   };
 
+  // En español (Historia), la frase la dice el narrador, grabada.
+  const voz = (t: string) => (espanol ? { clave: claveDicho(t), es: true } : {});
   const bienEn = (i: number) => normalizar(texto(huecos[i]) ?? '') === normalizar(e.frases[i].respuesta);
 
   return (
@@ -46,7 +49,7 @@ export default function Completar({ ejercicio: e, resultado, registrar }: PropsE
       <h2 className="enunciado">
         <Texto>{e.enunciado}</Texto>
       </h2>
-      <div className="recuadro" aria-label="Palabras" lang="en">
+      <div className="recuadro" aria-label="Palabras" lang={espanol ? 'es' : 'en'}>
         {palabras.map((p) => {
           const usada = huecos.includes(p.id);
           return (
@@ -66,8 +69,8 @@ export default function Completar({ ejercicio: e, resultado, registrar }: PropsE
               {f.senal && <Senal s={f.senal} pequena />}
               {f.dibujo && <Dibujo dibujo={f.dibujo} />}
               <span className="completar__texto">
-                {resultado && <BotonVoz texto={rellenar(f.frase, f.respuesta)} />}
-                <span lang="en">
+                {resultado && <BotonVoz texto={rellenar(f.frase, f.respuesta)} {...voz(rellenar(f.frase, f.respuesta))} />}
+                <span lang={espanol ? 'es' : 'en'}>
                   {antes}
                   <button type="button" className={`hueco hueco--boton${puesta ? ' hueco--lleno' : ''}${estado}`} disabled={!!resultado} aria-label={puesta ? `Quitar ${puesta}` : `Hueco ${i + 1}`} onClick={() => tocarHueco(i)}>
                     {puesta ?? ' '}

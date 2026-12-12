@@ -1,0 +1,61 @@
+titulo: Madrid, la capital
+subtitulo: Del siglo XVI a hoy
+emoji: 🐻
+ejercicios:
+  # El esquema de la historia de Madrid (segunda mitad)
+  - tipo: chat
+    titulo: Madrid se hace grande
+    mensajes:
+      - de: valentina
+        texto: 'En el **siglo XVI**, el rey **Felipe II** instaló la **capital** en Madrid.'
+        dibujo: 👑
+      - de: hugo
+        texto: 'En el **siglo XIX** surgió la **provincia de Madrid**, dentro de una región llamada **Castilla la Nueva**.'
+        dibujo: 🗺️
+      - de: santiago
+        texto: 'Entonces la Comunidad de Madrid es antiquísima, ¡del siglo IX!'
+        dibujo: 😎
+      - de: vega
+        texto: 'No: en el siglo IX nació la ciudad, Mayrit. La **Comunidad de Madrid** es del **siglo XX**, ¡es más joven que muchos abuelos!'
+        dibujo: 👵
+      - de: hugo
+        texto: 'También en el siglo XX se formó el **área metropolitana**: Madrid creció y quedó unida a las ciudades de alrededor.'
+        dibujo: 🏙️
+
+  # Del esquema
+  - tipo: ordenar
+    enunciado: Ordena la historia de Madrid, de lo más antiguo a lo más reciente.
+    piezas: Felipe II instala la capital / Fundación de Complutum / Surge la Comunidad de Madrid / Fundación de Mayrit / Surge la provincia de Madrid
+    solucion: Fundación de Complutum, Fundación de Mayrit, Felipe II instala la capital, Surge la provincia de Madrid, Surge la Comunidad de Madrid
+    explicacion: 'Complutum es romana; Mayrit, del siglo IX; la capital, del XVI; la provincia, del XIX, y la Comunidad, del XX.'
+
+  - tipo: elegir
+    enunciado: ¿Quién instaló la capital en Madrid, en el siglo XVI?
+    dibujo: 👑
+    correcta: Felipe II
+    incorrectas:
+      - texto: Cristóbal Colón
+        feedback: 'Colón era un navegante. La capital la instaló un rey, **Felipe II**.'
+      - texto: Un emperador romano
+        feedback: 'En el siglo XVI el Imperio Romano de Occidente ya no existía. Fue el rey **Felipe II**.'
+
+  - tipo: elegir
+    enunciado: Completa la oración.
+    pregunta: En el siglo XIX surgió la provincia de Madrid, integrada en ___.
+    dibujo: 🗺️
+    correcta: Castilla la Nueva
+    incorrectas:
+      - texto: Al-Ándalus
+        feedback: 'Al-Ándalus es de la Edad Media. En el siglo XIX, la provincia estaba en **Castilla la Nueva**.'
+      - texto: el Imperio Romano
+        feedback: 'El Imperio Romano es de la Historia Antigua. En el siglo XIX, la provincia estaba en **Castilla la Nueva**.'
+
+  - tipo: elegir
+    enunciado: ¿Qué pasó en Madrid en el siglo XX?
+    dibujo: 🏙️
+    correcta: Surgió la Comunidad de Madrid
+    incorrectas:
+      - texto: Se fundó Mayrit
+        feedback: 'Mayrit se fundó en el siglo IX. En el XX surgió la **Comunidad de Madrid** y se formó el área metropolitana.'
+      - texto: Los cristianos conquistaron Mayrit
+        feedback: 'Eso fue en la Edad Media. En el siglo XX surgió la **Comunidad de Madrid** y se formó el área metropolitana.'

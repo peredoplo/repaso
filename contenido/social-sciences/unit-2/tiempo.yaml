@@ -1,0 +1,81 @@
+titulo: El tiempo y los cinco periodos
+subtitulo: De la Prehistoria a hoy
+emoji: ⏳
+ejercicios:
+  - tipo: chat
+    titulo: La línea del tiempo
+    mensajes:
+      - de: hugo
+        texto: 'Para contar la historia hacen falta medidas muy largas. Una **década** son 10 años, un **siglo** son 100 y un **milenio** son 1.000.'
+        dibujo: 📅
+      - de: santiago
+        texto: 'Yo tengo casi una década, y mi abuela, siete siglos.'
+        dibujo: 👵
+      - de: valentina
+        texto: '¡Siete siglos son 700 años! Tu abuela tendrá siete **décadas**: 70 años.'
+      - de: vega
+        texto: 'La historia se divide en cinco periodos, del más antiguo al más reciente: **Prehistoria**, **Historia Antigua**, **Edad Media**, **Edad Moderna** y **Edad Contemporánea**, que es la nuestra.'
+        dibujo: 🦴 🏛️ 🏰 ⛵ 🚀
+      - de: hugo
+        texto: 'Truco: la Edad **Media** está en el medio, la tercera de las cinco.'
+
+  # Ficha, 2: «Completa las oraciones» (días, meses, años)
+  - tipo: completar
+    enunciado: Completa las oraciones con los números del cuadro.
+    frases:
+      - frase: Hay ___ días en una semana.
+        respuesta: '7'
+        feedback: 'De lunes a domingo hay **7** días.'
+      - frase: Un año tiene ___ meses.
+        respuesta: '12'
+        feedback: 'De enero a diciembre hay **12** meses.'
+      - frase: Una década tiene ___ años.
+        respuesta: '10'
+        feedback: 'Una década son **10** años.'
+      - frase: Hay ___ años en un siglo.
+        respuesta: '100'
+        feedback: 'Un siglo son **100** años: diez décadas.'
+      - frase: Un milenio tiene ___ años.
+        respuesta: '1.000'
+        feedback: 'Un milenio son **1.000** años: diez siglos.'
+
+  # Ficha (segunda parte), 1: «Escribe los cinco principales períodos históricos en orden»
+  - tipo: ordenar
+    enunciado: Ordena los cinco periodos históricos, del más antiguo al más reciente.
+    piezas: Edad Media / Prehistoria / Edad Contemporánea / Historia Antigua / Edad Moderna
+    solucion: Prehistoria, Historia Antigua, Edad Media, Edad Moderna, Edad Contemporánea
+    explicacion: 'Primero la Prehistoria, sin escritura; luego la Historia Antigua; la Edad **Media** está en el medio; después la Moderna, y al final la Contemporánea, que es la nuestra.'
+
+  # Ficha, 1: «Une frases para hacer oraciones sobre la historia»
+  - tipo: unir
+    enunciado: Une frases para hacer oraciones sobre la historia.
+    pares:
+      - [Los europeos comenzaron a explorar, el mundo en la Edad Moderna.]
+      - ['En la Edad Contemporánea, tenemos', los teléfonos móviles y tablets.]
+      - ['En la Edad Media, la gente construía', castillos para la defensa.]
+      - ['En la Prehistoria, la gente comenzó', a cocinar con fuego.]
+      - [El uso de la escritura marcó el comienzo de, la Historia Antigua.]
+
+  # Ficha, 2 d
+  - tipo: escribir
+    enunciado: Escribe el número.
+    dibujo: 📅
+    plantilla: Hay ___ años en un siglo.
+    respuestas: ['100', cien]
+    errores:
+      - igual: '10'
+        feedback: '10 años son una **década**. Un siglo son diez décadas: **100** años.'
+      - igual: '1000'
+        feedback: '1.000 años son un **milenio**. Un siglo son **100** años.'
+    explicacion: 'Un siglo son **100** años: diez décadas.'
+
+  # Parecido
+  - tipo: elegir
+    enunciado: ¿Qué periodo va justo después de la Edad Media?
+    dibujo: 🏰 → ❓
+    correcta: La Edad Moderna
+    incorrectas:
+      - texto: La Historia Antigua
+        feedback: 'La Historia Antigua va **antes** de la Edad Media. Después viene la **Edad Moderna**, la de los descubrimientos.'
+      - texto: La Edad Contemporánea
+        feedback: 'La Contemporánea es la última, la nuestra. Justo después de la Edad Media va la **Edad Moderna**.'

@@ -103,6 +103,14 @@ describe('el juego', () => {
     expect(segundosPara(elegir, 5)).toBe(14);
     expect(segundosPara(elegir, 100)).toBe(9);
   });
+
+  it('da más tiempo si hay mucho que leer', () => {
+    const historia = c.temas.get('social-sciences/unit-2')!.lecciones.flatMap((l) => l.ejercicios);
+    const falsa = historia.find((e) => e.tipo === 'elegir' && e.pregunta?.startsWith('Durante la Edad Media, se lograron'))!;
+    expect(segundosPara(falsa, 0)).toBeGreaterThan(30);
+    const linea = historia.find((e) => e.tipo === 'ordenar' && e.piezas.includes('vapor'))!;
+    expect(segundosPara(linea, 0)).toBeGreaterThan(35);
+  });
 });
 
 describe('la cuenta atrás', () => {

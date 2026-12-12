@@ -10,9 +10,14 @@ const ids = (hs: { id: string }[]) => hs.map((h) => h.id);
 
 describe('cromos', () => {
   it('cada tema piloto tiene un cromo por hazaña', () => {
-    for (const id of ['natural-sciences/unit-2', 'ingles/unit-2-fichas']) {
+    for (const id of ['natural-sciences/unit-2', 'ingles/unit-2-fichas', 'social-sciences/unit-2']) {
       expect(c.temas.get(id)!.cromos.length).toBe(HAZANAS.length);
     }
+  });
+
+  it('en un tema en español, su nombre lo dice el narrador; si no, la voz inglesa', () => {
+    expect(c.temas.get('social-sciences/unit-2')!.cromos.every((x) => x.espanol)).toBe(true);
+    expect(tema.cromos.some((x) => x.espanol)).toBe(false);
   });
 
   it('se ganan al hacer algo concreto, no por terminar lecciones', () => {

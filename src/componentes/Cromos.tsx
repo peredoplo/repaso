@@ -9,7 +9,7 @@ import { BotonVoz, Confeti, Texto } from './piezas';
 /** Quien dice el dato de los cromos: el narrador (`npm run voces` lo graba como un mensaje suyo). */
 export const NARRADOR = 'narrador';
 
-/** Un cromo: el dibujo, su nombre en inglés (con su voz) y lo que cuenta. */
+/** Un cromo: el dibujo, su nombre (en inglés, con su voz; en un tema en español, con la del narrador) y lo que cuenta. */
 export function TarjetaCromo({ cromo, nuevo }: { cromo: CromoC; nuevo?: boolean }) {
   return (
     <div className={`cromo${nuevo ? ' cromo--nuevo' : ''}`}>
@@ -17,8 +17,8 @@ export function TarjetaCromo({ cromo, nuevo }: { cromo: CromoC; nuevo?: boolean 
         {cromo.emoji}
       </span>
       <span className="cromo__nombre">
-        <BotonVoz texto={cromo.nombre} etiqueta={`Escuchar «${cromo.nombre}»`} />
-        <span lang="en">{cromo.nombre}</span>
+        <BotonVoz texto={cromo.nombre} quien={cromo.espanol ? NARRADOR : undefined} etiqueta={`Escuchar «${cromo.nombre}»`} />
+        <span lang={cromo.espanol ? 'es' : 'en'}>{cromo.nombre}</span>
       </span>
       <span className="cromo__dato">
         <Texto>{cromo.dato}</Texto>
