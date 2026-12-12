@@ -1,0 +1,99 @@
+titulo: La Edad Contemporánea
+subtitulo: De 1789 a hoy, siglo a siglo
+emoji: 🚀
+ejercicios:
+  - tipo: chat
+    titulo: ¡Nuestra época!
+    mensajes:
+      - de: hugo
+        texto: 'La **Edad Contemporánea** comenzó en **1789**, con la **Revolución Francesa**. Y sigue hoy: ¡vivimos en ella!'
+        dibujo: 🚀
+      - de: valentina
+        texto: 'El final del **siglo XVIII** fue una época de innovación: en 1796 llegó la primera **vacuna** contra la viruela.'
+        dibujo: 💉
+      - de: vega
+        texto: 'En el **siglo XIX**, los **ferrocarriles**, los **barcos de vapor** y la **refrigeración** mejoraron el comercio: la comida viajaba lejos sin estropearse. También llegaron el telégrafo y los rayos X.'
+        dibujo: 🚂 🚢 🧊
+      - de: santiago
+        texto: '¡Y en el siglo XIX la gente ya viajaba a la Luna!'
+        dibujo: 🌕
+      - de: hugo
+        texto: 'Todavía no. Eso fue en el **siglo XX**, con el avión y la **exploración del espacio**. También hubo **dos guerras mundiales** y muchos cambios sociales: las mujeres españolas votaron por primera vez.'
+        dibujo: ✈️ 👩‍🚀 🗳️
+      - de: valentina
+        texto: 'Y el **siglo XXI** es el nuestro: grandes progresos en medicina, en tecnología y en el espacio. ¡Hay un robot en Marte, el **Curiosity**!'
+        dibujo: 🤖
+
+  # Del resumen, siglo a siglo
+  - tipo: clasificar
+    enunciado: ¿De qué siglo es?
+    grupos:
+      - nombre: Siglo XIX
+        dibujo: 🚂
+        fichas:
+          - texto: los ferrocarriles
+            feedback: 'Los ferrocarriles mejoraron el comercio en el **siglo XIX**.'
+          - texto: la refrigeración
+            feedback: 'La refrigeración, para que la comida no se estropee, mejoró el comercio en el **siglo XIX**.'
+          - texto: el telégrafo
+            feedback: 'El telégrafo mandaba mensajes por un cable antes que el teléfono: es del **siglo XIX**.'
+      - nombre: Siglo XX
+        dibujo: 🌕
+        fichas:
+          - texto: las dos guerras mundiales
+            feedback: 'Las dos guerras mundiales fueron en el **siglo XX**.'
+          - texto: la llegada a la Luna
+            feedback: 'La llegada a la Luna fue en 1969: **siglo XX**.'
+          - texto: el primer avión con motor
+            feedback: 'Los hermanos Wright volaron en 1903: **siglo XX**.'
+      - nombre: Siglo XXI
+        dibujo: 🤖
+        fichas:
+          - texto: el Curiosity en Marte
+            feedback: 'El Curiosity llegó a Marte en 2012: **siglo XXI**.'
+
+  # Actividades, 3 d: «Las mujeres votaron por primera vez en España en el siglo XIX» (corrige)
+  - tipo: elegir
+    enunciado: Completa la oración.
+    pregunta: Las mujeres votaron por primera vez en España en el siglo ___.
+    dibujo: 🗳️
+    correcta: XX
+    incorrectas:
+      - texto: XIX
+        feedback: 'Fue más tarde: en 1933, en el siglo **XX**.'
+      - texto: XV
+        feedback: 'En el siglo XV llegó Colón a América. Las mujeres votaron por primera vez en España en 1933, en el siglo **XX**.'
+
+  # Actividades, 3 c: «La Edad Moderna comenzó en 1789 con la Revolución Francesa» (corrige)
+  - tipo: elegir
+    enunciado: Esta oración es falsa. ¿Cuál es la correcta?
+    pregunta: La Edad Moderna comenzó en 1789 con la Revolución Francesa.
+    dibujo: 👑
+    correcta: La Edad Contemporánea comenzó en 1789 con la Revolución Francesa.
+    incorrectas:
+      - texto: La Edad Media comenzó en 1789 con la Revolución Francesa.
+        feedback: 'La Edad Media comenzó muchísimo antes, en el año 476. En 1789 comenzó la **Edad Contemporánea**.'
+      - texto: La Edad Moderna comenzó en 1789 con la llegada de Colón a América.
+        feedback: 'Colón llegó a América en **1492**, no en 1789. En 1789, con la Revolución Francesa, comenzó la **Edad Contemporánea**.'
+
+  # Ficha (segunda parte), 2 e: «Estamos viviendo en este período»
+  - tipo: escribir
+    enunciado: Completa la oración.
+    dibujo: 📱
+    plantilla: Ahora estamos viviendo en la Edad ___.
+    respuestas: [Contemporánea, Contemporanea]
+    errores:
+      - igual: Moderna
+        feedback: 'Suena a lo de ahora, ¡pero no! La Edad Moderna acabó en 1789. La nuestra es la **Contemporánea**.'
+    explicacion: 'Vivimos en la Edad **Contemporánea**, que comenzó en 1789.'
+
+  # Del resumen
+  - tipo: elegir
+    enunciado: ¿Qué mejoró el comercio en el siglo XIX?
+    dibujo: 📦
+    correcta: Los ferrocarriles, los barcos de vapor y la refrigeración
+    incorrectas:
+      - texto: Las carabelas y los astrolabios
+        feedback: 'Eso es de la Edad Moderna. En el siglo XIX fueron los **ferrocarriles**, los **barcos de vapor** y la **refrigeración**.'
+      - texto: Los aviones y los cohetes
+        feedback: 'Eso es del siglo XX. En el siglo XIX fueron los **ferrocarriles**, los **barcos de vapor** y la **refrigeración**.'

@@ -1,0 +1,76 @@
+titulo: Los romanos
+subtitulo: Los grandes constructores
+emoji: 🏟️
+ejercicios:
+  - tipo: chat
+    titulo: ¡Manos a la obra!
+    mensajes:
+      - de: hugo
+        texto: 'Los **romanos** tuvieron un imperio enorme, y construían por todas partes. Nuestra tierra era suya, y la llamaban **Hispania**.'
+        dibujo: 🏛️
+      - de: valentina
+        texto: 'Los **acueductos** llevaban el agua a la ciudad. Las **calzadas** eran caminos de piedra, y las **murallas** defendían las ciudades.'
+        dibujo: 🌉 🧱
+      - de: vega
+        texto: 'Se bañaban en los **baños públicos** y veían obras en los **teatros**.'
+        dibujo: 🛁 🎭
+      - de: santiago
+        texto: 'Y en el **circo** veían payasos y trapecistas.'
+        dibujo: 🤡
+      - de: vega
+        texto: '¡No! En el **circo** romano había **carreras de carros** con caballos.'
+        dibujo: 🐎
+      - de: hugo
+        texto: 'También son suyos los **números romanos**, que usamos para los siglos. La X vale 10, la V vale 5 y la I vale 1. Si la I va delante, se resta; si va detrás, se suma.'
+
+  # Del resumen (infraestructuras) y de las fotos de las actividades (2), contadas con palabras
+  - tipo: unir
+    enunciado: ¿Para qué servía cada construcción romana?
+    pares:
+      - [Acueducto, Para llevar agua a la ciudad]
+      - [Calzada, Para viajar de una ciudad a otra]
+      - [Muralla, Para defender la ciudad]
+      - [Teatro, Para ver obras]
+      - [Templo, Para adorar a los dioses]
+
+  - tipo: elegir
+    enunciado: ¿Qué se veía en un circo romano?
+    dibujo: 🏟️
+    correcta: Carreras de carros
+    incorrectas:
+      - texto: Payasos y trapecistas
+        feedback: 'Eso es el circo de ahora. En el romano había **carreras de carros** con caballos.'
+      - texto: Obras de teatro
+        feedback: 'Para eso estaban los teatros. En el circo había **carreras de carros** con caballos.'
+
+  - tipo: elegir
+    enunciado: ¿Dónde se bañaban los romanos?
+    dibujo: 🛁
+    correcta: En los baños públicos
+    incorrectas:
+      - texto: En los acueductos
+        feedback: 'Los acueductos **llevaban** el agua a la ciudad. Para bañarse estaban los **baños públicos**.'
+      - texto: En las calzadas
+        feedback: 'Las calzadas eran caminos de piedra. Para bañarse estaban los **baños públicos**.'
+
+  - tipo: elegir
+    enunciado: ¿Qué número es?
+    dibujo: IX
+    correcta: '9'
+    incorrectas:
+      - texto: '11'
+        feedback: 'La I va **delante** de la X, así que se resta: 10 menos 1 son **9**. El 11 la lleva detrás.'
+      - texto: '4'
+        feedback: 'La X vale 10, y la I de delante resta 1: son **9**.'
+
+  - tipo: escribir
+    enunciado: Escribe el año.
+    dibujo: 🏛️
+    plantilla: El Imperio Romano de Occidente cayó en el año ___.
+    respuestas: ['476']
+    errores:
+      - igual: '1492'
+        feedback: 'En 1492 llegó Colón a América. El Imperio Romano de Occidente cayó en el **476**.'
+      - igual: '1789'
+        feedback: 'En 1789 fue la Revolución Francesa. El Imperio Romano de Occidente cayó en el **476**.'
+    explicacion: 'Cayó en el año **476**: acabó la Edad Antigua y comenzó la Edad Media.'

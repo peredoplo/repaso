@@ -6,21 +6,21 @@ ejercicios:
     titulo: Mil años de castillos
     mensajes:
       - de: vega
-        texto: 'La **Edad Media** comenzó con el fin del **Imperio Romano de Occidente**, en el año 476, y duró unos mil años.'
-        dibujo: 🏛️ → 🏰
+        texto: 'La **Edad Media** comenzó con la caída del **Imperio Romano de Occidente**, en el año 476, y acabó en **1492**, con el **descubrimiento de América**. ¡Más de mil años!'
+        dibujo: 🏛️ → 🏰 → ⛵
       - de: hugo
-        texto: 'Se construyeron muchos **castillos** para defenderse.'
-        dibujo: 🏰
-      - de: valentina
-        texto: 'En el año 711 llegaron los **moros** a la Península Ibérica. Se quedaron muchos siglos y llamaron **Al-Ándalus** a sus tierras.'
+        texto: 'Los **musulmanes** invadieron la Península Ibérica en el año 711 y se quedaron muchos siglos. En las fichas los llaman **moros**.'
         dibujo: 🕌
+      - de: valentina
+        texto: 'Los reyes construían **castillos** para la defensa. Y se inventaron los **relojes mecánicos**, con ruedas dentadas.'
+        dibujo: 🏰 ⚙️
       - de: santiago
-        texto: 'Y hubo una pandemia, la **Peste Negra**. Fue hace poco, en la Edad Contemporánea.'
+        texto: 'Y hubo una epidemia, la **Peste Negra**. Fue hace poco, en la Edad Contemporánea.'
         dibujo: 🐀
       - de: vega
         texto: '¡Qué va! La **Peste Negra** fue en la **Edad Media**, hace casi 700 años. La pandemia de hace poco fue la del coronavirus.'
 
-  # Repaso, 3: la tabla (primera mitad), con la Peste Negra de la ficha
+  # Repaso, 3: la tabla (primera mitad), con la Peste Negra y los relojes mecánicos del resumen
   - tipo: clasificar
     enunciado: ¿De qué periodo histórico es?
     grupos:
@@ -31,22 +31,24 @@ ejercicios:
             feedback: 'Las herramientas de piedra son de la Edad de Piedra: **Prehistoria**.'
           - texto: primeros humanos
             feedback: 'Los primeros humanos vivieron en la **Prehistoria**.'
-      - nombre: Historia Antigua
+      - nombre: Edad Antigua
         dibujo: 🏛️
         fichas:
           - texto: pirámides
-            feedback: 'Las pirámides son de Egipto: **Historia Antigua**.'
+            feedback: 'Las pirámides son de los egipcios: **Edad Antigua**.'
           - texto: democracia
-            feedback: 'La democracia nació en Grecia: **Historia Antigua**.'
+            feedback: 'La democracia la crearon los griegos: **Edad Antigua**.'
           - texto: números romanos
-            feedback: 'Los números romanos son de Roma: **Historia Antigua**.'
+            feedback: 'Los números romanos son de Roma: **Edad Antigua**.'
       - nombre: Edad Media
         dibujo: 🏰
         fichas:
           - texto: moros en la Península Ibérica
-            feedback: 'Los moros llegaron a la Península Ibérica en el año 711: **Edad Media**.'
+            feedback: 'Los musulmanes invadieron la Península Ibérica en el año 711: **Edad Media**.'
           - texto: Peste Negra
-            feedback: 'La Peste Negra fue una pandemia de la **Edad Media**.'
+            feedback: 'La Peste Negra fue una epidemia de la **Edad Media**.'
+          - texto: relojes mecánicos
+            feedback: 'Los relojes mecánicos, con ruedas dentadas, se inventaron en la **Edad Media**.'
 
   # Ficha (segunda parte), 2 f: la Peste Negra
   - tipo: escribir
@@ -67,15 +69,15 @@ ejercicios:
     correcta: Verdadero
     incorrectas:
       - texto: Falso
-        feedback: 'Es verdad: la gente construía **castillos** para la defensa. Es lo más típico de la Edad Media.'
+        feedback: 'Es verdad: los reyes construían **castillos** para la defensa. Es lo más típico de la Edad Media.'
 
-  # De la línea del tiempo (actividades, 5): el fin del Imperio Romano de Occidente
+  # Del resumen
   - tipo: elegir
-    enunciado: ¿Con qué acontecimiento comenzó la Edad Media?
+    enunciado: ¿Con qué acabó la Edad Media, en 1492?
     dibujo: 🏰
-    correcta: El fin del Imperio Romano de Occidente
+    correcta: Con el descubrimiento de América
     incorrectas:
-      - texto: La invención de la escritura
-        feedback: 'Con la escritura comenzó la Historia Antigua. La Edad Media, con el **fin del Imperio Romano de Occidente**.'
-      - texto: La llegada de Colón a América
-        feedback: 'Con Colón acabó la Edad Media y comenzó la Moderna. La Edad Media comenzó con el **fin del Imperio Romano de Occidente**.'
+      - texto: Con la caída del Imperio Romano de Occidente
+        feedback: 'Con eso **comenzó**, en el año 476. Acabó en 1492, con el **descubrimiento de América**.'
+      - texto: Con la Revolución Francesa
+        feedback: 'La Revolución Francesa fue en 1789 y acabó con la Edad Moderna. La Edad Media acabó con el **descubrimiento de América**.'

@@ -1,0 +1,90 @@
+titulo: La Edad de Piedra
+subtitulo: El Paleolítico y el Neolítico
+emoji: 🦴
+ejercicios:
+  - tipo: chat
+    titulo: El principio de todo
+    mensajes:
+      - de: vega
+        texto: 'La **Prehistoria** comenzó con los primeros **homínidos**, los antepasados de las personas, y duró hasta que aparecieron los documentos escritos.'
+        dibujo: 🦴
+      - de: hugo
+        texto: 'Tiene dos partes: la **Edad de Piedra** y la **Edad de los Metales**. Y la Edad de Piedra tiene otras dos: primero el **Paleolítico** y luego el **Neolítico**.'
+        dibujo: 🪨
+      - de: valentina
+        texto: 'En el **Paleolítico** vivían en cuevas o en chozas y eran **nómadas**: iban de un sitio a otro para cazar, pescar y recoger frutos. Y comenzaron a usar el fuego.'
+        dibujo: 🏹 🔥
+      - de: santiago
+        texto: 'Y tenían ovejas y campos de trigo.'
+        dibujo: 🐑
+      - de: vega
+        texto: '¡Eso fue después, en el **Neolítico**! Aprendieron a cultivar cereales y a domesticar animales. Ya no hacía falta moverse: se hicieron **sedentarios** y vivían en **aldeas**.'
+        dibujo: 🌾 🛖
+      - de: hugo
+        texto: 'También cambiaron las herramientas: las del Paleolítico eran de piedra, hueso y madera; las del Neolítico, más complejas, de **piedra pulida**.'
+        dibujo: 🪓
+
+  # Del resumen: alojamiento, alimentación y herramientas
+  - tipo: clasificar
+    enunciado: ¿Es del Paleolítico o del Neolítico?
+    grupos:
+      - nombre: Paleolítico
+        dibujo: 🏹
+        fichas:
+          - texto: Vivían en cuevas o en chozas.
+            feedback: 'Las cuevas y las chozas son del **Paleolítico**. Las aldeas, del Neolítico.'
+          - texto: Eran nómadas.
+            feedback: 'Iban de un sitio a otro en el **Paleolítico**. En el Neolítico ya eran sedentarios.'
+          - texto: Eran cazadores-recolectores.
+            feedback: 'Cazar y recoger frutos es del **Paleolítico**. En el Neolítico ya cultivaban.'
+      - nombre: Neolítico
+        dibujo: 🌾
+        fichas:
+          - texto: Eran sedentarios.
+            feedback: 'Sedentario es quien vive siempre en el mismo sitio: es del **Neolítico**.'
+          - texto: Cultivaban cereales.
+            feedback: 'La agricultura comenzó en el **Neolítico**.'
+          - texto: Tenían animales domésticos.
+            feedback: 'Los animales se domesticaron en el **Neolítico**.'
+          - texto: Usaban piedra pulida.
+            feedback: 'Las herramientas de piedra pulida, más complejas, son del **Neolítico**.'
+
+  # Repaso, 1 c: «Soy un nómada y cazo para conseguir alimento»
+  - tipo: escribir
+    enunciado: Lee la descripción y escribe el periodo histórico.
+    pregunta: Soy nómada y cazo para conseguir alimento.
+    dibujo: 🏹
+    plantilla: Vivo en la ___.
+    respuestas: [Prehistoria, Edad de Piedra]
+    explicacion: 'Las personas nómadas que cazaban para comer vivían en la **Prehistoria**, en la Edad de Piedra.'
+
+  # Ficha, 5 a: «Las personas comenzaron a vivir en aldeas en la…»
+  - tipo: elegir
+    enunciado: Elige las palabras correctas.
+    pregunta: Las personas comenzaron a vivir en aldeas en la ___.
+    dibujo: 🛖
+    correcta: Edad de Piedra
+    incorrectas:
+      - texto: Edad de los Metales
+        feedback: 'Las primeras aldeas son de antes: del Neolítico, que es el final de la **Edad de Piedra**.'
+
+  # Ficha, 5 c: «En la Edad de Piedra, las personas tenían…»
+  - tipo: elegir
+    enunciado: Elige las palabras correctas.
+    pregunta: En la Edad de Piedra, las personas tenían ___.
+    dibujo: 🪨
+    correcta: animales domésticos
+    incorrectas:
+      - texto: trabajos especializados
+        feedback: 'Los trabajos especializados llegaron con la Edad de los Metales. En la Edad de Piedra, en el Neolítico, ya tenían **animales domésticos**.'
+
+  # Del resumen: sedentarios
+  - tipo: elegir
+    enunciado: ¿Qué quiere decir que en el Neolítico eran sedentarios?
+    dibujo: 🛖 🌾
+    correcta: Que vivían siempre en el mismo sitio
+    incorrectas:
+      - texto: Que iban de un sitio a otro
+        feedback: 'Eso es ser **nómada**, como en el Paleolítico. Sedentario es quien vive siempre en el mismo sitio.'
+      - texto: Que estaban todo el día sentados
+        feedback: '¡Con todo lo que había que cultivar! Sedentario es quien vive siempre en el mismo sitio.'

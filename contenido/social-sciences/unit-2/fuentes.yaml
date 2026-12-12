@@ -20,6 +20,8 @@ ejercicios:
       - de: vega
         texto: '¡Trampa! El castillo se puede tocar: es una fuente **física**. Visual sería una **foto** del castillo.'
         dibujo: 📷
+      - de: hugo
+        texto: 'En el vídeo de clase, a las visuales las llaman **gráficas**, y a las físicas, **materiales**. ¡Son las mismas!'
 
   # Actividades, 1: «Escribe visual, oral, escrita o física»; ficha, 3 (pódcast, carta, entrevista, discurso)
   - tipo: clasificar
@@ -58,7 +60,7 @@ ejercicios:
     enunciado: Escribe el tipo de fuente histórica.
     dibujo: 🔨 🗿
     plantilla: Las herramientas y las estatuas son fuentes ___.
-    respuestas: [físicas, fisicas]
+    respuestas: [físicas, fisicas, materiales]
     errores:
       - igual: visuales
         feedback: 'Se ven, pero también se pueden tocar: son objetos, así que son **físicas**. Las visuales son imágenes, como una foto.'

@@ -1,0 +1,83 @@
+titulo: La historia de Madrid
+subtitulo: De Complutum a la Comunidad
+emoji: 🐻
+ejercicios:
+  # El esquema de la historia de Madrid
+  - tipo: chat
+    titulo: Cuando Madrid no era Madrid
+    mensajes:
+      - de: vega
+        texto: 'La historia de Madrid empieza en la **Prehistoria**, con los primeros asentamientos humanos estables: gente que se quedó a vivir aquí.'
+        dibujo: 🏺
+      - de: hugo
+        texto: 'En el **Imperio Romano** se fundó **Complutum**, que hoy es **Alcalá de Henares**. Otras ciudades romanas eran **Titulcia** y **Miaccum**.'
+        dibujo: 🏛️
+      - de: santiago
+        texto: 'Y los romanos fundaron también la ciudad de Madrid.'
+        dibujo: 😎
+      - de: vega
+        texto: '¡No! Madrid se fundó en el **siglo IX**, en tiempos de **Al-Ándalus**. Se llamaba **Mayrit**, y era parte de las defensas para proteger **Toledo**.'
+        dibujo: 🏰
+      - de: valentina
+        texto: 'Entre los siglos XI y XV llegó la **conquista cristiana** de Mayrit. Y en el **siglo XVI**, el rey **Felipe II** instaló la **capital** en Madrid.'
+        dibujo: ⚔️ 👑
+      - de: hugo
+        texto: 'En el **siglo XIX** surgió la **provincia de Madrid**, dentro de **Castilla la Nueva**. Y en el **siglo XX**, el área metropolitana y la **Comunidad de Madrid**.'
+        dibujo: 🗺️ 🏙️
+
+  - tipo: unir
+    enunciado: Une cada época con lo que pasó en Madrid.
+    pares:
+      - [Imperio Romano, Fundación de Complutum]
+      - [Siglo IX, Fundación de Mayrit]
+      - [Siglo XVI, Felipe II instala la capital]
+      - [Siglo XIX, Surge la provincia de Madrid]
+      - [Siglo XX, Surge la Comunidad de Madrid]
+
+  - tipo: escribir
+    enunciado: Escribe el nombre.
+    dibujo: 🏰
+    plantilla: En el siglo IX, Madrid se llamaba ___.
+    respuestas: [Mayrit]
+    errores:
+      - igual: Complutum
+        feedback: 'Complutum era una ciudad romana, la de Alcalá de Henares. Madrid se llamaba **Mayrit**.'
+      - igual: Toledo
+        feedback: 'Toledo es otra ciudad, la que había que defender. Madrid se llamaba **Mayrit**.'
+    explicacion: 'Madrid se llamaba **Mayrit**. Se parecen mucho: Mayrit, Madrid.'
+
+  - tipo: elegir
+    enunciado: ¿Cómo se llama hoy la ciudad romana de Complutum?
+    dibujo: 🏛️
+    correcta: Alcalá de Henares
+    incorrectas:
+      - texto: Madrid
+        feedback: 'Madrid no es romana: se fundó en el siglo IX con el nombre de Mayrit. Complutum es **Alcalá de Henares**.'
+      - texto: Toledo
+        feedback: 'Toledo es la ciudad que defendía Mayrit. Complutum es **Alcalá de Henares**.'
+
+  - tipo: ordenar
+    enunciado: Ordena la historia de Madrid, de lo más antiguo a lo más reciente.
+    piezas: Felipe II instala la capital / Fundación de Complutum / Surge la Comunidad de Madrid / Fundación de Mayrit / Surge la provincia de Madrid
+    solucion: Fundación de Complutum, Fundación de Mayrit, Felipe II instala la capital, Surge la provincia de Madrid, Surge la Comunidad de Madrid
+    explicacion: 'Complutum es romana; Mayrit, del siglo IX; la capital, del XVI; la provincia, del XIX, y la Comunidad, del XX.'
+
+  - tipo: elegir
+    enunciado: ¿Quién instaló la capital en Madrid, en el siglo XVI?
+    dibujo: 👑
+    correcta: Felipe II
+    incorrectas:
+      - texto: Cristóbal Colón
+        feedback: 'Colón era un navegante. La capital la instaló un rey, **Felipe II**.'
+      - texto: Un emperador romano
+        feedback: 'En el siglo XVI el Imperio Romano de Occidente ya no existía. Fue el rey **Felipe II**.'
+
+  - tipo: elegir
+    enunciado: ¿Para qué servía el sistema defensivo de Al-Ándalus del siglo IX, con Mayrit?
+    dibujo: 🏰
+    correcta: Para defender Toledo
+    incorrectas:
+      - texto: Para defender Roma
+        feedback: 'El Imperio Romano había acabado hacía siglos. Las defensas protegían la ciudad de **Toledo**.'
+      - texto: Para explorar América
+        feedback: 'A América se llegó mucho después, en 1492. Las defensas protegían la ciudad de **Toledo**.'

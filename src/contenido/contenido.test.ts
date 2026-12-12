@@ -254,13 +254,15 @@ it('Social Sciences lleva los ejercicios de las dos fichas, y la teoría en el c
     for (const l of tema.lecciones.filter((l) => !l.examen)) expect(l.ejercicios[0].tipo, l.ruta).toBe('chat');
     // Las líneas del tiempo, por fechas.
     const orden = (id: string) => todos.flatMap((e) => (e.tipo === 'ordenar' && e.id.includes(`/${id}#`) ? [e.solucion.split(', ')] : []))[0];
-    expect(orden('tiempo')).toEqual(['Prehistoria', 'Historia Antigua', 'Edad Media', 'Edad Moderna', 'Edad Contemporánea']);
-    expect(orden('contemporanea').map((x) => x.split(' ').at(-1))).toEqual(['Occidente', 'América', 'vapor', 'Francesa', 'España']);
+    expect(orden('tiempo')).toEqual(['Prehistoria', 'Edad Antigua', 'Edad Media', 'Edad Moderna', 'Edad Contemporánea']);
+    expect(orden('linea').map((x) => x.split(' ').at(-1))).toEqual(['Occidente', 'América', 'vapor', 'Francesa', 'España']);
+    // Las partes de la Prehistoria, como en el resumen de clase.
+    expect(orden('metales')).toEqual(['Paleolítico', 'Neolítico', 'Edad de Cobre', 'Edad de Bronce', 'Edad de Hierro']);
     // Las 12 palabras de la tabla del repaso, cada una en su periodo.
     const tabla = todos.flatMap((e) => (e.tipo === 'clasificar' ? e.grupos.flatMap((g) => g.fichas.map((f) => [typeof f === 'string' ? f : f.texto, g.nombre])) : []));
     for (const par of [
       ['herramientas de piedra', 'Prehistoria'], ['primeros humanos', 'Prehistoria'],
-      ['pirámides', 'Historia Antigua'], ['democracia', 'Historia Antigua'], ['números romanos', 'Historia Antigua'],
+      ['pirámides', 'Edad Antigua'], ['democracia', 'Edad Antigua'], ['números romanos', 'Edad Antigua'],
       ['moros en la Península Ibérica', 'Edad Media'],
       ['carabela', 'Edad Moderna'], ['establecieron colonias', 'Edad Moderna'], ['máquina de vapor', 'Edad Moderna'],
       ['Rover Curiosity en Marte', 'Edad Contemporánea'], ['primera vacuna contra la viruela', 'Edad Contemporánea'], ['rayos X', 'Edad Contemporánea'],
@@ -273,6 +275,7 @@ it('Social Sciences lleva los ejercicios de las dos fichas, y la teoría en el c
     expect(paraDecir('entre los siglos XI y XV')).toBe('entre los siglos once y quince');
     expect(paraDecir('Siglos XI a XV')).toBe('Siglos once a quince');
     expect(paraDecir('En el siglo XVI, el rey Felipe II')).toBe('En el siglo dieciséis, el rey Felipe segundo');
+    expect(paraDecir('del siglo XV al XVIII')).toBe('del siglo quince al dieciocho');
     expect(paraDecir('en el siglo ___.')).toBe('en el siglo ___.');
     expect(paraDecir('en el siglo IX, con Mayrit')).toBe('en el siglo nueve, con Mayrit');
     expect(paraDecir('rayos X')).toBe('rayos X');

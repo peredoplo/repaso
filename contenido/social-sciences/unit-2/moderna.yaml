@@ -6,7 +6,7 @@ ejercicios:
     titulo: ¡Tierra a la vista!
     mensajes:
       - de: valentina
-        texto: 'La **Edad Moderna** comenzó en **1492**, con la llegada de Cristóbal Colón a **América**.'
+        texto: 'La **Edad Moderna** comenzó en **1492**, con la llegada de Cristóbal Colón a **América**, y acabó en **1789**, con la **Revolución Francesa**: del siglo XV al XVIII.'
         dibujo: ⛵ 🌎
       - de: santiago
         texto: 'Yo creía que había llegado a la India.'
@@ -14,11 +14,14 @@ ejercicios:
       - de: vega
         texto: '¡Eso creía también Colón! Buscaba un camino nuevo a la India, pero llegó a **América**.'
       - de: hugo
+        texto: 'En esa época, pequeños reinos se unieron para formar **países más grandes**, con un rey.'
+        dibujo: 👑
+      - de: valentina
         texto: 'Los exploradores descubrieron nuevas **rutas** comerciales y establecieron **colonias**. Usaban la **carabela**, un barco nuevo, y el **astrolabio**, que ayudaba a orientarse en el mar mirando el sol y las estrellas.'
         dibujo: 🧭 ⭐
-      - de: valentina
-        texto: 'Se avanzó mucho en la **navegación** y en la **cartografía**, que es hacer mapas. Y ya en el siglo XVIII llegó la **máquina de vapor**.'
-        dibujo: 🗺️ 🚂
+      - de: hugo
+        texto: 'Se avanzó mucho en la **navegación** y en la **cartografía**, que es hacer mapas. Y se inventaron el **telescopio** y la **máquina de vapor**.'
+        dibujo: 🗺️ 🔭 🚂
 
   # Actividades, 4: «Completa las oraciones. Usa las palabras del cuadro»
   - tipo: completar
@@ -46,7 +49,7 @@ ejercicios:
     incorrectas:
       - texto: Durante la Prehistoria, se lograron grandes avances en la navegación y la cartografía.
         feedback: 'En la Prehistoria no había mapas como los de los exploradores. Los grandes avances fueron en la **Edad Moderna**.'
-      - texto: Durante la Historia Antigua, se lograron grandes avances en la navegación y la cartografía.
+      - texto: Durante la Edad Antigua, se lograron grandes avances en la navegación y la cartografía.
         feedback: 'Los grandes avances en barcos y mapas fueron con los exploradores, en la **Edad Moderna**.'
 
   # Actividades, 3 b: «Los astrolabios eran instrumentos antiguos utilizados en la medicina» (corrige)
@@ -83,3 +86,14 @@ ejercicios:
       - igual: '476'
         feedback: 'En el 476 comenzó la Edad Media. Colón llegó a América en **1492**.'
     explicacion: 'Colón llegó a América en **1492**, y con eso comenzó la Edad Moderna.'
+
+  # Del resumen
+  - tipo: elegir
+    enunciado: ¿Qué pasó con muchos reinos pequeños en la Edad Moderna?
+    dibujo: 👑
+    correcta: Se unieron para formar países más grandes, con un rey
+    incorrectas:
+      - texto: Se convirtieron en ciudades-estado
+        feedback: 'Las ciudades-estado son de los griegos, en la Edad Antigua. En la Moderna, los reinos pequeños **se unieron** para formar países más grandes.'
+      - texto: Se hicieron nómadas
+        feedback: '¡Eso es de la Prehistoria! En la Edad Moderna, los reinos pequeños **se unieron** para formar países más grandes, con un rey.'

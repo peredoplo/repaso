@@ -1,93 +1,90 @@
-titulo: La Historia Antigua
-subtitulo: Egipto, Grecia y Roma
-emoji: 🏛️
+titulo: 'La Edad Antigua: Egipto y Grecia'
+subtitulo: Empieza con la escritura
+emoji: 👁️
 ejercicios:
   - tipo: chat
-    titulo: Empieza con la escritura
+    titulo: ¡Por fin alguien escribe!
     mensajes:
       - de: hugo
-        texto: 'La **Historia Antigua** comenzó con la invención de la **escritura**, hace más de 5.000 años. ¡Por fin alguien apuntaba lo que pasaba!'
+        texto: 'La **Edad Antigua** comenzó con la aparición de la **escritura** y acabó con la caída del **Imperio Romano de Occidente**, en el año 476. En las fichas la llaman también **Historia Antigua**: es lo mismo.'
         dibujo: ✍️
+      - de: vega
+        texto: 'Hubo tres grandes civilizaciones: los **egipcios**, los **griegos** y los **romanos**.'
       - de: valentina
-        texto: 'En **Egipto** escribían con dibujos, los **jeroglíficos**, en hojas de **papiro**. Y construyeron las **pirámides**, que eran tumbas.'
+        texto: 'Los **egipcios** vivían en ciudades y construyeron **pirámides**. Escribían con dibujos, los **jeroglíficos**, sobre **papiro**.'
         dibujo: 👁️ 📜
-      - de: vega
-        texto: 'En **Grecia** vivían en **ciudades-estado**, como Atenas. Allí nacieron la **democracia** y los **Juegos Olímpicos**.'
-        dibujo: 🏛️ 🏃
       - de: santiago
-        texto: 'Los **romanos** construían **acueductos**, que eran para bañarse.'
-        dibujo: 🛁
+        texto: 'Y los egipcios inventaron los Juegos Olímpicos, subiendo pirámides.'
+        dibujo: 🏃
       - de: vega
-        texto: '¡No! El acueducto **llevaba el agua** a la ciudad. Para bañarse estaban los **baños públicos**. También hicieron **calzadas**, que eran caminos de piedra, y usaban los **números romanos**.'
-        dibujo: 🌉
+        texto: '¡Esos fueron los **griegos**! También crearon la **democracia**. Vivían en **ciudades-estado**, como Atenas, y construyeron templos, teatros y monumentos.'
+        dibujo: 🏛️
 
-  # Actividades, 2: «Observa las fotos y rodea las palabras correctas» (las fotos, contadas con palabras)
-  - tipo: unir
-    enunciado: Une cada cosa con su nombre.
-    pares:
-      - [Escritura con dibujos, jeroglíficos]
-      - [Tumba enorme acabada en punta, pirámide]
-      - [Puente que lleva agua, acueducto]
-      - [Edificio para los dioses, templo]
-      - [Camino de piedra, calzada]
-
-  # Parecido, con lo de la tabla del repaso (3) y la foto del papiro
+  # Del resumen, con la foto del papiro de las actividades (2)
   - tipo: clasificar
-    enunciado: ¿De dónde es?
+    enunciado: ¿Egipcios o griegos?
     grupos:
-      - nombre: Egipto
+      - nombre: Egipcios
         dibujo: 👁️
         fichas:
           - texto: las pirámides
-            feedback: 'Las pirámides eran tumbas de **Egipto**.'
+            feedback: 'Las pirámides las construyeron los **egipcios**. Eran tumbas.'
+          - texto: los jeroglíficos
+            feedback: 'Los jeroglíficos son la escritura con dibujos de los **egipcios**.'
           - texto: el papiro
-            feedback: 'El papiro era el papel de **Egipto**: se hacía con una planta del río Nilo.'
-      - nombre: Grecia
+            feedback: 'El papiro era el papel de los **egipcios**: se hacía con una planta del río Nilo.'
+      - nombre: Griegos
         dibujo: 🏛️
         fichas:
+          - texto: las ciudades-estado
+            feedback: 'Las ciudades-estado, como Atenas, son de los **griegos**.'
           - texto: la democracia
-            feedback: 'La democracia nació en **Grecia**, en la ciudad de Atenas.'
-          - texto: los primeros Juegos Olímpicos
-            feedback: 'Los primeros Juegos Olímpicos se celebraron en **Grecia**, en Olimpia.'
-      - nombre: Roma
-        dibujo: 🏟️
-        fichas:
-          - texto: los baños públicos
-            feedback: 'Los baños públicos, o termas, eran muy típicos de **Roma**.'
-          - texto: las calzadas
-            feedback: 'Las calzadas eran los caminos de **Roma**.'
+            feedback: 'La democracia la crearon los **griegos**, en Atenas.'
+          - texto: los Juegos Olímpicos
+            feedback: 'Los Juegos Olímpicos los inventaron los **griegos**, en Olimpia.'
 
   # Repaso, 2 c: «La Historia Antigua comenzó con la invención de la escritura» (verdadero)
   - tipo: escribir
     enunciado: Completa la oración.
     dibujo: ✍️
-    plantilla: La Historia Antigua comenzó con la invención de la ___.
+    plantilla: La Edad Antigua comenzó con la aparición de la ___.
     respuestas: [escritura]
     errores:
       - igual: rueda
         feedback: 'La rueda fue muy importante, pero lo que separa la Prehistoria de la Historia es la **escritura**.'
-    explicacion: 'Antes de la **escritura** es la Prehistoria; con ella empieza la Historia Antigua.'
+    explicacion: 'Antes de la **escritura** es la Prehistoria; con ella empieza la Edad Antigua.'
 
   # Repaso, 1 e: «Vivo en una ciudad-estado»
   - tipo: elegir
     enunciado: Lee la descripción. ¿En qué periodo histórico vivo?
     pregunta: Vivo en una ciudad-estado.
     dibujo: 🏛️
-    correcta: Historia Antigua
+    correcta: Edad Antigua
     incorrectas:
       - texto: Prehistoria
-        feedback: 'En la Prehistoria había aldeas, no ciudades-estado. Las ciudades-estado, como Atenas, son de Grecia: **Historia Antigua**.'
+        feedback: 'En la Prehistoria no había ciudades-estado. Las ciudades-estado, como Atenas, son de los griegos: **Edad Antigua**.'
       - texto: Edad Moderna
-        feedback: 'Las ciudades-estado, como Atenas, son de Grecia, mucho antes: de la **Historia Antigua**.'
+        feedback: 'Las ciudades-estado, como Atenas, son de los griegos, mucho antes: de la **Edad Antigua**.'
 
   # Ficha (segunda parte), 2 d
   - tipo: elegir
     enunciado: ¿A qué periodo histórico se refiere?
     pregunta: En este periodo se celebraron los primeros Juegos Olímpicos.
     dibujo: 🏃
-    correcta: Historia Antigua
+    correcta: Edad Antigua
     incorrectas:
       - texto: Edad Contemporánea
-        feedback: 'Hoy también hay Juegos Olímpicos, pero los **primeros** fueron en Grecia, en la **Historia Antigua**.'
+        feedback: 'Hoy también hay Juegos Olímpicos, pero los **primeros** fueron en Grecia, en la **Edad Antigua**.'
       - texto: Edad Media
-        feedback: 'Los primeros Juegos Olímpicos fueron en Grecia, en la **Historia Antigua**.'
+        feedback: 'Los primeros Juegos Olímpicos fueron en Grecia, en la **Edad Antigua**.'
+
+  # Del resumen
+  - tipo: elegir
+    enunciado: ¿Con qué acabó la Edad Antigua?
+    dibujo: 🏛️
+    correcta: Con la caída del Imperio Romano de Occidente
+    incorrectas:
+      - texto: Con la aparición de la escritura
+        feedback: 'Con la escritura **comenzó**. Acabó con la **caída del Imperio Romano de Occidente**, en el año 476.'
+      - texto: Con el descubrimiento de América
+        feedback: 'Con eso acabó la Edad Media, en 1492. La Edad Antigua acabó con la **caída del Imperio Romano de Occidente**, en el año 476.'

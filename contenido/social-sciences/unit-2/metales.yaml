@@ -1,0 +1,87 @@
+titulo: La Edad de los Metales
+subtitulo: Cobre, bronce y hierro
+emoji: ⚒️
+ejercicios:
+  - tipo: chat
+    titulo: ¡Adiós, piedra!
+    mensajes:
+      - de: vega
+        texto: 'Después de la Edad de Piedra llegó la **Edad de los Metales**. Tiene tres partes, en este orden: **cobre**, **bronce** y **hierro**.'
+        dibujo: ⚒️
+      - de: valentina
+        texto: 'Con el **cobre** hacían cuchillos, hachas y joyas. También construyeron grandes estructuras de piedra.'
+        dibujo: 🪓 💍
+      - de: hugo
+        texto: 'El **bronce** es una mezcla de cobre y **estaño**. Con él hacían mejores armas, como espadas y escudos. Vivían en poblados con murallas y comenzaron a comerciar con otras gentes.'
+        dibujo: ⚔️ 🛡️
+      - de: santiago
+        texto: 'Y el hierro era más blando, así que las herramientas se rompían.'
+        dibujo: 😅
+      - de: vega
+        texto: '¡Al revés! Con el **hierro** las herramientas eran más **resistentes**. Aparecieron las primeras ciudades y se comenzaron a crear sistemas de **escritura**. ¡Ahí acaba la Prehistoria!'
+        dibujo: 🏘️ ✍️
+      - de: hugo
+        texto: 'Y hubo **trabajos especializados**: quien trabajaba el metal se dedicaba solo a eso.'
+
+  # Del resumen: las partes de la Prehistoria
+  - tipo: ordenar
+    enunciado: Ordena las partes de la Prehistoria, de la más antigua a la más reciente.
+    piezas: Edad de Bronce / Neolítico / Edad de Hierro / Paleolítico / Edad de Cobre
+    solucion: Paleolítico, Neolítico, Edad de Cobre, Edad de Bronce, Edad de Hierro
+    explicacion: 'Primero, la Edad de Piedra: Paleolítico y Neolítico. Después, la Edad de los Metales: cobre, bronce y hierro.'
+
+  # Del resumen
+  - tipo: unir
+    enunciado: Une cada parte de la Prehistoria con lo que pasó.
+    pares:
+      - [Paleolítico, Vivían de la caza y la pesca]
+      - [Neolítico, Comenzaron a cultivar cereales]
+      - [Edad de Cobre, Hicieron los primeros objetos de metal]
+      - [Edad de Bronce, Construyeron poblados con murallas]
+      - [Edad de Hierro, Aparecieron las primeras ciudades]
+
+  - tipo: escribir
+    enunciado: Completa la oración.
+    dibujo: ⚔️
+    plantilla: El bronce es una mezcla de cobre y ___.
+    respuestas: [estaño, estano]
+    errores:
+      - igual: hierro
+        feedback: 'El hierro llegó después. El bronce es una mezcla de cobre y **estaño**.'
+      - igual: piedra
+        feedback: 'La piedra no es un metal. El bronce es una mezcla de cobre y **estaño**.'
+    explicacion: 'El bronce se consigue mezclando cobre y **estaño**.'
+
+  # Repaso, 2 b: «Durante las Edades de los Metales, las personas usaban huesos para fabricar herramientas» (falso)
+  - tipo: elegir
+    enunciado: Esta oración es falsa. ¿Cuál es la correcta?
+    pregunta: Durante la Edad de los Metales, las personas usaban huesos para fabricar herramientas.
+    dibujo: ⚒️
+    correcta: Durante la Edad de los Metales, las personas usaban metales para fabricar herramientas.
+    incorrectas:
+      - texto: Durante la Edad de los Metales, las personas usaban plástico para fabricar herramientas.
+        feedback: 'El plástico es de nuestra época. Lo dice el nombre: usaban **metales**, como el cobre, el bronce y el hierro.'
+      - texto: Durante la Edad de los Metales, las personas no tenían herramientas.
+        feedback: 'Sí tenían, y muy buenas: las hacían de **metales**, como el cobre, el bronce y el hierro.'
+
+  # Ficha (segunda parte), 2 a, y ficha, 5 d: los trabajos especializados y el comercio
+  - tipo: elegir
+    enunciado: ¿En qué periodo fue?
+    pregunta: Comenzó a haber trabajos especializados y aumentó el comercio.
+    dibujo: 🤝
+    correcta: Edad de los Metales
+    incorrectas:
+      - texto: Paleolítico
+        feedback: 'En el Paleolítico vivían de la caza y la pesca. Los trabajos especializados y el comercio son de la **Edad de los Metales**.'
+      - texto: Neolítico
+        feedback: 'En el Neolítico casi toda la gente cultivaba y criaba animales. Los trabajos especializados son de la **Edad de los Metales**.'
+
+  # Ficha, 5 e
+  - tipo: elegir
+    enunciado: Elige la palabra correcta.
+    pregunta: En la Edad de Hierro, las personas perfeccionaron ___ para trabajar la tierra.
+    dibujo: 🌾
+    correcta: herramientas
+    incorrectas:
+      - texto: armas
+        feedback: 'Las armas son para luchar o cazar. Para trabajar la tierra hacen falta **herramientas**, como el arado.'

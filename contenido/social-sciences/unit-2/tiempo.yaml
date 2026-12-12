@@ -14,7 +14,7 @@ ejercicios:
       - de: valentina
         texto: '¡Siete siglos son 700 años! Tu abuela tendrá siete **décadas**: 70 años.'
       - de: vega
-        texto: 'La historia se divide en cinco periodos, del más antiguo al más reciente: **Prehistoria**, **Historia Antigua**, **Edad Media**, **Edad Moderna** y **Edad Contemporánea**, que es la nuestra.'
+        texto: 'La historia se divide en cinco periodos, del más antiguo al más reciente: **Prehistoria**, **Edad Antigua**, **Edad Media**, **Edad Moderna** y **Edad Contemporánea**, que es la nuestra. A la Edad Antigua, en las fichas, la llaman también **Historia Antigua**.'
         dibujo: 🦴 🏛️ 🏰 ⛵ 🚀
       - de: hugo
         texto: 'Truco: la Edad **Media** está en el medio, la tercera de las cinco.'
@@ -42,9 +42,9 @@ ejercicios:
   # Ficha (segunda parte), 1: «Escribe los cinco principales períodos históricos en orden»
   - tipo: ordenar
     enunciado: Ordena los cinco periodos históricos, del más antiguo al más reciente.
-    piezas: Edad Media / Prehistoria / Edad Contemporánea / Historia Antigua / Edad Moderna
-    solucion: Prehistoria, Historia Antigua, Edad Media, Edad Moderna, Edad Contemporánea
-    explicacion: 'Primero la Prehistoria, sin escritura; luego la Historia Antigua; la Edad **Media** está en el medio; después la Moderna, y al final la Contemporánea, que es la nuestra.'
+    piezas: Edad Media / Prehistoria / Edad Contemporánea / Edad Antigua / Edad Moderna
+    solucion: Prehistoria, Edad Antigua, Edad Media, Edad Moderna, Edad Contemporánea
+    explicacion: 'Primero la Prehistoria, sin escritura; luego la Edad Antigua; la Edad **Media** está en el medio; después la Moderna, y al final la Contemporánea, que es la nuestra.'
 
   # Ficha, 1: «Une frases para hacer oraciones sobre la historia»
   - tipo: unir
@@ -54,7 +54,7 @@ ejercicios:
       - ['En la Edad Contemporánea, tenemos', los teléfonos móviles y tablets.]
       - ['En la Edad Media, la gente construía', castillos para la defensa.]
       - ['En la Prehistoria, la gente comenzó', a cocinar con fuego.]
-      - [El uso de la escritura marcó el comienzo de, la Historia Antigua.]
+      - [El uso de la escritura marcó el comienzo de, la Edad Antigua.]
 
   # Ficha, 2 d
   - tipo: escribir
@@ -75,7 +75,7 @@ ejercicios:
     dibujo: 🏰 → ❓
     correcta: La Edad Moderna
     incorrectas:
-      - texto: La Historia Antigua
-        feedback: 'La Historia Antigua va **antes** de la Edad Media. Después viene la **Edad Moderna**, la de los descubrimientos.'
+      - texto: La Edad Antigua
+        feedback: 'La Edad Antigua va **antes** de la Edad Media. Después viene la **Edad Moderna**, la de los descubrimientos.'
       - texto: La Edad Contemporánea
         feedback: 'La Contemporánea es la última, la nuestra. Justo después de la Edad Media va la **Edad Moderna**.'

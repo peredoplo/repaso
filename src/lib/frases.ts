@@ -206,6 +206,8 @@ export function paraDecir(t: string): string {
   return t
     .replace(/\b([Ss]iglos?) ([IVX]+)( a | y )([IVX]+)\b/g, (_, s: string, a: string, y: string, b: string) => `${s} ${siglo(a)}${y}${siglo(b)}`)
     .replace(/\b([Ss]iglos?) ([IVX]+)\b/g, (_, s: string, a: string) => `${s} ${siglo(a)}`)
+    // «del siglo XV al XVIII», «la capital, del XVI».
+    .replace(/\b(al|del|el) ([IVX]{2,})\b/g, (_, s: string, a: string) => `${s} ${siglo(a)}`)
     .replace(/\b(Felipe|Alfonso|Carlos) ([IVX]+)\b/g, (_, n: string, r: string) => `${n} ${deRomanos(r) <= 10 ? ORDINALES[deRomanos(r)] : siglo(r)}`)
     .replace(/(\d+)\.([ºª])/g, (m, n: string, g: string) => {
       const o = ORDINALES[Number(n)];

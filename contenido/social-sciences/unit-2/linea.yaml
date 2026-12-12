@@ -1,0 +1,81 @@
+titulo: La línea del tiempo
+subtitulo: Todo junto, en orden
+emoji: 📏
+ejercicios:
+  - tipo: chat
+    titulo: Las fechas que abren puertas
+    mensajes:
+      - de: vega
+        texto: 'Cada periodo acaba donde empieza el siguiente. Solo hay que saberse **cuatro puertas**.'
+        dibujo: 🚪
+      - de: hugo
+        texto: 'La **escritura** abre la Edad Antigua. La caída del **Imperio Romano** de Occidente, en el **476**, abre la Edad Media.'
+        dibujo: ✍️ 🏛️
+      - de: santiago
+        texto: 'Y en 1789 llegó Colón a América.'
+        dibujo: ⛵
+      - de: valentina
+        texto: '¡Casi! Colón llegó en **1492** y abrió la Edad Moderna. En **1789** fue la **Revolución Francesa**, que abrió la Edad Contemporánea.'
+        dibujo: ⛵ 🚀
+
+  # Del resumen: con qué comienza cada periodo
+  - tipo: unir
+    enunciado: ¿Con qué comenzó cada periodo?
+    pares:
+      - [Prehistoria, Los primeros homínidos]
+      - [Edad Antigua, La aparición de la escritura]
+      - [Edad Media, La caída del Imperio Romano (476)]
+      - [Edad Moderna, El descubrimiento de América (1492)]
+      - [Edad Contemporánea, La Revolución Francesa (1789)]
+
+  # Actividades, 5: «Dibuja una línea del tiempo»
+  - tipo: ordenar
+    enunciado: Haz la línea del tiempo, del acontecimiento más antiguo al más reciente.
+    piezas: La Revolución Francesa / Fin del Imperio Romano de Occidente / Primera máquina de vapor / Derecho al voto para las mujeres en España / Cristóbal Colón en América
+    solucion: Fin del Imperio Romano de Occidente, Cristóbal Colón en América, Primera máquina de vapor, La Revolución Francesa, Derecho al voto para las mujeres en España
+    explicacion: 'Fin del Imperio Romano (año 476), Colón en América (1492), máquina de vapor (siglo XVIII), Revolución Francesa (1789) y voto de las mujeres en España (1931).'
+
+  # Repaso, 3: la tabla (segunda mitad), con el telescopio del resumen
+  - tipo: clasificar
+    enunciado: ¿De qué periodo histórico es?
+    grupos:
+      - nombre: Edad Moderna
+        dibujo: ⛵
+        fichas:
+          - texto: carabela
+            feedback: 'La carabela es el barco de los exploradores: **Edad Moderna**.'
+          - texto: establecieron colonias
+            feedback: 'Los exploradores establecieron colonias en la **Edad Moderna**.'
+          - texto: telescopio
+            feedback: 'El telescopio es uno de los inventos de la **Edad Moderna**. Lo usaba Galileo.'
+          - texto: máquina de vapor
+            feedback: 'La primera máquina de vapor es de antes de la Revolución Francesa: **Edad Moderna**.'
+      - nombre: Edad Contemporánea
+        dibujo: 🚀
+        fichas:
+          - texto: Rover Curiosity en Marte
+            feedback: 'El Curiosity llegó a Marte en 2012: **Edad Contemporánea**.'
+          - texto: primera vacuna contra la viruela
+            feedback: 'Fue en 1796, después de 1789: **Edad Contemporánea**.'
+          - texto: rayos X
+            feedback: 'Los rayos X se descubrieron en 1895: **Edad Contemporánea**.'
+
+  # Repaso, 1: «Lee las descripciones. Escribe el período histórico correcto» (a, c, d y f, con un castillo)
+  - tipo: unir
+    enunciado: ¿En qué periodo histórico vive cada persona?
+    pares:
+      - [Soy nómada y cazo para conseguir alimento., Prehistoria]
+      - [Escribo usando jeroglíficos., Edad Antigua]
+      - [Vivo en un castillo para defenderme., Edad Media]
+      - [En mi barco uso un astrolabio para orientarme., Edad Moderna]
+      - [Soy española y puedo votar por primera vez., Edad Contemporánea]
+
+  - tipo: elegir
+    enunciado: ¿En qué año fue la Revolución Francesa?
+    dibujo: 🚪 🚀
+    correcta: '1789'
+    incorrectas:
+      - texto: '1492'
+        feedback: 'En 1492 llegó Colón a América. La Revolución Francesa fue en **1789**.'
+      - texto: '476'
+        feedback: 'En el 476 cayó el Imperio Romano de Occidente. La Revolución Francesa fue en **1789**.'
